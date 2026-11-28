@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-29",
+ "title": "買い物を任せるAIエージェント、小売側の締め出しと責任の空白が壁に：CNBC",
+ "category": "エージェント・商取引",
+ "lead": "AIが利用者に代わって買い物をする動きが広がる一方、各社が制限していると、米CNBC（Annie Palmer記者）が11月27日に報じました。",
+ "sections": [
+  {
+   "heading": "要約",
+   "paragraphs": [
+    "記事によると、Amazonは最も厳しく、自社サイトを閉じ、9月にMetaのエージェント「Muse」を、10月にはGrokの注文を止めました。eBay、ユナイテッド航空、Kohl'sも制限や遮断をしています。CoachとGapは閲覧だけを許し、決済は認めません。一方、WalmartとSephoraは自社サイトをエージェントに開いています。",
+    "数字も並びます。Visaが12の研究所の22モデルで試したところ、エージェントは約43%の試行で失敗し、その半数超では要望に合わない物を買いました。Bain & Co.の調べでは、エージェント経由の購入は世界のEC取引の0.4%、金額で0.2%です。McKinseyなどは2030年までに米国で最大1兆ドルと予測しています。",
+    "責任の所在も決まっていません。Best Buyの規約は、エージェントによる購入を利用者本人の購入とみなします。American ExpressやStripeは、エージェントの誤りによる請求を一部保護すると述べています。記事は、業界に広い合意はないと書いています。",
+    "記事の中で、Amazonのジャシー氏は、価値の交換がうまく設計されれば、いずれ外部のエージェントと組む可能性を示しました。個々の発言は各社や関係者の見方で、今後どうなるかはまだ分かりません。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "CNBC",
+   "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+   "org": "報道：CNBC（Annie Palmer記者）",
+   "published": "2026-11-27",
+   "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+   "note": "元記事",
+   "image": "",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  }
+ ]
+}

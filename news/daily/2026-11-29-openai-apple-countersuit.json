@@ -1,0 +1,32 @@
+{
+ "date": "2026-11-29",
+ "title": "OpenAI、Appleに反訴：「取引先への不当な圧力」と営業秘密の盗用を主張",
+ "category": "訴訟・企業",
+ "lead": "OpenAIが、Appleの営業秘密の訴えに対する反訴を起こしたと、TechCrunch（Anthony Ha記者）が11月28日に伝えました。",
+ "sections": [
+  {
+   "heading": "要約",
+   "paragraphs": [
+    "記事によると、Appleは2026年の夏、OpenAIが営業秘密を盗んだとして訴えていました。これに対しOpenAIは反訴し、ハードウェア市場に入ろうとする自社に対して、Appleが部品などの取引先に「OpenAIと組むな」と圧力をかけ、さらに広い雇用上の制限で技術者の採用を妨げたと主張しています。OpenAIはあわせて、Appleこそ営業秘密を盗んだと訴えています。内容はBloombergの報道を引いたものです。",
+    "Apple側は、Financial Timesの報道によると、この反訴は自社の訴訟から目をそらすための見え透いた動きだと反論しています。同じ報道では、OpenAIはすでにAppleの機密情報を使わないよう命じられているとされます。Appleの当初の訴えには、OpenAIの幹部が応募者にApple製の部品を面接に持参させ、セキュリティ手続きをかわす助言をした、という主張も含まれていました。OpenAIは、他社の営業秘密に関心はないと答えています。",
+    "記事は、2024年のChatGPTとSiriの提携から始まった両社の関係が、ここまで悪化したと書いています。裁判所の名前や、判断の見通しは記事にありません。双方の主張はまだ法廷で争われる段階で、どちらが正しいかは決まっていません。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "TechCrunch",
+   "title": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'",
+   "org": "報道：TechCrunch（Anthony Ha記者）／元の報道：Bloomberg、Financial Times",
+   "published": "2026-11-28",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "note": "元記事",
+   "image": "",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  }
+ ]
+}
