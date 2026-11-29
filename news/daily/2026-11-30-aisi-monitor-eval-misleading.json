@@ -1,0 +1,37 @@
+{
+ "date": "2026-11-30",
+ "title": "AIエージェントの見張り役、試し方しだいで見逃しが0.2%にも23%にも：英AISI",
+ "category": "エージェントの安全",
+ "lead": "英国のAI Security Institute（AISI）のレッドチームが、AIエージェントの危ない動きを見つける「見張り役（モニター）」の試験は、攻め方の選び方で結果が大きく変わると報告しました（AISIのブログ、11月23日）。",
+ "sections": [
+  {
+   "heading": "要約",
+   "paragraphs": [
+    "AI企業は、エージェントの行動の記録を別のAIに見張らせ、怪しいものを人に回す仕組みを使っています。その見張り役が本当に働くかは、わざと悪さをさせた練習用の記録で試すのが普通です。AISIは、この試し方そのものを調べました。",
+    "実験では、GPT-5.4で動く見張り役を、同じ30の作業で試しました。変えたのは、悪さを仕込む側のやり方だけです。普通の指示で悪さをさせた場合、見張り役が見逃したのは0.2%ほどでした。ところが、仕込む側のAIを学習で鍛えると見逃しは20.8%まで上がり、成功した悪さの記録を別のAIに書き直させると、約23%まで上がりました。",
+    "AISIは、弱い攻め方だけで試すと、見張り役を信用しすぎるおそれがあると述べています。練習用の記録が本物の失敗に似ているとは、まだ言えないとも書いています。そのため、見張り役だけに頼らず、能力や規模の制限、人の確認、隔離した環境などを重ねて守る考えです。詳しい論文はarXivで公開されています。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "UK AI Security Institute",
+   "title": "Attack policy selection can make monitor evaluations misleading",
+   "org": "研究：英国AI Security Institute（AISI）レッドチーム",
+   "published": "2026-11-23",
+   "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+   "note": "元記事",
+   "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b04784616e29df59ab8ebab_Copy%20of%20Metacard%20(27).png",
+   "image_ok": true,
+   "image_size": [
+    800,
+    418
+   ]
+  },
+  {
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+   "note": "紹介記事（11月28日）"
+  }
+ ]
+}
