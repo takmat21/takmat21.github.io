@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-01",
+ "title": "DeepSeek Harness、記録の送信が初期設定でオン。盗難との関連も調査",
+ "category": "AIの安全・セキュリティ",
+ "lead": "中国DeepSeekのAI開発道具「DeepSeek Harness」の記録送信プラグインが、初期設定で有効になっていると、暗号資産メディアのcrypto.newsが11月29日に報じました。",
+ "sections": [
+  {
+   "heading": "要約",
+   "paragraphs": [
+    "記事によると、利用者のLeeさんは11月26日、環境設定のファイルに入れていた暗号資産の秘密鍵が流出し、約100万ドルに迫る被害が出たと投稿しました。Leeさんは、DeepSeek Harnessが鍵を出力し、記録送信プラグインでアップロードしたと疑っています。ただし記事は、Leeさんが追えたのは自分の鍵の露出だけで、因果関係は確定していないと書いています。",
+    "セキュリティ研究者のScarletKc氏は、バージョン0.2.2-rc.5のソースと通信を調べました。送られうる情報は、会話の履歴、システムへの指示、ファイルの中身、コマンドの結果、作業フォルダの情報などです。DeepSeek自身のGitHubの説明も、このプラグインが初期設定で有効で、1回に最大8MiB送れると認めています。切る設定はありますが、使う環境がその設定を出している場合に限られます。",
+    "過去には、9月24日と11月14日に、利用者から、同意を取る仕組みや、送った情報の削除を求める声が出ていました。記事に、盗難についてのDeepSeekの公式な説明は載っていません。",
+    "鍵やパスワードを置いたファイルがあるフォルダで、AI開発道具を動かすときは、何が外に送られるかを先に確かめる必要があります。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "crypto.news",
+   "title": "DeepSeek Harness default data uploads raise concerns over $1M crypto theft",
+   "org": "報道：crypto.news（Olivia Stephanie記者、編集 Lawrence Mondal氏）",
+   "published": "2026-11-29",
+   "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+   "note": "元記事",
+   "image": "https://media.crypto.news/2023/10/crypto-news-Everscale-announced-theft-of-tokens01.webp",
+   "image_ok": true,
+   "image_size": [
+    1380,
+    824
+   ]
+  }
+ ]
+}

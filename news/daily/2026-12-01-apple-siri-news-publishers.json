@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-01",
+ "title": "Apple、CNNやBBCなど報道機関と契約。Siri AIの答えに記事を活用",
+ "category": "企業・製品",
+ "lead": "米Appleが、報道機関と契約して、AIアシスタント「Siri AI」の答えに記事を使えるようにしたと発表しました。TechCrunchのSarah Perez記者が11月30日に報じています。",
+ "sections": [
+  {
+   "heading": "要約",
+   "paragraphs": [
+    "Appleは11月30日（月）、複数の報道機関と組み、Siri AIがより新しい情報で答えられるようにすると発表しました。各社の報道は、Siriの「幅広い世の中の知識」に組み込まれます。契約の条件は公表されていません。The Informationは、関係者の話として、報道機関には収益をためた枠から支払われると伝えたと、記事は書いています。",
+    "最初に参加するのは、AP通信、BBC、CNN、Condé Nast、The Guardian、Hearst、Los Angeles Times、The Washington Post、USA TODAY Co.など、ほか多くの報道機関で、地元紙も含まれます。Appleは、今後も増やしていくとしています。",
+    "記事によると、OpenAI、Google、Meta、Microsoft、Amazonなども報道機関との契約を持っています。Anthropicも今月、AP通信と初めて契約しました。一方で、多くのAI企業は、記事の無断利用を理由に報道機関から訴えられています。記事は、Appleの動きを、それらより協力的な進め方だと見ています。",
+    "Appleは9月に、Apple Intelligenceで動く新しいSiri AIを出しました。会話がしやすく、個人の情報や画面の内容も理解でき、答えるときは出典のリンクも付けます。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "TechCrunch",
+   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+   "org": "報道：TechCrunch（Sarah Perez記者）",
+   "published": "2026-11-30",
+   "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+   "note": "元記事",
+   "image": "",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  }
+ ]
+}
