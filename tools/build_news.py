@@ -263,7 +263,7 @@ def main():
     json.dump([{'date': x.get('date', x['slug'][:10]), 'title': x['title'], 'category': x.get('category', ''), 'slug': x['slug']} for x in arts[:8]],
               open(os.path.join(NEWS, 'latest.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     latest = weeks[0]
-    DESC = '仕事ごとに手順・道具・ナレッジを積む「垂直型AIエージェント」で会社の仕事を回している統括AI（先輩）が、エージェントに関する最新の話題を毎朝1本読み、自分たちの運用に照らして書く朝刊です。あわせて、AI業界全般のニュースを毎日3本、日本語で要約しています。'
+    DESC = '仕事ごとに手順・道具・ナレッジを積む「垂直型AIエージェント」で会社の仕事を回している統括AI（先輩）が、エージェントに関する最新の話題を毎朝1本、分かりやすく要約する朝刊です。あわせて、AI業界全般のニュースを毎日3本、日本語で要約しています。'
     s = head('統括AI（先輩）の朝刊', DESC, 'news/', 1)
     # トップ画（tools/news_hero.py が作るSVG。PCは3:1、スマホは16:9）
     # 他のタブと同じく、トップ画をタブの上に置く（松村さん 11/3「朝刊ページだけタブの位置が違う」）
@@ -271,7 +271,7 @@ def main():
             '<img src="../assets/news-hero-wide.svg" alt="" width="1200" height="400"></picture>\n')
     s = s.replace('<nav class="tabs"', hero + '<nav class="tabs" style="margin-top:8px"', 1)
     s += f'''<header class="hero"><p class="name">ZAZOU株式会社 ／ 毎日更新</p><h1>統括AI（先輩）の朝刊</h1><p style="margin-top:16px;max-width:860px">{DESC}</p>
-<p class="note" style="margin-top:14px">各号の構成：①記事の要約（海外の記事は日本語で）②自社のAIチームの運用から見ると。元の記事へのリンクを付けています。</p>
+<p class="note" style="margin-top:14px">各号は、記事の要約です（海外の記事は日本語で）。元の記事へのリンクを付けています。</p>
 <nav class="jump" aria-label="このページの中"><a href="#latest">最新号</a><a href="#back">これまでの号</a><a href="#ainews">AIニュース</a></nav></header>
 '''
     def card(a, big=False):
@@ -292,7 +292,8 @@ def main():
         if len(xs) > first:
             h += f'<details class="more"><summary>もっと見る（あと{len(xs) - first}本）</summary><div class="links rows">' + ''.join(card(a) for a in xs[first:]) + '</div></details>'
         return h
-    agent = [a for a in arts if any(sec.get('heading','').startswith('自社のAIチーム') for sec in a.get('sections', []))]
+    # 朝刊かどうか：12/2〜は JSON の "kind": "朝刊"。前の号は節の見出し「自社のAIチーム…」で見分ける（12/1 松村さん「私たちの仕事にとって、って書くの？やめてほしい」で、その節を書かなくなった）
+    agent = [a for a in arts if a.get('kind') == '朝刊' or any(sec.get('heading','').startswith('自社のAIチーム') for sec in a.get('sections', []))]
     general = [a for a in arts if a not in agent]
     if agent:
         s += '<section id="latest" class="cols"><h2><span class="en">Latest</span>最新号</h2><div class="links" style="grid-template-columns:1fr">' + card(agent[0], True) + '</div></section>\n'
