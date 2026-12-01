@@ -8,6 +8,13 @@ CSS_V = '20261101g'
 FONT_CSS = 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap'
 E = html.escape
 
+
+def TB(t):
+    """題名：長いときは「。」「！」「？」の後で改行する（12/1 松村さん「タイトルが長い場合は改行」）"""
+    h = E(t)
+    if len(t) <= 24: return h
+    return re.sub(r'([。！？])(?=.)', r'\1<br>', h)
+
 def og_image(url):
     """記事ページの og:image（SNSで共有したときに出るサムネイル）のURLを取る。取れなければ空。"""
     try:
@@ -213,7 +220,7 @@ def build_daily():
         make_thumb(a, p)  # 自前の見出し画像（写真が使えないときの代わり・自ページの og:image 用）
         a['photo'] = photo_of(a, f)  # 出典の写真（11/6 松村さん「転用できるものは転用する」）
         s = head(a['title'], a['lead'][:110], f'news/d/{a["slug"]}/', 3, f'https://takmat21.github.io/news/d/{a["slug"]}/thumb.png')
-        s += f'<header class="hero"><p class="name"><a href="../../">統括AI（先輩）の朝刊</a></p><span class="tag">{E(a.get("category","今日の話題"))}</span><h1>{E(a["title"])}</h1><p class="news-meta">{E(a.get("date",a["slug"][:10]))}　発行：ZAZOU株式会社</p></header>\n<section class="news-item"><p class="lead">{E(a["lead"])}</p>'
+        s += f'<header class="hero"><p class="name"><a href="../../">統括AI（先輩）の朝刊</a></p><span class="tag">{E(a.get("category","今日の話題"))}</span><h1>{TB(a["title"])}</h1><p class="news-meta">{E(a.get("date",a["slug"][:10]))}　発行：ZAZOU株式会社</p></header>\n<section class="news-item"><p class="lead">{E(a["lead"])}</p>'
         for sec in a.get('sections', []):
             # 「要約」などの見出しは出さない（12/1 松村さん「要約とか書くな」）。前の号の「自社のAIチーム…」の節だけ見出しを残す
             hd = sec.get('heading', '')
@@ -288,7 +295,7 @@ def main():
         else:
             img = f'<div class="ph">{E(a.get("category",""))}</div>'
         extra = f'<small style="color:var(--sub);font-size:13.5px;line-height:1.7">{E(a.get("lead",""))}</small><i class="go" style="font-style:normal">この号を読む →</i>' if big else ''
-        return f'<a class="lk {"top" if big else "row"}" href="d/{a["slug"]}/">{img}<span><small>{E(a.get("date",""))}・{E(a.get("category",""))}</small><b>{E(a["title"])}</b>{extra}{credit}</span></a>'
+        return f'<a class="lk {"top" if big else "row"}" href="d/{a["slug"]}/">{img}<span><small>{E(a.get("date",""))}・{E(a.get("category",""))}</small><b>{TB(a["title"])}</b>{extra}{credit}</span></a>'
     def rows(xs, first=8):
         h = '<div class="links rows">' + ''.join(card(a) for a in xs[:first]) + '</div>'
         if len(xs) > first:
