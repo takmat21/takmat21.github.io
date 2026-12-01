@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-02",
+ "title": "Google、検索履歴をAIの訓練に使わない設定を追加。履歴を残すか、訓練を断るかの二択をやめる",
+ "category": "プライバシー",
+ "lead": "米Googleは11月30日、検索などの利用履歴を残したまま、その履歴を生成AIの訓練に使わせない設定を加えると公式ブログで発表した。これまでは訓練を断るには履歴そのものを止めるしかなく、消費者団体から批判が出ていた。米TechCrunchのSarah Perez記者は、Googleが方針を撤回したと報じた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "問題になっていたのは、Googleが2026年に導入した方針だ。TechCrunchが7月に伝えた内容では、Googleは検索、地図、ショッピング、フライト、ホテル、ニュース、翻訳といったサービスの利用履歴を、自社のAIモデルの訓練に使えるようにした。利用者が断る方法は「検索サービスの履歴」をまるごと止めることだけで、訓練だけを断る独立した設定はなかった。履歴を止めると、過去の検索を見返したり、それに基づくおすすめを受けたりすることもできなくなる。記事はこれを「全部か無か」の選択だったと表現している。",
+    "今回の発表で、履歴の記録と訓練への利用が切り離される。新しい設定では、履歴は残したまま、検索サービスでの「今後の」利用が生成AIの訓練に使われないよう選べる。Googleのブログは対象を検索、地図、ショッピングと書いており、設定は利用履歴の管理画面（myactivity.google.com）から変える。世界で数か月かけて順に提供するとしており、具体的な日付は示していない。",
+    "ブログが触れているのは今後の利用だけで、すでに集めたデータや、すでに訓練に使ったデータの扱いについては何も書いていない。Googleは方針を変えた理由も説明しておらず、TechCrunchのコメント依頼にもすぐには答えなかった。",
+    "批判の声は夏から続いていた。米国の電子フロンティア財団（EFF、ネット上の権利を守る非営利団体）と米国消費者連盟は、データを守る手間を消費者に押しつけるものだと懸念を示していた。8月26日には消費者保護を扱う法律事務所Migliaccio & Rathodが、利用者の画像、ファイル、音声、動画などが、はっきりした理解や同意のないまま訓練に使われていないかの調査を始めると発表し、プライバシーの侵害や不公正な取引にあたる可能性を挙げていた。",
+    "今回の変更で、訓練を断るために履歴の便利さを手放す必要はなくなる。ただし設定が届くのは数か月先で、過去のデータの扱いも分からないままだ。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "TechCrunch",
+   "title": "Google backtracks on controversial AI training policy",
+   "org": "報道：TechCrunch（Sarah Perez記者）",
+   "published": "2026-11-30",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "note": "元記事",
+   "image": "",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  },
+  {
+   "source": "Google（The Keyword）",
+   "title": "We're rolling out a new model training control for Search Services History",
+   "org": "発表：Google",
+   "published": "2026-11-30",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "note": "公式発表"
+  }
+ ]
+}

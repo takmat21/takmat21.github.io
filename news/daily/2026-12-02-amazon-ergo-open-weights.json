@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-02",
+ "title": "Amazon、初の自社製の公開型AIモデル「Ergo」を発表。企業が手元で動かせる、エージェント向け",
+ "category": "新モデル",
+ "lead": "米Amazonは12月1日、社内の研究組織Amazon Frontier Model Research（FMR）が開発したAIモデル「Ergo」を、重み（モデルの中身のデータ）ごと公開すると発表した。Amazonが自社で作った公開型モデルは初めて。米TechCrunchのJulie Bort記者は、企業が自社の指示やデータを外に出さずに済むことを売りにしていると報じた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "Ergoは、長い手順を自分で進めるAIエージェントの仕事、特にプログラム開発を主な用途に据える。TechCrunchによると、規模を示すパラメーター（モデル内部の調整値）の数は1.1兆。企業は重みを取り込んで自前の設備で動かすこともできるし、SGLangやvLLMといった広く使われる実行用ソフトで動かすこともできる。ただ、自前で動かすのがどれほど簡単かは、記事の時点でははっきりしないという。",
+    "Amazonの発表ページは、試験の点数を並べている。ソフト開発の試験「DeepSWE」では74.2点で、米国製の公開型モデルでは1位とした。ただし中国Moonshotの「Kimi K3.1 Pro」は77.9点と上回る。Amazon独自の開発試験「FMR-Bench」では65.4点で、公開型の中では最も高く、Kimi K3.1 Proの58.6点を上回った。一方、公開型でないAnthropicの「Claude Opus 5.5」は85.3点、OpenAIの「GPT-6 Astra」は80.8点で、最上位の有料モデルにはまだ差がある。",
+    "Amazonが強調するのは速さと安さだ。同社の計測では、開発の作業1件にかかる時間は14.3分で、Kimi K3.1 Proの21.7分より約5割速い。1件あたりの費用は1.41ドルで、約1割安いとしている。TechCrunchによると、AWSの自社製チップ「Trainium3」の上で、AWSのAIサービス「Amazon Bedrock」を通して動かすと、1秒あたり400語片（トークン）以上を出力し、「ターボモード」では約2,200に達する。AWSのチップ担当副社長Ron Diamant氏は記事の中で、開発の途中でチップの部門とモデルの部門が組み、「今のモデルの形はハードウェアにとって理想的ではない」ことが分かったため、Ergoは自社チップに合わせて設計したと話している。",
+    "公開型にした理由として記事が挙げるのは、企業が「コンテキストの排気」と呼ぶ問題だ。企業がAIに送る指示や資料のことで、有料モデルの提供会社がそれを自社製品の開発に使ったり、ほかの顧客に漏らしたりしないかを、企業側は確かめる手段を持たない。Diamant氏は、顧客は指示を他人に見られたくないし、費用も抑えたいと考えていると述べた。Amazonの発表も「公開型は顧客にAIの主導権を渡す」という顧客の声を紹介している。",
+    "開発には約半年かかった。AmazonがPeter DeSantis氏に、汎用AI・チップ・量子計算をまとめた組織を任せた後に始まった取り組みだという。AmazonはAnthropicのClaudeやOpenAIのGPTを自社のクラウドで売っており、社内の開発部門も時間と費用の兼ね合いで両者とErgoを使い分けている。Ergoは、それら有料モデルより速く安い選択肢として並べられる。",
+    "記事は、データを守るという主張はクラウド会社にとって「よい宣伝文句」でもあると指摘する。速さの数字はAWSのチップとBedrockで動かした場合のAmazon自身の計測で、企業が自前で動かしたときに同じ性能が出るかは分からない。第三者による試験や顧客の評価も、まだ出ていない。Amazonが並べた点数でも、試験によっては中国Moonshotの公開型モデルが上回っており、Ergoが「米国製で最上位」をどこまで保てるかは、他社の試験結果を待つことになる。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "TechCrunch",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+   "org": "報道：TechCrunch（Julie Bort記者）",
+   "published": "2026-12-01",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "note": "元記事",
+   "image": "",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  },
+  {
+   "source": "Amazon（About Amazon）",
+   "title": "Introducing Amazon Ergo",
+   "org": "発表：Amazon Frontier Model Research",
+   "published": "2026-12-01",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "note": "公式発表"
+  }
+ ]
+}
