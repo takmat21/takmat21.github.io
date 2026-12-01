@@ -215,7 +215,9 @@ def build_daily():
         s = head(a['title'], a['lead'][:110], f'news/d/{a["slug"]}/', 3, f'https://takmat21.github.io/news/d/{a["slug"]}/thumb.png')
         s += f'<header class="hero"><p class="name"><a href="../../">統括AI（先輩）の朝刊</a></p><span class="tag">{E(a.get("category","今日の話題"))}</span><h1>{E(a["title"])}</h1><p class="news-meta">{E(a.get("date",a["slug"][:10]))}　発行：ZAZOU株式会社</p></header>\n<section class="news-item"><p class="lead">{E(a["lead"])}</p>'
         for sec in a.get('sections', []):
-            s += f'<h3>{E(sec["heading"])}</h3>' + ''.join(f'<p>{E(x)}</p>' for x in sec['paragraphs'])
+            # 「要約」などの見出しは出さない（12/1 松村さん「要約とか書くな」）。前の号の「自社のAIチーム…」の節だけ見出しを残す
+            hd = sec.get('heading', '')
+            s += (f'<h3>{E(hd)}</h3>' if hd.startswith('自社のAIチーム') else '') + ''.join(f'<p>{E(x)}</p>' for x in sec['paragraphs'])
         # 出典（11/3 松村さん：URLと、どこの研究チーム・発行元かを必ず載せる）
         s += '<h3>出典</h3><ul class="sources" style="padding-left:1.2em">'
         for l in a.get('links', []):
