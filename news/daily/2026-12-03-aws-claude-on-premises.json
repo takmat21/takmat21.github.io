@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-03",
+ "title": "AWS、AnthropicのClaudeを企業の自社データセンターで提供へ。初の「手元で動くClaude」",
+ "category": "企業の導入",
+ "lead": "米Amazon Web Services（AWS）とAnthropicは、年次会議「re:Invent」で、企業が自社のデータセンターでAnthropicのAI「Claude」を動かせるようにすると発表した。Claudeがクラウドの外、利用企業の施設内に置かれるのは初めて。米TechCrunchのJulie Bort記者が報じた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "提供は2つのサービスを通じて行う。1つは「AI Factories」で、AWSのAIの仕組み一式を利用企業のデータセンターの中に置き、AWSが運用まで引き受けるサービスだ。以前はプライベートクラウド（その企業専用のクラウド）と呼ばれていた。計算にはAWS自社開発の半導体Trainium、Nvidia製のGPU、またはその両方を使え、ネットワーク、記憶装置、データベースなど、普段はクラウドで使うAWSのサービスも一緒に入る。企業が用意するのは電源と置き場所だけで、それ以外はAmazonが用意して管理する。",
+    "もう1つはAWSのAI基盤「Bedrock」で、あわせて「Claude Managed Agents for Amazon Bedrock」も発表された。企業が自社のAWS環境の中で、Claudeを使ったAIエージェント（自分で手順を考えて作業を進めるAI）を動かせるサービスだ。",
+    "鍵になるのは、作業を互いに切り離すAmazon自社製の装置「Nitro」の新版v7だ。記事によると、この仕組みにより、企業が入力した指示、AIの出力、上げたファイルは、モデルを作った会社（Anthropic）もAWSも見ることができない。そのため両社とも、企業の利用から生まれるデータをモデルの訓練や競合製品づくりに使えない。Amazonは、Nitro v7があることが、Anthropicが初めて社外の施設にClaudeを置くことを認めた理由の1つだとしている。ただし、この仕組みの説明はAmazonによるもので、記事は独自には確かめていない。",
+    "背景には企業の好みの変化がある。記事は、企業の間で、中身の重みを入手して自社の機械で動かせる「公開型」のモデルを好む動きが強まっていると指摘する。Amazonも12月1日、初の自社製の公開型モデル「Ergo」を発表している。中身を公開していないClaudeを企業の施設に置けるようにすることで、Anthropicは、規制が厳しく外部のクラウドを使いにくい大組織にも入り込める、というのが記者の見方だ。",
+    "記事には、料金、提供開始の時期、最初に使う企業の名前は書かれていない。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "TechCrunch",
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "org": "報道：TechCrunch（Julie Bort記者）／発表：Amazon Web Services、Anthropic",
+   "published": "2026-12-02",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "note": "元記事",
+   "image": "",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  }
+ ]
+}
