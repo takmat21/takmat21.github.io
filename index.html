@@ -641,7 +641,7 @@
 
   <p class="note">道具についての解説記事は、<a href="#paper">論文・記事タブ</a>にまとめています。</p>
   <p class="group" id="tools-watch">見ている情報源：実践している人の動画</p>
-  <p class="note">Claude と Claude Code の使い方を、手順つきで見せている動画です。2026年11月11日に14本、11月25日に13本の内容をAI（Gemini）に書き出させて読みました。動画の中の道具や機能は、公式の説明で確かめてから使います。週に1回、新しい回を確かめてここを直します。</p>
+  <p class="note">Claude と Claude Code の使い方を、手順つきで見せている動画です。2026年11月11日に14本、11月25日に13本、12月2日に10本の内容をAI（Gemini）に書き出させて読みました。動画の中の道具や機能は、公式の説明で確かめてから使います。週に1回、新しい回を確かめてここを直します。</p>
   <ul class="rows">
     <li><a class="row" href="https://www.youtube.com/@ai-gyomu-lab"><span class="t">AI業務自動化ラボ｜Kento</span><span class="m">YouTube ↗</span><span class="d">海外の解説者の話を、日本語の音声・字幕・章の見出しつきで紹介しているチャンネル。1本1テーマで、ほぼ毎日。元の解説者は下のとおりです。</span></a></li>
     <li><a class="row" href="https://www.youtube.com/@sharbelxyz"><span class="t">Sharbel A.</span><span class="m">元の解説者 ↗</span><span class="d">「仕事ごとにAIを増やさず、1つのAIにスキルを足して育てる」。スキルを作る3つの方法（手で書く／AIと対話して作る／画面の録画から作る）。英語。</span></a></li>
@@ -654,6 +654,7 @@
     <li><a class="row" href="https://www.youtube.com/@aiDotEngineer"><span class="t">Lydia Hallie（Anthropic）</span><span class="m">元の解説者 ↗</span><span class="d">AI Engineer の講演「Rethinking Claude Code Best Practices」。AIにつきっきりで指示する人から、決まり・禁止の線・自動の点検を先に整えて任せる管理役へ。英語。</span></a></li>
     <li><a class="row" href="https://www.youtube.com/@ImanGadzhi"><span class="t">Iman Gadzhi</span><span class="m">元の解説者 ↗</span><span class="d">Claude をチャットだけで使わず、記憶・コネクタ・スキル・定時作業へと4段階で使い方を広げる話。英語。</span></a></li>
     <li><a class="row" href="https://www.youtube.com/@BrettMalinowski"><span class="t">Brett Malinowski</span><span class="m">元の解説者 ↗</span><span class="d">実績が無いうちは、相手の会社に合わせた見本の画像・動画を先に作って見せ、仕事を取る進め方。英語。</span></a></li>
+    <li><a class="row" href="https://www.youtube.com/@NetworkChuck"><span class="t">NetworkChuck</span><span class="m">元の解説者 ↗</span><span class="d">借りたサーバーに、AIの作業場所を自分で建てる回（n8n の Nod、コード置き場の Gitea）。パスワードの入力を切り、防火壁と2段階の確認を先に整える手順。英語。</span></a></li>
   </ul>
   <p class="group">動画から拾った、自社で確かめること</p>
   <ul class="rows">
@@ -667,6 +668,9 @@
     <li><div class="row"><span class="t">任せる前に「絶対にしない」を書いておく</span><span class="m">公式で確認</span><span class="d">自動で進めるモードに、言われても止める動き（hard_deny）と、信頼してよい場所（environment）を書ける（公式の説明で確認）。送信・お金・削除をAIが自分で行わない、という自社の決まりを設定にも写せるかを確かめます。</span></div></li>
     <li><div class="row"><span class="t">Code Mode（道具を1回のコードでまとめて呼ぶ）</span><span class="m">公式で確認・試験中の機能</span><span class="d">AIが道具を1つずつ呼ばず、短いコードで何回分もまとめて動かす機能（公式の説明で確認。試験中で、端末の画面だけ。クラウドの作業では使えない）。動画の「トークン71%減」は動画の数字で、未確認です。</span></div></li>
     <li><div class="row"><span class="t">見本を先に作って、仕事を取る</span><span class="m">確かめ中</span><span class="d">実績が無い分野は、相手に合わせた見本を先に作って見せる。自社の応募でも同じ形（必須の経験が足りないときは見本を作る）で進めています。</span></div></li>
+    <li><a class="row" href="https://blog.n8n.io/meet-nod/"><span class="t">「頼んでいない送信・支払い・削除」の前に聞くAI（Nod）</span><span class="m">公式で確認・試験公開 ↗</span><span class="d">n8n Labs の個人用エージェント。自分専用の画面とブラウザで動き、パスワードやカードはAIに見せずに入れる（公式の説明で確認。2026年11月の試験公開）。自社の「送信・お金・削除は人が行う」と同じ考え。止める判断も別のAIが行うので、見落としはあり得ます。</span></a></li>
+    <li><div class="row"><span class="t">サイトのSEO点検・安全点検をスキルで行う</span><span class="m">説明書で確認・未導入</span><span class="d">claude-seo（SEOの点検）と Cloudflare の security-audit-skill（コードの安全点検）。どちらも公開の説明書で中身と使用条件（MIT）を確認。ラボと設計サイトの点検に使えるかを、入れる前に確かめます。</span></div></li>
+    <li><div class="row"><span class="t">アーティファクトをPCのアプリにして、チームで直す</span><span class="m">未確認</span><span class="d">動画では、Claude で作った画面をPCのアプリとして入れ、共有先のコメントで Claude に直させていた。アプリとして入れる機能は、公式の説明でまだ見つけられていません。</span></div></li>
 </ul>
   <p class="note">道具は増やしすぎると、AIが迷ったり費用が増えたりします。使わなくなったものは外し、この一覧も合わせて直します。</p>
 
