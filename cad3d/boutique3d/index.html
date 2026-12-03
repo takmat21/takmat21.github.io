@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja"><head>
+
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>店舗デザインの見本｜宝飾・時計のブティック</title>
+<meta name="description" content="宝飾・時計のブティック（提案例のブランド）の店内を、立体で見られる見本です。指やマウスで回して見られます。">
+<meta name="robots" content="noindex">
+<style>
+:root{--ink:#1d1b18;--sub:#7a736a;--bg:#efece6;--line:#d8d2c8;--acc:#9c7a3c}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow:hidden}
+#stage{position:absolute;inset:0;touch-action:none}canvas{display:block;width:100%;height:100%}
+.ttl{position:absolute;left:22px;top:18px;pointer-events:none}.ttl small{display:block;font-size:11px;letter-spacing:.28em;color:var(--acc);font-weight:700}
+.ttl h1{margin:4px 0 2px;font-size:22px;font-weight:600;letter-spacing:.06em}.ttl p{margin:0;font-size:12px;color:var(--sub)}
+.mat{position:absolute;right:18px;top:18px;width:236px;background:rgba(255,253,249,.88);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:12px}
+.mat b{display:block;font-size:10.5px;letter-spacing:.22em;color:var(--sub);margin-bottom:8px}.mat div{display:flex;align-items:center;gap:9px;margin:6px 0;line-height:1.35}
+.mat i{flex:0 0 22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.12)}
+.bar{position:absolute;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:12px 12px calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,rgba(239,236,230,.95) 45%)}
+button,.dl{font:inherit;font-size:13.5px;font-weight:600;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ink);background:rgba(255,253,249,.9);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.on{background:var(--ink);color:#fff}.dl{border-color:var(--acc);color:var(--acc)}
+.hint{position:absolute;bottom:84px;left:50%;transform:translateX(-50%);background:rgba(29,27,24,.8);color:#fff;font-size:12.5px;padding:6px 14px;border-radius:999px;white-space:nowrap;pointer-events:none;transition:opacity .6s}
+#err{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:24px;text-align:center;color:var(--sub)}
+@media(max-width:720px){.mat{display:none}.ttl h1{font-size:18px}.hint{bottom:132px}}
+body.shot .ttl,body.shot .mat,body.shot .bar,body.shot .hint{display:none}
+</style>
+<meta property="og:title" content="店舗デザインの見本｜宝飾・時計のブティック">
+<meta property="og:description" content="宝飾・時計のブティック（提案例のブランド）の店内を、立体で見られる見本です。指やマウスで回して見られます。">
+<meta property="og:type" content="website">
+
+
+<style id="z3d-gate-css">#z3d-gate{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px 16px;background:#eef1f4;text-align:center;font-family:"Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;color:#1d2329}#z3d-gate img{display:block;width:min(720px,92vw);height:auto;aspect-ratio:8/5;object-fit:cover;border:1px solid #d6dce2;border-radius:8px;background:#fff}#z3d-gate p{margin:0;font-size:14px;color:#5d6873;max-width:34em}#z3d-gate button{font:inherit;font-size:16px;font-weight:700;min-height:48px;padding:10px 28px;border-radius:6px;border:0;background:#24344f;color:#fff;cursor:pointer}#z3d-gate button:focus-visible{outline:3px solid #24344f;outline-offset:3px}</style></head><body>
+<div id="stage"></div>
+<div class="ttl"><small>BOUTIQUE DESIGN SAMPLE</small><h1>宝飾・時計のブティック</h1><p>約115㎡（9,600×12,000）　天井高 3,300　提案例のブランド MAISON NORDE</p></div>
+<div class="mat"><b>MATERIALS</b>
+<div><i style="background:#ece8e1"></i>床 F-01｜白大理石 800角（入口の中心線に目地）</div>
+<div><i style="background:#2a2a2d"></i>床 F-02｜黒大理石の帯 150</div>
+<div><i style="background:#f1ebdf"></i>壁 W-01｜アイボリーの塗装パネル</div>
+<div><i style="background:#b89150"></i>壁 W-02・金物 M-01｜真鍮のヘアライン</div>
+<div><i style="background:#cfe1e6"></i>ショーケース｜高透過ガラス・LED</div>
+<div><i style="background:#8e7b69"></i>VIPサロン W-03｜布張りパネル</div>
+</div>
+<div class="hint" id="hint">ドラッグで回す ／ ピンチ・ホイールで拡大</div>
+<div class="bar"><button data-v="enter" class="on">入口から</button><button data-v="brand">ブランドウォール</button><button data-v="case">ショーケース</button><button data-v="vip">VIPサロン</button><button data-v="top">真上から</button><button id="spin">自動で回す</button><button id="ceilbtn">天井：なし</button></div>
+<div id="err">この端末では立体を表示できませんでした。「図面PDF」をご覧ください。</div>
+<script id="lyt" type="application/json">{"W": 9600, "D": 12000, "CH": 3300, "SOFF": 3000, "SALES": 8400, "entry": [4000, 5600], "windows": [[300, 3600], [6000, 9300]], "winD": 900, "vit_l": [[1350, 3450], [3450, 5550], [5550, 7650]], "vitD": 500, "vitH": 2400, "islands": [[1500, 2700], [1500, 5100], [6600, 2700], [6600, 5100]], "isW": 1500, "isD": 600, "isH": 950, "table": [4800, 4200, 1200], "brand": [3600, 6000], "bohDoor": [2400, 3300], "vipDoor": [8100, 9000], "vip": [6150, 8550, 9600, 12000], "safe": [0, 10050, 2400, 12000], "coffer": [1500, 1500, 8100, 7500]}</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<div id="z3d-gate"><img src="../boutique.webp" width="800" height="500" alt="3Dの見本の絵（押すと回して見られる3Dを読みこみます）"><button type="button" id="z3d-go">3Dを読みこんで回して見る</button><p>3Dは、ボタンを押してから読みこみます（ページを早く開くため）。<br>図面のPDFは、3Dを読みこんだ後の下のボタンから開けます。</p></div><script>(function(){var b=document.getElementById("z3d-go");if(!b)return;b.addEventListener("click",function(){b.disabled=true;b.textContent="読みこみ中…";var s=document.createElement("script");s.type="module";s.src="viewer.js?v=1127";s.onload=function(){var g=document.getElementById("z3d-gate");if(g)g.remove();};s.onerror=function(){b.disabled=false;b.textContent="読みこめませんでした。もう一度押す";};document.body.appendChild(s);});})();</script></body></html>

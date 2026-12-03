@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内装デザインの見本｜オフィス ラウンジ・受付</title>
+<meta name="description" content="オフィスのラウンジと受付の内装を、立体で見られる見本です。指やマウスで回して見られます。提案例の区画で作っています。">
+<meta name="robots" content="noindex">
+
+<style>
+:root{--ink:#26221d;--sub:#7a7166;--bg:#efe9df;--line:#d9d0c2;--acc:#b5633f}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow:hidden}
+#stage{position:absolute;inset:0;touch-action:none}
+canvas{display:block;width:100%;height:100%}
+.ttl{position:absolute;left:22px;top:18px;pointer-events:none}
+.ttl small{display:block;font-size:11px;letter-spacing:.28em;color:var(--acc);font-weight:700}
+.ttl h1{margin:4px 0 2px;font-size:22px;font-weight:600;letter-spacing:.06em}
+.ttl p{margin:0;font-size:12px;color:var(--sub)}
+.mat{position:absolute;right:18px;top:18px;width:230px;background:rgba(255,252,246,.86);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:12px}
+.mat b{display:block;font-size:10.5px;letter-spacing:.22em;color:var(--sub);margin-bottom:8px}
+.mat div{display:flex;align-items:center;gap:9px;margin:6px 0;line-height:1.35}
+.mat i{flex:0 0 22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.12)}
+.bar{position:absolute;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:12px 12px calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,rgba(239,233,223,.94) 45%)}
+button,.dl{font:inherit;font-size:13.5px;font-weight:600;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ink);background:rgba(255,252,246,.9);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.on{background:var(--ink);color:#fff}
+.dl{border-color:var(--acc);color:var(--acc)}
+.hint{position:absolute;bottom:84px;left:50%;transform:translateX(-50%);background:rgba(38,34,29,.8);color:#fff;font-size:12.5px;padding:6px 14px;border-radius:999px;white-space:nowrap;pointer-events:none;transition:opacity .6s}
+#err{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:24px;text-align:center;font-size:14px;color:var(--sub)}
+@media(max-width:720px){.mat{display:none}.ttl h1{font-size:18px}.hint{bottom:132px}}
+body.shot .ttl,body.shot .mat,body.shot .bar,body.shot .hint{display:none}
+</style>
+
+<meta property="og:title" content="内装デザインの見本｜オフィス ラウンジ・受付">
+<meta property="og:description" content="オフィスのラウンジと受付の内装を、立体で見られる見本です。指やマウスで回して見られます。提案例の区画で作っています。">
+<meta property="og:type" content="website">
+
+
+<style id="z3d-gate-css">#z3d-gate{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px 16px;background:#eef1f4;text-align:center;font-family:"Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;color:#1d2329}#z3d-gate img{display:block;width:min(720px,92vw);height:auto;aspect-ratio:8/5;object-fit:cover;border:1px solid #d6dce2;border-radius:8px;background:#fff}#z3d-gate p{margin:0;font-size:14px;color:#5d6873;max-width:34em}#z3d-gate button{font:inherit;font-size:16px;font-weight:700;min-height:48px;padding:10px 28px;border-radius:6px;border:0;background:#24344f;color:#fff;cursor:pointer}#z3d-gate button:focus-visible{outline:3px solid #24344f;outline-offset:3px}</style></head>
+<body>
+<div id="stage"></div>
+<div class="ttl"><small>INTERIOR DESIGN SAMPLE</small><h1>オフィス ラウンジ・受付</h1><p>約58㎡（9,000×6,400mm）　天井高 2,800mm　提案例の区画</p></div>
+<div class="mat"><b>MATERIALS</b>
+<div><i style="background:#c9a57a"></i>床｜オーク ヘリンボーン張り</div>
+<div><i style="background:#f1ebe0"></i>壁｜左官調の塗装 アイボリー</div>
+<div><i style="background:#b9905f"></i>壁｜オークのリブパネル</div>
+<div><i style="background:#b5633f"></i>ニッチ・カウンター｜テラコッタ</div>
+<div><i style="background:#ece5d8"></i>ソファ｜ブークレ生地 アイボリー</div>
+<div><i style="background:#8c9a7c"></i>ベンチ｜ウール混ヘリンボーン織 セージ</div>
+<div><i style="background:#e9e2d2"></i>カーテン｜リネンのシアー</div>
+<div><i style="background:#c07a55"></i>クッション｜ベロア テラコッタ／セージ</div>
+<div><i style="background:#e8e4dc"></i>天板｜大理石</div>
+</div>
+<div class="hint" id="hint">ドラッグで回す ／ ピンチ・ホイールで拡大</div>
+<div class="bar">
+<button data-v="all" class="on">全体</button><button data-v="lounge">ラウンジ</button><button data-v="recep">受付</button><button data-v="bench">ベンチ席</button><button data-v="top">真上から</button><button id="spin">自動で回す</button>
+</div>
+<div id="err">この端末では立体を表示できませんでした。「図面PDF」をご覧ください。</div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<div id="z3d-gate"><img src="../lounge.webp" width="800" height="500" alt="3Dの見本の絵（押すと回して見られる3Dを読みこみます）"><button type="button" id="z3d-go">3Dを読みこんで回して見る</button><p>3Dは、ボタンを押してから読みこみます（ページを早く開くため）。<br>図面のPDFは、3Dを読みこんだ後の下のボタンから開けます。</p></div><script>(function(){var b=document.getElementById("z3d-go");if(!b)return;b.addEventListener("click",function(){b.disabled=true;b.textContent="読みこみ中…";var s=document.createElement("script");s.type="module";s.src="viewer.js?v=1127";s.onload=function(){var g=document.getElementById("z3d-gate");if(g)g.remove();};s.onerror=function(){b.disabled=false;b.textContent="読みこめませんでした。もう一度押す";};document.body.appendChild(s);});})();</script>
+</body>
+</html>
