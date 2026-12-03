@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta name="robots" content="noindex"><meta charset="utf-8"><base target="_blank">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#f4f6f9;--panel:#fff;--fg:#1c2430;--sub:#5d6979;--line:#dbe1e8;--head:#eef2f7;--accent:#1f5fa8;--acc2:#e8f0fa;
+--ok:#1e7a46;--okb:#e5f4ea;--wait:#a35a00;--waitb:#fff2df;--fix:#b3261e;--fixb:#fde8e6;--font:"Noto Sans JP","Hiragino Sans","Yu Gothic",Meiryo,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.7}
+.wrap{max-width:1040px;margin:0 auto;padding:20px 16px 60px}
+header h1{font-size:24px;margin:0}
+header p{margin:2px 0 0;color:var(--sub);font-size:13px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 6px}
+nav a{color:var(--accent);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:14px;text-decoration:none}
+h2{font-size:19px;margin:28px 0 10px;display:flex;align-items:center;gap:8px}
+.count{font-size:13px;font-weight:700;color:#fff;background:var(--wait);border-radius:999px;padding:0 9px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 12px}
+.q .top{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;color:var(--sub);font-size:13px}
+.id{font-weight:700;color:var(--accent);font-size:14px}
+.q .text{margin:6px 0 10px;font-weight:500}
+.imgs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.imgs a{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;max-width:100%}
+.imgs img{display:block;max-width:100%;max-height:260px}
+.imgs .fallback{padding:8px 12px;font-size:14px;color:var(--accent)}
+.choices{display:flex;flex-direction:column;gap:6px}
+.choice{display:flex;gap:8px;align-items:flex-start;border:1px solid var(--line);border-radius:8px;padding:8px 10px;cursor:pointer;background:#fff}
+.choice:has(input:checked){border-color:var(--accent);background:var(--acc2)}
+.choice input{margin-top:5px}
+textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:8px;padding:8px;margin-top:8px;min-height:44px}
+.send{margin-top:8px;font:inherit;font-weight:700;color:#fff;background:var(--accent);border:0;border-radius:8px;padding:8px 22px;cursor:pointer}
+.send:disabled{opacity:.5;cursor:default}
+.msg{font-size:13px;color:var(--sub);margin-left:8px}
+.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 10px;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--okb)} .b-wait{color:var(--wait);background:var(--waitb)} .b-fix{color:var(--fix);background:var(--fixb)}
+.d{display:grid;grid-template-columns:44px 1fr auto;gap:4px 12px;align-items:start}
+.d .no{font-size:20px;font-weight:700;color:var(--accent);text-align:center}
+.d .what{font-weight:700}
+.d .where{color:var(--sub);font-size:13px}
+.d .result{margin-top:4px}
+.d .side{text-align:right;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.open{font-size:14px;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:2px 12px;text-decoration:none;white-space:nowrap}
+details{grid-column:2/4;margin-top:4px}
+summary{cursor:pointer;color:var(--accent);font-size:14px}
+details ul{margin:6px 0 0;padding-left:1.2em}
+.note{color:var(--wait);font-size:13px;margin-top:2px}
+.rg{margin:14px 0 4px;font-size:15px;color:var(--sub)}
+table{border-collapse:collapse;width:100%;background:var(--panel);font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:var(--head);white-space:nowrap}
+tr:target td{background:#fff7d6}
+.card:target{outline:3px solid #f0b400;background:#fff7d6}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+.done .card{padding:10px 14px}
+.ans{color:var(--ok);font-weight:500}
+a{color:var(--accent)}
+.today{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}.tile{display:flex;align-items:baseline;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:4px 12px}.tile .k{font-size:13px;color:var(--sub)}.tile .v{font-size:16px;font-weight:700}.tile .v small{font-size:14px;font-weight:500;color:var(--sub);margin-left:4px}tr.tdy td{background:var(--acc2)}
+.prop{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:0 0 14px;overflow:hidden}
+.ph{background:var(--head);font-weight:700;padding:8px 16px;border-bottom:1px solid var(--line)}
+.drow{padding:10px 16px;border-top:1px solid var(--line)}.drow:first-of-type{border-top:0}
+.dr-h{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.dno{color:var(--accent);font-weight:700;font-size:14px}.dwhat{font-weight:700}.ddate{color:var(--sub);font-size:13px}
+.dr-h .open{margin-left:auto}
+.dres{margin:4px 0 0;font-size:14px}
+.dinfo{display:grid;grid-template-columns:7em 1fr;gap:4px 12px;margin:8px 0 0;font-size:14px}
+.dinfo dt{color:var(--sub)}.dinfo dd{margin:0}.dinfo ul{margin:0;padding-left:1.1em}
+@media (max-width:640px){.dinfo{grid-template-columns:1fr}.dr-h .open{margin-left:0}}
+.pred{background:var(--acc2);border-radius:8px;padding:8px 12px;margin:0 0 10px;font-size:14px}.pred .pk{color:var(--sub);font-size:12px}.pred .pv{font-weight:700}.pred ul{margin:4px 0 0;padding-left:1.2em}.pred .pn{color:var(--sub);font-size:12px;margin-top:4px}
+.ptag{margin-left:auto;align-self:center;white-space:nowrap;font-size:12px;font-weight:700;color:var(--accent);background:var(--acc2);border:1px solid var(--accent);border-radius:999px;padding:0 10px}
+.load{color:var(--sub);padding:40px 0;text-align:center}
+@media (max-width:640px){.d{grid-template-columns:34px 1fr}.d .side{grid-column:2;flex-direction:row;align-items:center;text-align:left}details{grid-column:1/3}}
+</style></head>
+<body><div class="wrap">
+<header><h1 id="title">〇〇電気様 納品台帳（見本）</h1><p id="upd"></p></header>
+<nav><a href="#led" target="_self">納めた物</a><a href="#job" target="_self">進めているご依頼</a><a href="#ask" target="_self">ご回答をお願いしたい質問</a><a href="#work" target="_self">勤務表</a><a href="#rules" target="_self">積算のルール</a><a href="#files" target="_self">いただいた資料</a><a href="#done" target="_self">回答済みの質問</a></nav>
+<div id="app"><p class="load">読み込み中…</p></div>
+</div>
+<script>var DEMO={"s": {"ページの題": "〇〇電気様　納品台帳（見本）", "ドライブのフォルダ": "", "最終更新": "2026-12-03", "文字の大きさ": "ふつう", "納めた物の並び": "物件ごと"}, "today": "12/3", "d": [{"No.": "1", "納めた日": "11/10", "物件": "（仮）A様邸 新築工事", "納めた物": "数量拾い（表）", "結果": "1階42・2階18（計60）", "根拠（｜区切り）": "図面：電気配線図（1階・2階）｜配線図チェックリストと照合（コンセント・TV・TEL は一致）", "使ったルール": "1-12", "開く（URL）": "https://drive.google.com/file/d/189y9fzxDRynKBWDnlhb5G0lhi6gI-G3_/view", "状態（確定／回答待ち／直し中）": "確定", "状態の説明": "", "元にした資料（｜区切り）": "電気配線図（1階・2階）｜配線図チェックリスト", "確かめ方（｜区切り）": "別の担当が独立に数え直し、違う所を拡大して確認"}, {"No.": "2", "納めた日": "11/11", "物件": "（仮）A様邸 新築工事", "納めた物": "色分け図面（PDF 2ページ）", "結果": "記号ごとに番号と色", "根拠（｜区切り）": "記号1つずつに番号を付けて色分け｜No.1 の表と数が一致", "使ったルール": "", "開く（URL）": "https://drive.google.com/file/d/1eGkNI6KodxU-fk8S97Zm1mIv0brDfxUM/view", "状態（確定／回答待ち／直し中）": "確定", "状態の説明": "", "元にした資料（｜区切り）": "No.1 の数量拾い", "確かめ方（｜区切り）": "No.1 の表と数が一致"}, {"No.": "3", "納めた日": "11/14", "物件": "（仮）Bアパート 新築工事（1・2号棟）", "納めた物": "数量拾い（表）", "結果": "1号棟74・2号棟74（計148）", "根拠（｜区切り）": "図面：電気図面（各棟 1階・2階）｜ご回答 Q1-2（浴室換気扇のスイッチ）を反映", "使ったルール": "1-15", "開く（URL）": "https://drive.google.com/file/d/189y9fzxDRynKBWDnlhb5G0lhi6gI-G3_/view", "状態（確定／回答待ち／直し中）": "回答待ち", "状態の説明": "Q2-1 のご回答を待っています（見積は高い方で計上）", "元にした資料（｜区切り）": "電気図面（1号棟・2号棟）", "確かめ方（｜区切り）": "二重に数えて照合"}, {"No.": "4", "納めた日": "11/20", "物件": "（仮）A様邸 新築工事", "納めた物": "注文書（見本・PDF 1ページ）", "結果": "部材 18品目", "根拠（｜区切り）": "No.1 の部材（ルール適用）の数をそのまま転記", "使ったルール": "", "開く（URL）": "https://drive.google.com/file/d/1_40vtqMVHK0clzaWq0sbY3GDCNpyltCa/view", "状態（確定／回答待ち／直し中）": "確定", "状態の説明": "", "元にした資料（｜区切り）": "No.1 の数量拾い｜単価表", "確かめ方（｜区切り）": "表と注文書の数を照合"}], "q": [{"ID": "Q1-1", "送った日": "11/10", "物件": "（仮）A様邸", "質問": "LDKの調光スイッチのハンドルは、どう計上しますか。", "画像（DriveのID）": "", "選択肢（｜区切り）": "調光器に付属するので計上しない｜別に計上する", "回答": "調光器に付属するので計上しない", "補足": "", "回答日": "11/10", "状態": "回答済み", "かかわる納品No.": "1", "予想の答え": "調光器に付属するので計上しない", "予想の根拠（｜区切り。末尾にURL）": "メーカーのカタログで、調光器にハンドルが付属", "予想の確かさ": "高"}, {"ID": "Q2-1", "送った日": "11/14", "物件": "（仮）Bアパート", "質問": "浴室の換気扇のスイッチは、パイロットスイッチ付として数えてよろしいですか。", "画像（DriveのID）": "", "選択肢（｜区切り）": "パイロットスイッチ付でよい｜片切りスイッチとして数える｜お客様に確認が必要（いったん高い方で計上しておく）", "回答": "", "補足": "", "回答日": "", "状態": "回答待ち", "かかわる納品No.": "3", "予想の答え": "パイロットスイッチ付でよい", "予想の根拠（｜区切り。末尾にURL）": "凡例の「パイロットスイッチ付」と同じ形｜換気扇のある部屋にだけある", "予想の確かさ": "中"}], "r": [{"No.": "1", "区分": "スイッチ：取付枠・プレート", "決まり": "同じ壁に接して並ぶスイッチは1か所にまとめる", "出どころ": "積算指示書 01", "図": ""}, {"No.": "2", "区分": "スイッチ：取付枠・プレート", "決まり": "1連に入るスイッチは最大3個", "出どころ": "積算指示書 01", "図": ""}, {"No.": "3", "区分": "コンセント", "決まり": "コンセント1個＝3個用プレート", "出どころ": "積算指示書 02", "図": ""}], "f": [{"受け取った日": "11/10", "物件": "（仮）A様邸", "資料": "電気配線図（A3 2枚：1階・2階）", "開く（URL）": ""}, {"受け取った日": "11/14", "物件": "（仮）Bアパート", "資料": "電気図面（A3 4枚）", "開く（URL）": ""}], "w": [{"日付": "11/10", "物件": "（仮）A様邸", "作業内容": "数量拾い（コンセント・スイッチ）", "開始": "9:00", "終了": "10:30", "時間": "1:30", "備考": ""}, {"日付": "11/14", "物件": "（仮）Bアパート", "作業内容": "数量拾い（コンセント・スイッチ）", "開始": "13:00", "終了": "15:00", "時間": "2:00", "備考": ""}], "j": [{"ご依頼の日": "11/18", "内容": "拾い出しの結果を、電材屋さんにそのまま送れる注文書の形にする", "納期": "次の拾い出しから", "状態": "見本をお渡し", "説明": "注文書の見本を作りました（No.4）"}]};
+var RUN=function(){var ok=function(){},ng=function(){};var o={withSuccessHandler:function(f){ok=f;return o;},withFailureHandler:function(f){ng=f;return o;},
+getData:function(){setTimeout(function(){ok(DEMO);},10);},
+answer:function(id,c,n){DEMO.q.forEach(function(q){if(q['ID']===id){q['回答']=c;q['補足']=n;q['回答日']=DEMO.today;q['状態']='回答済み';}});setTimeout(function(){ok(DEMO);},200);}};return o;};
+window.google={script:{get run(){return RUN();}}};
+
+var DATA=null;
+function el(t,a,kids){var e=document.createElement(t);if(a)for(var k in a){if(k==='text')e.textContent=a[k];else if(k==='cls')e.className=a[k];else e.setAttribute(k,a[k]);}
+ (kids||[]).forEach(function(c){if(c)e.appendChild(typeof c==='string'?document.createTextNode(c):c);});return e;}
+function col(o,k){if(o[k]!=null)return o[k];var x=Object.keys(o).filter(function(n){return n.indexOf(k)===0;})[0];return x?o[x]:'';}
+function safeUrl(u){return /^https:\/\//.test(u||'')?u:null;}
+function badge(s){var m={'確定':['b-ok','✓ 確定'],'回答待ち':['b-wait','△ ご回答待ち'],'直し中':['b-fix','✗ 直し中']}[s]||['b-wait',s];return el('span',{cls:'badge '+m[0],text:m[1]});}
+function ruleLinks(spec){if(!spec)return null;var p=el('div',{cls:'where'});
+ spec.split(',').forEach(function(part){var r=part.trim().split('-');var a=parseInt(r[0]),b=parseInt(r[1]||r[0]);
+  p.appendChild(el('a',{href:'#r'+a,target:'_self',text:(a===b?'No.'+a:'No.'+a+'〜'+b)}));p.appendChild(document.createTextNode(' '));});return p;}
+function render(d){DATA=d;var app=document.getElementById('app');app.innerHTML='';
+ if(d.s['ページの題'])document.getElementById('title').textContent=d.s['ページの題'];
+ document.getElementById('upd').textContent='最終更新 '+(d.s['最終更新']||'')+'　｜　このページはスプレッドシートをそのまま表示しています';
+ var up=document.getElementById('upd');[['元のスプレッドシート','元のスプレッドシートを開く'],['元の提出物一覧','前の提出物一覧（表）を開く']].forEach(function(k){var u=safeUrl(d.s[k[0]]);if(u){up.appendChild(document.createTextNode('　｜　'));up.appendChild(el('a',{href:u,text:k[1]}));}});
+ var w=d.w||[],td=d.today,mon=td.split('/')[0]+'/';
+ var mins=function(rows){return rows.reduce(function(s,r){var m=String(r['時間']||'').match(/^(\d+):(\d+)/);return s+(m?Number(m[1])*60+Number(m[2]):0);},0);};
+ var hm=function(n){return Math.floor(n/60)+'時間'+(n%60?(' '+(n%60)+'分'):'');};
+ var tRows=w.filter(function(r){return r['日付']===td;}),mRows=w.filter(function(r){return String(r['日付']).indexOf(mon)===0;});
+ var wait=d.q.filter(function(q){return q['状態']!=='回答済み';});
+ app.appendChild(el('div',{cls:'today'},[
+  el('a',{cls:'tile',href:'#work',target:'_self',style:'text-decoration:none;color:inherit'},[el('div',{cls:'k',text:'本日（'+td+'）の作業時間'}),el('div',{cls:'v',text:tRows.length?hm(mins(tRows)):'0時間'})]),
+  el('a',{cls:'tile',href:'#work',target:'_self',style:'text-decoration:none;color:inherit'},[el('div',{cls:'k',text:mon.replace('/','')+'月の合計'}),el('div',{cls:'v',text:hm(mins(mRows))})]),
+  el('a',{cls:'tile',href:'#ask',target:'_self',style:'text-decoration:none;color:inherit'},[el('div',{cls:'k',text:'ご回答をお願いしたい質問'}),el('div',{cls:'v',text:wait.length+'件'})])]));
+ app.appendChild(el('h2',{id:'led',text:'納めた物'}));
+ var props=[];d.d.forEach(function(r){var g=props.filter(function(x){return x.k===r['物件'];})[0];if(!g){g={k:r['物件'],rows:[]};props.push(g);}g.rows.push(r);});
+ if(d.s['納めた物の並び']==='新しい順'){var fb=el('div',{cls:'prop'});d.d.slice().sort(function(a,b){return Number(b['No.'])-Number(a['No.']);}).forEach(function(r){var x=dRow(r);x.insertBefore(el('div',{cls:'ddate',text:r['物件']}),x.firstChild);fb.appendChild(x);});app.appendChild(fb);}
+ else props.forEach(function(g){var box=el('div',{cls:'prop'},[el('div',{cls:'ph',text:g.k})]);g.rows.sort(function(a,b){return Number(a['No.'])-Number(b['No.']);}).forEach(function(r){box.appendChild(dRow(r));});app.appendChild(box);});
+ app.appendChild(el('h2',{id:'job',text:'進めているご依頼'}));
+ (d.j||[]).forEach(function(j){app.appendChild(el('div',{cls:'card'},[el('div',{cls:'top where'},['ご依頼 '+j['ご依頼の日']+'　｜　納期 '+j['納期']]),el('div',{cls:'what',style:'font-weight:700',text:j['内容']}),
+  el('div',null,[el('span',{cls:'badge b-wait',text:j['状態']})]),j['説明']?el('div',{cls:'where',text:j['説明']}):null]));});
+ var h=el('h2',{id:'ask'},['ご回答をお願いしたい質問',wait.length?el('span',{cls:'count',text:wait.length+'件'}):null]);app.appendChild(h);
+ if(!wait.length)app.appendChild(el('p',{text:'いまお待ちしている質問はありません。'}));
+ wait.forEach(function(q){app.appendChild(qCard(q));});
+ app.appendChild(el('h2',{id:'work',text:'勤務表'}));
+ app.appendChild(el('p',{cls:'where',text:'作業ごとの時間です（時給×稼働時間のご請求のもとになります）。'}));
+ var wb=el('tbody');w.slice().reverse().forEach(function(r){wb.appendChild(el('tr',{cls:r['日付']===td?'tdy':''},['日付','物件','作業内容','開始','終了','時間'].map(function(k){return el('td',{text:r[k]});})));});
+ app.appendChild(el('div',{cls:'tw'},[el('table',null,[el('thead',null,[el('tr',null,['日付','物件','作業内容','開始','終了','時間'].map(function(k){return el('th',{text:k});}))]),wb])]));
+ app.appendChild(el('h2',{id:'rules',text:'積算のルール'}));
+ app.appendChild(el('p',{cls:'where',text:'いただいた積算指示書と、ご回答をもとに数えています。図面や現場の指示がある所は、そちらを優先します。'}));
+ var groups=[];d.r.forEach(function(r){var g=groups.filter(function(x){return x.k===r['区分'];})[0];if(!g){g={k:r['区分'],rows:[]};groups.push(g);}g.rows.push(r);});
+ groups.forEach(function(g){app.appendChild(el('div',{cls:'rg',text:g.k}));var tb=el('tbody');
+  g.rows.forEach(function(r){tb.appendChild(el('tr',{id:'r'+r['No.']},[el('td',{text:r['No.']}),el('td',{text:r['決まり']}),el('td',{text:r['出どころ']})]));});
+  app.appendChild(el('div',{cls:'tw'},[el('table',null,[el('thead',null,[el('tr',null,[el('th',{text:'No.'}),el('th',{text:'決まり'}),el('th',{text:'出どころ'})])]),tb])]));});
+ app.appendChild(el('h2',{id:'files',text:'いただいた資料'}));var tb2=el('tbody');
+ d.f.forEach(function(f){var u=safeUrl(f['開く（URL）']);tb2.appendChild(el('tr',null,[el('td',{text:f['受け取った日']}),el('td',{text:f['物件']}),el('td',null,[u?el('a',{href:u,text:f['資料']}):f['資料']])]));});
+ if(safeUrl(d.s['ドライブのフォルダ']))app.appendChild(el('p',null,[el('a',{href:d.s['ドライブのフォルダ'],text:'ドライブのフォルダを開く'})]));
+ app.appendChild(el('div',{cls:'tw'},[el('table',null,[el('thead',null,[el('tr',null,[el('th',{text:'受け取った日'}),el('th',{text:'物件'}),el('th',{text:'資料'})])]),tb2])]));
+ var done=d.q.filter(function(q){return q['状態']==='回答済み';});
+ app.appendChild(el('h2',{id:'done',text:'回答済みの質問（'+done.length+'件）'}));var box=el('div',{cls:'done'});
+ done.forEach(function(q){box.appendChild(el('div',{cls:'card',id:'q-'+q['ID']},[el('div',{cls:'top where'},[el('span',{cls:'id',text:q['ID']}),' ',q['物件']+'　'+q['回答日']]),el('div',{text:q['質問']}),qImgs(q),
+  el('div',{cls:'ans',text:'→ '+q['回答']+(q['補足']?'（'+q['補足']+'）':'')})]));});app.appendChild(box);applySet(d,app);}
+function applySet(d,app){var s=d.s||{};
+ var z={'小さめ':'0.9','大きめ':'1.15'}[s['文字の大きさ']];document.body.style.zoom=z||'';
+ var c={'緑':'#1e7a46','グレー':'#4a5563'}[s['色']];if(c)document.documentElement.style.setProperty('--accent',c);else document.documentElement.style.removeProperty('--accent');
+ var grp=function(id){var h=document.getElementById(id);if(!h)return [];var ns=[h],n=h.nextSibling;while(n&&n.tagName!=='H2'){ns.push(n);n=n.nextSibling;}return ns;};
+ [['勤務表を出す','work'],['積算のルールを出す','rules'],['いただいた資料を出す','files'],['回答済みの質問を出す','done']].forEach(function(k){if(s[k[0]]==='出さない'){grp(k[1]).forEach(function(n){n.remove();});var a=document.querySelector('nav a[href="#'+k[1]+'"]');if(a)a.style.display='none';}});
+ var top={'質問':'ask','勤務表':'work'}[s['一番上に出すもの']];if(top){var t=app.querySelector('.today'),ref=t?t.nextSibling:app.firstChild;grp(top).forEach(function(n){app.insertBefore(n,ref);});}
+}
+function qImgs(q){var ids=(q['画像（DriveのID）']||'').split(',').map(function(s){return s.trim();}).filter(function(s){return /^[\w-]{10,}$/.test(s);});
+ if(!ids.length)return null;var im=el('div',{cls:'imgs'});ids.forEach(function(id,i){var a=el('a',{href:'https://drive.google.com/open?id='+id});
+  var img=el('img',{src:'https://drive.google.com/thumbnail?id='+id+'&sz=w1200',alt:'図面の切り抜き '+(i+1)});
+  img.onerror=function(){a.innerHTML='';a.appendChild(el('span',{cls:'fallback',text:'図面の切り抜き '+(i+1)+' を開く'}));};a.appendChild(img);im.appendChild(a);});return im;}
+function qCard(q){var c=el('div',{cls:'card q'});
+ c.appendChild(el('div',{cls:'top'},[el('span',{cls:'id',text:q['ID']}),q['物件'],'　お送りした日 '+q['送った日']]));
+ c.appendChild(el('div',{cls:'text',text:q['質問']}));
+ var ids=(q['画像（DriveのID）']||'').split(',').map(function(s){return s.trim();}).filter(function(s){return /^[\w-]{10,}$/.test(s);});
+ if(ids.length){var im=el('div',{cls:'imgs'});ids.forEach(function(id,i){var a=el('a',{href:'https://drive.google.com/open?id='+id});
+  var img=el('img',{src:'https://drive.google.com/thumbnail?id='+id+'&sz=w1200',alt:'図面の切り抜き '+(i+1)});
+  img.onerror=function(){a.innerHTML='';a.appendChild(el('span',{cls:'fallback',text:'図面の切り抜き '+(i+1)+' を開く'}));};a.appendChild(img);im.appendChild(a);});c.appendChild(im);}
+ var name='c_'+q['ID'];var ch=el('div',{cls:'choices'});
+ var pre=(q['予想の答え']||'').trim();
+ if(pre){var pb=el('div',{cls:'pred'},[el('div',{cls:'pk',text:'予想（確かさ：'+(q['予想の確かさ']||'—')+'）'}),el('div',{cls:'pv',text:pre})]);
+  var rs=(col(q,'予想の根拠')||'').split('｜').filter(Boolean);if(rs.length)pb.appendChild(el('ul',null,rs.map(function(x){var m=x.match(/^(.*?)\s*(https:\/\/\S+)$/);return el('li',null,m?[m[1]+' ',el('a',{href:m[2],text:'出典'})]:[x.trim()]);})));
+  pb.appendChild(el('div',{cls:'pn',text:'予想どおりでよければ、そのまま「この内容で回答する」を押してください。'}));c.appendChild(pb);}
+ var hit=false;(q['選択肢（｜区切り）']||'').split('｜').filter(Boolean).forEach(function(o){var t=o.trim(),isP=pre&&!hit&&pre.indexOf(t.replace(/（.*$/,''))===0;if(isP)hit=true;var inp=el('input',{type:'radio',name:name,value:t});if(isP)inp.checked=true;ch.appendChild(el('label',{cls:'choice'},[inp,el('span',{text:t}),isP?el('span',{cls:'ptag',text:'予想'}):null]));});
+ if(pre&&!hit){var ip=el('input',{type:'radio',name:name,value:'予想のとおり：'+pre});ip.checked=true;ch.insertBefore(el('label',{cls:'choice'},[ip,el('span',{text:'上記の予想のとおり'})]),ch.firstChild);}
+ c.appendChild(ch);var ta=el('textarea',{placeholder:'補足（あれば）'});c.appendChild(ta);
+ var btn=el('button',{cls:'send',type:'button',text:'この内容で回答する'});var msg=el('span',{cls:'msg'});
+ btn.onclick=function(){var s=c.querySelector('input[name="'+name+'"]:checked');if(!s&&!ta.value.trim()){msg.textContent='選ぶか、補足に書いてください';return;}
+  btn.disabled=true;msg.textContent='送っています…';google.script.run.withSuccessHandler(function(d){render(d);}).withFailureHandler(function(e){btn.disabled=false;msg.textContent='送れませんでした：'+e.message;}).answer(q['ID'],s?s.value:'',ta.value.trim());};
+ c.appendChild(el('div',null,[btn,msg]));return c;}
+function dBadge(s){var m={'確定':['b-ok','✓ 確定'],'回答待ち':['b-wait','△ 一部 確認中'],'直し中':['b-fix','✗ 直し中']}[s]||['b-wait',s];return el('span',{cls:'badge '+m[0],text:m[1]});}
+function dRow(r){var u=safeUrl(r['開く（URL）']);
+ var head=el('div',{cls:'dr-h'},[el('span',{cls:'dno',text:'No.'+r['No.']}),el('span',{cls:'dwhat',text:r['納めた物']}),el('span',{cls:'ddate',text:r['納めた日']}),dBadge(r['状態（確定／回答待ち／直し中）']),u?el('a',{cls:'open',href:u,text:'ファイルを開く'}):null]);
+ var res=el('div',{cls:'dres',text:r['結果']});
+ var qWait=((DATA&&DATA.q)||[]).some(function(q){return q['状態']!=='回答済み';});
+ var note=null,ex=r['状態の説明']||'';
+ if(ex){var kids=['※ '],last=0,re=/Q\d+(?:-\d+)*/g,m;
+  while((m=re.exec(ex))){kids.push(ex.slice(last,m.index));var tq=((DATA&&DATA.q)||[]).filter(function(q){return q['ID']===m[0];})[0];
+   kids.push(tq?el('a',{href:(tq['状態']==='回答済み'?'#q-':'#ask')+(tq['状態']==='回答済み'?tq['ID']:''),target:'_self',text:m[0]}):m[0]);last=m.index+m[0].length;}
+  kids.push(ex.slice(last));
+  if(r['状態（確定／回答待ち／直し中）']==='回答待ち'&&qWait)kids.push(el('a',{href:'#ask',target:'_self',text:'　質問を見る'}));
+  note=el('div',{cls:'note'},kids);}
+ var src=(col(r,'元にした資料')||'').split('｜').filter(Boolean),chk=(col(r,'確かめ方')||'').split('｜').filter(Boolean);
+ var info=el('dl',{cls:'dinfo'});
+ if(src.length){info.appendChild(el('dt',{text:'元にした資料'}));info.appendChild(el('dd',null,[el('ul',null,src.map(function(x){return el('li',{text:x.trim()});}))]));}
+ var rl=ruleLinks(r['使ったルール']);if(rl){info.appendChild(el('dt',{text:'使ったルール'}));info.appendChild(el('dd',null,[rl]));}
+ if(chk.length){info.appendChild(el('dt',{text:'確かめ方'}));info.appendChild(el('dd',null,[el('ul',null,chk.map(function(x){return el('li',{text:x.trim()});}))]));}
+ 
+ return el('div',{cls:'drow'},[head,res,note]);}
+function dCard(r){var u=safeUrl(r['開く（URL）']);
+ var main=el('div',null,[el('div',{cls:'what',text:r['納めた物']}),el('div',{cls:'where',text:r['物件']+'　｜　'+r['納めた日']}),el('div',{cls:'result',text:r['結果']}),
+  r['状態の説明']?el('div',{cls:'note',text:'※ '+r['状態の説明']}):null]);
+ var side=el('div',{cls:'side'},[dBadge(r['状態（確定／回答待ち／直し中）']),u?el('a',{cls:'open',href:u,text:'ファイルを開く'}):null]);
+ var ul=el('ul');(r['根拠（｜区切り）']||'').split('｜').filter(Boolean).forEach(function(x){ul.appendChild(el('li',{text:x.trim()}));});
+ var det=el('details',null,[el('summary',{text:'出典'}),ul,ruleLinks(r['使ったルール'])]);
+ return el('div',{cls:'card d'},[el('div',{cls:'no',text:r['No.']}),main,side,det]);}
+if(window.google&&google.script){google.script.run.withSuccessHandler(render).withFailureHandler(function(e){document.getElementById('app').innerHTML='';document.getElementById('app').appendChild(el('p',{cls:'load',text:'読み込めませんでした。ページを開き直してください。（'+e.message+'）'}));}).getData();}
+else if(window.MOCK){render(window.MOCK);}
+</script></body></html>
