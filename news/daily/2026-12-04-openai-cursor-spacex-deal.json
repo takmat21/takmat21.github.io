@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-04",
+ "title": "OpenAI、SpaceX傘下のコーディング道具へのモデル提供を続けると発表。打ち切りを撤回",
+ "category": "企業の動き",
+ "lead": "米OpenAIは12月2日（米国時間）、SpaceXと新たに合意し、SpaceXが買収したAIのコーディング道具「Grok Build」（旧名Cursor）で、自社のAIモデルを引き続き使えるようにすると発表した。8月に予告していた提供の打ち切りを取りやめた。米TechCrunchのJulie Bort記者が報じた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "Cursorは、プログラムを書く作業をAIが手伝う人気の道具だ。SpaceXが600億ドルで買収したことを受け、OpenAIは8月、11月12日からCursorへの自社モデルの提供を止めると宣言していた。OpenAIとSpaceXの最高経営責任者（CEO）イーロン・マスク氏は、2026年の前半に法廷で激しく争っていた。マスク氏はOpenAIの共同創業者で、のちに離れて同社を訴え、敗れている。",
+    "11月12日が来ると、OpenAIは打ち切りの日を先に延ばすと表明した。そして12月2日、方針そのものを改めた。OpenAIは声明で、新しい合意によって、Grok BuildでOpenAIのモデルを使い続けられるようにし、「Astra」モデルを使える開発者や企業も広げると説明した。あわせて、モデルとその出力の使われ方について、より強い保護を合意に盛り込んだとしている。",
+    "記者は、株式の上場を控えて売上を伸ばしたいOpenAIにとって、人気のコーディング道具を無視しにくかったのではないかとみる。SpaceX側にも、600億ドルで買った製品でOpenAIのモデルを選べる状態を残したい事情があったとみられる。記事は、SpaceXがOpenAIを、Anthropic（月12億5000万ドルをSpaceXに払っている）のような計算資源の大口の客にしたいのではないか、というX上の臆測も紹介している。",
+    "合意の金額や期間など、細かい条件は記事に書かれていない。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "TechCrunch",
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "org": "報道：TechCrunch（Julie Bort記者）／発表：OpenAI",
+   "published": "2026-12-03",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "note": "元記事",
+   "image": "",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  }
+ ]
+}
