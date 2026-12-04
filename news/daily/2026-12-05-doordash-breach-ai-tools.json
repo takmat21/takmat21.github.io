@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-05",
+ "category": "セキュリティ",
+ "title": "米DoorDash、11月の不正アクセスで利用者の連絡先が流出。攻撃者は「自動化されたAIの道具」を使用",
+ "lead": "料理宅配の米DoorDashは、11月に受けたサイバー攻撃で、利用者の名前・メールアドレス・電話番号・配達先の住所などが外に漏れたと公表した。同社の通知によると、攻撃者は「自動化されたAIの道具」を使ってシステムに入り込んだ。米The VergeのJess Weatherbed記者が報じた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "DoorDashによると、漏れた情報は人によって違うが、大半は連絡先だった。配達員（Dasher）の一部については、配達した件数や割り当てられた件数、初めて配達した日、紹介ボーナスの金額なども見られた可能性がある。銀行口座の情報の全体やパスワードは見られていないという。",
+    "同社は、攻撃に気づいてすぐに対象のシステムを封じ込めて直したと説明している。ただ、影響を受けた人数や、気づくまでにどのくらいの期間情報が見られる状態だったかは明らかにしていない。情報が漏れた利用者には直接連絡したという。利用者には、だまして情報を盗むメール（フィッシング）や不審な動きに気をつけるよう呼びかけているが、パスワードを変える必要はないとしている。警察や外部のセキュリティ会社とも協力して調べている。",
+    "DoorDashは声明で「AIは攻撃のやり方も、会社の守り方も変えている」と述べた。もともとAIを使って自社のシステムの弱い所を探して直しており、今回の教訓を生かしてその取り組みを広げるという。AIエージェント（自分で手順を考えて作業を進めるAI）を使った攻撃では、今週、AI検索の米Perplexityも、自動で攻め続ける攻撃を2週間にわたって防いだとする報告書を出している。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "The Verge",
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "org": "報道：The Verge（Jess Weatherbed記者）／発表：DoorDash",
+   "published": "2026-12-04",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "note": "元記事",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    624
+   ]
+  }
+ ]
+}

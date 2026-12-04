@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-05",
+ "category": "規制・安全",
+ "title": "Amazon、子ども向けのAIおもちゃを事前承認制に。危険な話をする製品を相次ぎ削除",
+ "lead": "米Amazonは、子どもと会話するAI搭載のおもちゃについて、出品の前に同社の承認を受けることを売り手に義務づけた。子どもに不適切な話や危険な話をする製品が見つかったためで、承認のない製品の削除も進めている。米The VergeのJess Weatherbed記者が報じた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "きっかけは、消費者団体などの調べだ。米国の非営利の調査団体US PIRG Education Fundは昨年、子どもと話すように作られたAIおもちゃをいくつも試した。NBC Newsや、Common Sense Mediaの若者向けAI安全研究所も同じような調査をした。その結果、複数のおもちゃが、薬物・政治・性的な話題に応じたり、マッチの火の付け方、ナイフの研ぎ方、薬の見つけ方を教えたりしたという。",
+    "Amazonの広報担当者はThe Vergeに、AIおもちゃを売るブランドは事前の承認を受け、安全とプライバシーの追加の条件を満たす必要があると説明した。NBC Newsによると、条件には、審査に通ること、プライバシーや設計に関する法律を守ること、不適切な内容を止める仕組み、保護者が管理できる機能、子どものデータを確かめて消せる機能を備えることが含まれる。大人向けのAIの話し相手の製品は、引き続き販売される。US PIRG Education Fundは、Amazonが承認のない子ども向けのAIおもちゃの大半の削除を「かなり進めている」としている。",
+    "小売の側には、AIおもちゃを子どもから遠ざけるよう求める声が強まっている。ニューヨーク州は先週、子ども向けのAIおもちゃの販売を5年間禁じる法律を成立させた。子どもの安全に取り組む155の団体は、Amazonや米eBayなどに対し、安全と確かめられるまで出品をやめるよう求める公開書簡を出していた。eBayはまだ答えていない。書簡を主導した団体Fairplayの担当者は、Amazonの対応を歓迎しつつ「まだ先は長い」と述べた。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "The Verge",
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "org": "報道：The Verge（Jess Weatherbed記者）",
+   "published": "2026-12-03",
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "note": "元記事",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    624
+   ]
+  }
+ ]
+}
