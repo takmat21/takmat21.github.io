@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-06",
+ "kind": "朝刊",
+ "category": "セキュリティ",
+ "title": "OpenAIとAnthropic、ネットの暗号に弱点を見つけたと共同声明。自社の暗号の切りかえを2027年前半に前倒し",
+ "lead": "米OpenAIと米Anthropicは12月5日、開発中のAIモデルを試す過程で、インターネットを守る暗号の一部に数学上の弱点をそれぞれ見つけたとする共同声明を出した。差し迫った危険はないとしたうえで、量子コンピューターにも耐える新しい暗号（耐量子暗号）への移行を急ぐよう呼びかけ、両社自身のシステムの切りかえを数年先から2027年前半に早めると表明した。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "声明によると、両社の研究者は、まだ公開していないモデルの能力を確かめる試験の中で、別々に弱点を見つけた。弱点は暗号の土台となる数学そのものにあり、以前から存在していたものだという。一方で、米国立標準技術研究所（NIST）が定めた耐量子暗号の標準には影響せず、「一般の人にとって差し迫った脅威ではない」としている。",
+    "両社は見つけた弱点をすぐに米政府に報告し、何をいつ公表するかを政府と相談してきたと説明した。米国家安全保障局（NSA）は12月2日、国の安全保障に関わるシステムの運用者などに対し、耐量子暗号への移行を「直ちに加速する」よう求める声明を出しており、その中で「最先端のAI企業が、使われている暗号の一部の安全性に関わる発見を政府に責任ある形で知らせてきた」と触れていた。両社の声明は、この発見が自社のものだと認めた形になる。",
+    "両社は、発見の詳しい中身や見つけた時期は公表しないとした。発見に触れられる人を絞り、最も能力の高いモデルの管理を強めたうえ、商用・社内のモデルが広く使われる暗号への新しい攻撃づくりに手を貸さないよう、安全策も強めるという。暗号の能力を公開前に試すのは、守る側に時間を与えるためだと説明し、「研究を遅らせても、敵対する側が同じ発見をするのは防げない」とするチューリング賞受賞の暗号学者シャフィ・ゴールドワッサー氏の意見を引いた。",
+    "今週は、この件をめぐって情報が錯綜した。米Ars Technica（Dan Goodin記者）によると、米Cloudflareのマシュー・プリンスCEOが「軽く見るな。説明を受けたが、詳細はまだ言えない」とX（旧Twitter）に投稿し、同社の切りかえ期限を2027年末に早めた。Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社も共同声明を出した。米WIRED（Lily Hay Newman記者）は、「大手AI企業がRSA暗号（ネットで広く使われる暗号の方式）を破った」といううわさが広がり、ビットコインの価格が下がったと伝えた。ただ、これまでに出た情報で、そのうわさを裏づけるものはないという。",
+    "米政府の国家サイバー局長室・NSA・サイバーセキュリティ・インフラ安全保障庁（CISA）の共同声明は、より抑えた書き方をしている。「最近のAIの進歩は、今の暗号にとって差し迫った広範な脅威ではない」と評価したうえで、業界と政府が協力して基盤を早く更新する必要があるとした。元米国家安全保障会議のサイバー担当調整官ロブ・ジョイス氏も「RSAは破られていない」とし、「戦略上の号令であって、目の前の非常事態ではない」と書いた。",
+    "移行の遅れは大きい。Ars Technicaが引いたネット調査会社Censysの調べでは、ウェブサイトやメールサーバーの暗号に使われる通信の仕組み（TLS）を使う世界のサービスのうち、約8割が耐量子暗号での鍵の受け渡しにまだ対応していない。サイトを運営する側には、TLS 1.3に移し、耐量子暗号の設定を有効にすることが勧められている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "OpenAI",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "org": "公式発表：OpenAI・Anthropic",
+   "published": "2026-12-05",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "note": "元記事",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+   "image_ok": true,
+   "image_size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "source": "Ars Technica",
+   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+   "org": "報道：Ars Technica（Dan Goodin記者）",
+   "published": "2026-12-03",
+   "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+   "note": "関連"
+  },
+  {
+   "source": "WIRED",
+   "title": "Vagueposting Is Fueling Encryption Panic",
+   "org": "報道：WIRED（Lily Hay Newman記者）",
+   "published": "2026-12-05",
+   "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "note": "関連"
+  }
+ ]
+}

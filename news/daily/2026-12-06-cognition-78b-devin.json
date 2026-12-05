@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-06",
+ "category": "資金調達",
+ "title": "AIでプログラムを書くCognition、30億ドル超を調達。企業価値は780億ドル、売上は3か月で1.6倍",
+ "lead": "AIのプログラマー「Devin」を開発する米Cognitionは12月3日、30億ドル（約4,500億円）を超える資金を調達したと発表した。調達時の企業価値は780億ドル。米Founders Fund、General Catalyst、Lightspeed、Khosla Ventures、Avenirが出資を主導した。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "同社によると、9月の前回調達から、Devinが書いて実際に取り込まれたコードの変更（プルリクエスト）の1日あたりの件数は95%増えた。年換算の売上高は、約9億ドルから14億ドル超に伸びた。この間に、ソフトの一分野をチームのように受け持つ「Devin Bots」と、安全上の欠陥を探す「Devin Security 2.0」を出し、Devinの作業1回あたりの費用を最大40%下げたという。",
+    "新しい資金の使い道として、同社は2つを挙げた。1つは、仕事を1件ずつ頼む助手ではなく、同僚のチームのように働くAIだ。Devin Botsはすでに、AndroidアプリをiOS版と同じ機能に保つ、届いた不具合の報告をすべて修正まで持っていく、といった仕事を受け持っているという。もう1つはソフトの安全で、「AIは欠陥を見つける力が非常に高くなり、攻撃する側もそれを知っている」とした。Devinの作業の約2割が安全に関わるもので、安全検査の件数はこの2か月で5倍になった。",
+    "利用企業として、米Nvidia、GE Aerospace、独Mercedes-Benz、米Goldman Sachs、米Citi、米航空宇宙局（NASA）、米海軍などを挙げた。Citiは1万4,000人の技術者にDevinを入れ、外部の技術業者への支出を30%減らし、投資の20倍を超える効果が出たという。",
+    "AIでプログラムを書く市場では、モデルを作る大手との競争が激しい。米投資会社Menlo Venturesの推計では、2026年の企業向けのこの市場は340億ドルで、そのうち約7割をAnthropicの「Claude Code」とOpenAIの「Codex」が占める。Cognitionは、モデルの上に作業の仕組みと安全の機能を重ねることで、大手との差を出そうとしている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Cognition",
+   "title": "Cognition at $78B: Building and Securing the World’s Software",
+   "org": "公式発表：Cognition",
+   "published": "2026-12-03",
+   "url": "https://cognition.com/blog/cognition-at-78b",
+   "note": "元記事",
+   "image": "https://cognition.com/images/cognition-at-78b/cover.png",
+   "image_ok": true,
+   "image_size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "source": "Securities.io",
+   "title": "Cognition Raises Over $3 Billion at a $78 Billion Valuation",
+   "org": "報道：Securities.io",
+   "published": "2026-12-03",
+   "url": "https://www.securities.io/cognition-raises-over-3-billion-at-a-78-billion-valuation/",
+   "note": "関連"
+  }
+ ]
+}

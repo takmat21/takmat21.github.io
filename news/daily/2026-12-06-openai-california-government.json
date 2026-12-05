@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-06",
+ "category": "行政",
+ "title": "OpenAI、カリフォルニア州と提携。州と市・郡の職員がChatGPTを月額の基本料なしで使えるように",
+ "lead": "米OpenAIは12月4日、カリフォルニア州と州全体の契約を結び、州と市・郡などの地方の行政機関の職員が、企業向けのChatGPT Enterpriseを使えるようにすると発表した。利用者1人ごとの月額の基本料はかからず、使った分の料金は半額になる。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "発表によると、対象の行政機関は、最低の利用人数や支出の約束なしに使い始められる。小さな市や郡でも、地元で急ぐ仕事から試し、何が役に立つかを自分で決められるようにするためだという。職員は、複雑な書類の読み込み、予算の管理、決まった事務の作業などにAIを使うことを想定している。",
+    "OpenAIは、住民にとっては、行政の申請の処理が速くなる、公的な制度の情報を調べやすくなる、といった利点があるとしている。カリフォルニア州の人口は約4,000万人で、OpenAIは同州で創業し、今も本社を置いている。",
+    "今回の提携は、連邦・州・地方・先住民の自治の政府にAIを広げる同社の取り組み「OneGov 2.0」の一部と位置づけられている。米国では、AI企業が政府機関向けに大幅な割引や無料の提供を競っており、行政の現場でどの道具が標準になるかをめぐる争いが続いている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "OpenAI",
+   "title": "Expanding AI access for California’s public servants",
+   "org": "公式発表：OpenAI",
+   "published": "2026-12-04",
+   "url": "https://openai.com/index/expanding-ai-access-california-government/",
+   "note": "元記事",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+   "image_ok": true,
+   "image_size": [
+    1600,
+    900
+   ]
+  }
+ ]
+}
