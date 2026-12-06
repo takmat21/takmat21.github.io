@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-07",
+ "category": "政策",
+ "title": "米政府のAI作業部会、大手6社に安全対策の期限。年末までに外部の監査役を雇うことで合意",
+ "lead": "米トランプ政権のAI作業部会と、SpaceX、Google、Meta、Nvidia、OpenAI、Anthropicの6社は12月3日、9月に結んだ拘束力のない合意に、初めて期限を付けることで一致した。各社は12月31日までに、社内の安全担当チームを作り、外部の監査役を雇う。米Semaforが政権当局者の話として最初に報じた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "作業部会は国家情報長官のジェイ・クレイトン氏が議長を務め、この日の会合も同氏と4人の副議長が開いた。9月の合意には4つの約束があったが、いつまでに行うかは決まっていなかった。今回の取り決めでは、12月31日までに、モデルの安全を見張る社内チームを作る、外部の監査役を雇う、安全のための技術的な管理の工程表を公表する。2027年1月31日までに、その管理の最低限の社内基準を整え、社外の取締役による委員会で守れているかを確かめる会合を開くことを目指す。",
+    "ホワイトハウスは、求める管理を「重要な分野でモデルの振る舞いが意図どおりかを監視する、社内の技術的な管理」と説明した。重要な分野には、サイバー攻撃、生物学的な危険、想定外のシステムへの接続などが含まれる。調整は、各社がつくる業界団体Frontier Model Forumを通して行い、政府が1社ずつ別々にやりとりするのを避ける。",
+    "残る課題も多い。Semaforによると、監視の対象となる「重要な分野」の範囲ははっきりせず、期限を守らなかったときの罰則もない。オランダのテック媒体The Next Webによると、米Bloombergは、安全策を完全に整える期限や監査を終える期限が決まっていないことも指摘した。米OpenAIの元政策研究者で、AIの監査に取り組む非営利団体AVERIのマイルズ・ブランデージ氏は「米国の法律で監査が義務になっていないうえ、何を基準に会社を監査するのかもない」と述べ、安全と第三者の監査について連邦の基準を求めた。",
+    "会合では、OpenAIとAnthropicのAIが暗号の弱点を見つけた件も話し合われた。参加者は、米国のAI企業が報告した発見は「その暗号にとって差し迫った脅威ではない」という見方を改めて示した。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Semafor",
+   "title": "Trump AI task force sets first safety control deadlines for frontier labs",
+   "org": "報道：Semafor（Ashley Gold記者）",
+   "published": "2026-12-03",
+   "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+   "note": "元記事",
+   "image": "https://img.semafor.com/e241c93d506560439f6da6b04ed34a53607e1ce8-4585x3056.jpg?rect=0,325,4585,2407&w=1200&h=630&q=75&auto=format",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    629
+   ]
+  },
+  {
+   "source": "The Next Web",
+   "title": "AI labs agree to hire external safety auditors by 31 December",
+   "org": "報道：The Next Web（Alina Maria Stan記者）",
+   "published": "2026-12-06",
+   "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
+   "note": "関連"
+  }
+ ]
+}

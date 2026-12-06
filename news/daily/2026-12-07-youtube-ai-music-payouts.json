@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-07",
+ "category": "クリエイター",
+ "title": "YouTube、すべてAIで作った曲を有料会員の収益の分配から外す。歌手の声をまねたAIの曲を探す道具も",
+ "lead": "米YouTubeは12月4日、すべてをAIで作った曲を、音楽の有料会員から得た収益をアーティストに分ける対象から外すと発表した。歌手の歌声をAIでまねた曲を自動で見つける道具の提供も始める。AIの曲そのものは削除しない。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "発表は、YouTubeの音楽事業の幹部ワリード・ディアブ氏が公式ブログに書いた。有料会員の料金について、同社は「ファンが音楽の有料会員にお金を払うとき、そのお金は音楽を作る人のためになるべきだ」としている。対象は「すべてAIで作った」曲で、一部にAIを使った曲は外れない。ただ、どこからを「すべてAI」とみなすかの基準や、何曲・いくらが影響を受けるかは示していない。米TechCrunch（Anthony Ha記者）によると、広告からの収益の扱いには触れていない。",
+    "あわせて、アーティストや代理人が、自分の歌声をAIでまねた曲をYouTube上で自動で探せる道具を順に提供する。見つかった曲を削除するよう求めるか、そのまま残すかは本人が決める。すでにある、顔をまねた動画を見つける道具を広げたものだ。おすすめの欄では人が作った質の高い曲を優先し、AIが大きな役割を果たした曲には表示を付ける。",
+    "発表には、ユニバーサル・ミュージック・グループのデジタル部門の責任者マイケル・ナッシュ氏が「すべてAIで作った曲を有料会員の分配から外すのは、非常に意味のある一歩だ」とする言葉も載った。音楽配信では、米Tidalが11月に、すべてAIで作った曲を禁じて削除すると発表している。AIで大量に作った曲が配信サービスにあふれ、人のアーティストに回るお金が薄まることへの対策が、各社で続いている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "YouTube",
+   "title": "How we're protecting and rewarding artists as AI changes music",
+   "org": "公式発表：YouTube（Waleed Diab、Global Head of Recorded Music Business Development）",
+   "published": "2026-12-04",
+   "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+   "note": "元記事",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-webp.max-1440x810.png",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  },
+  {
+   "source": "TechCrunch",
+   "title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+   "org": "報道：TechCrunch（Anthony Ha記者）",
+   "published": "2026-12-05",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "note": "関連"
+  }
+ ]
+}
