@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-12",
+ "category": "企業の動き",
+ "title": "画像生成AI「FLUX」のBlack Forest Labs、スイスのロボット企業mimicを買収。工場向けロボット事業に参入",
+ "lead": "画像生成AI「FLUX」を開発するドイツのBlack Forest Labs（BFL）は12月10日、スイス・チューリッヒのロボット企業mimic robotics（ミミック・ロボティクス）を買収したと発表した。mimicの60人超はBFLの新しいロボット部門に移り、工場に、ロボットをAIごと丸ごと納める事業を始める。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "BFLは2024年にドイツ南西部のフライブルクで生まれた会社で、画像を作るAIの「FLUX」シリーズで知られる。買収したmimicは、同じ2024年にスイス連邦工科大学チューリッヒ校（ETH Zurich）の研究者が作った会社で、器用に物をつかむロボットの手と、人が工場で作業する様子を記録する身に着ける装置を自社で作っている。BFLの発表に買収額は書かれていない。米テック媒体The Neuronは、金額は非公開としたうえで「9けた（数億ドル規模）」の取引だと報じている。",
+    "両社はもともと組んでいた。7月には、映像と動き（アクション）を一緒に学ぶ「ビデオ・アクションモデル」の「FLUX-mimic」を共同で発表し、ドイツの自動車メーカーAudiの工場で試験と導入を進めてきた。mimicの「FLUX-mimic-x」は、NVIDIAのロボット評価の基準「RoboLab」で、その場で動くモデルの中で1位だとBFLはしている。mimicはBMWグループとの、工場のデータを使った共同研究も公表している。",
+    "買収で、mimicのチームは「Black Forest Labs Robotics」という部門になり、画像・動画の事業と並ぶ柱になる。移るのはETH Zurich、MIT、スタンフォード大学出身の研究者や、Google DeepMind、Teslaの人型ロボット「Optimus」の開発に関わった技術者などで、BFLの人員は175人を超える。チューリッヒは、フライブルク、サンフランシスコに続く3つ目の拠点になる。",
+    "新部門は、製造業の会社に、ロボットを動かす仕組みを端から端まで納め、本番の現場での働きに責任を持つという。ロボットを作るほかの会社には、FLUXの「ワールド・アクションモデル」（周りの様子の変化と自分の動きをあわせて予測するAI）を、だれでも使える公開の重み、API、企業向けの非公開の上位モデルの3つの形で出す。mimicの共同創業者でCEOのElvis Nava氏は「いまロボットでいちばん賢いやり方は、最先端の知能を自分で持つことだ」と述べた。BFLは、画像と動画の研究の公表と、公開の重みのモデルの提供も続けるとしている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Black Forest Labs",
+   "title": "Black Forest Labs acquires mimic robotics",
+   "org": "公式発表：Black Forest Labs",
+   "published": "2026-12-10",
+   "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+   "note": "元記事",
+   "image": "https://bfl.ai/api/og/blog/black-forest-labs-acquires-mimic-robotics",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    630
+   ]
+  },
+  {
+   "source": "The Neuron",
+   "title": "Black Forest Labs acquires mimic Robotics",
+   "org": "報道：The Neuron（Corey Noles）",
+   "published": "2026-12-10",
+   "url": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/",
+   "note": "関連"
+  }
+ ]
+}

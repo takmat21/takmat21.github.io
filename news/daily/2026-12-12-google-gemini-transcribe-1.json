@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-12",
+ "category": "新モデル",
+ "title": "Google、文字起こし専用のAI「Gemini Transcribe 1」を公開。93言語、8時間の録音、話し手8人を聞き分け",
+ "lead": "米Googleは12月10日、音声を文字にするAIモデル「Gemini Transcribe 1」（録音済みの音声向け）と「Gemini Transcribe Live 1」（会話や電話をその場で文字にする向け）を公開した。開発者はGemini APIとGoogle AI Studioからすぐ使え、YouTubeの自動字幕やGeminiアプリにも入った。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "2つは、これまでの「Gemini 3.5 Transcribe」の後継で、Googleの音声モデルに新しい名前の付け方を使った最初の製品になる。発表はGoogleのブログで、主任ソフトウェアエンジニアのParisa Haghani氏と研究プロダクトマネージャーのAnton Beckerman氏の連名で出た。",
+    "録音向けのTranscribe 1は93の言語に対応し、最長8時間の音声を続けて処理できる。単語ごとに何秒の所で話されたかの時刻を付け、15分未満の録音なら最大8人の話し手を聞き分ける。処理の速さは前のモデルより約30％速いという。その場で文字にするLive 1は88言語に対応し、AIが電話に応対する仕組みや、音質の低い電話の音声（8kHz）向けに作られた。",
+    "どちらも、社名・製品名・薬の名前のような特殊な言葉を最大1,000語まで先に登録でき、話された言語を自動で見分けて印を付ける。精度について、Googleは外部の比較サイトの数字を示した。Artificial Analysisでの単語の誤り率（WER）は、Transcribe 1が2.2％（前は2.6％）、Live 1が2.6％で全体の3位。音声AIの比べ合いのサイトVoice Arenaでは、Live 1がその場の文字起こしで誤り率と固有名詞の正確さの両方で1位になったとしている。",
+    "使える場所は広い。開発者向けのGemini APIとGoogle AI Studioのほか、企業向けのGeminiでも一般提供を始めた。利用者向けには、Geminiアプリと、ショート動画を含むYouTubeのすべての動画の自動字幕に使われ、ChromeとGoogle Antigravityにも順に入る。音声で応対するAIの基盤を作るPipecat、Agora、LiveKit、Streamの各社がLive 1を組み込む。料金は発表の中で示されていない。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Google",
+   "title": "Gemini Transcribe Live 1 and Gemini Transcribe 1",
+   "org": "公式発表：Google（Parisa Haghani、Anton Beckerman）",
+   "published": "2026-12-10",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "note": "元記事",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+   "image_ok": true,
+   "image_size": [
+    1300,
+    731
+   ]
+  }
+ ]
+}

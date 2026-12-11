@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-12",
+ "category": "評価・信頼性",
+ "title": "AIが書いたGPU向けプログラム、試験に通っても17本に1本は安全上の欠陥。NVIDIAの研究者らが調査",
+ "lead": "NVIDIAの研究者らは、AIが書いたCUDAカーネル（NVIDIAのGPUの上でAIの重い計算を受け持つ小さなプログラム）を調べ、試験に合格した2,876本のうち5.9％にあたる170本に、メモリの範囲外の読み出しなどの欠陥があったとする論文をarXivで公開した。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "研究チームは、8つのAIモデルにカーネルを書かせ、ベンチマーク（性能を比べるための決まった問題集）の試験に通ったものだけを残した。そのうえで、確保した場所の外のメモリを読む、まだ書き込んでいないメモリを読む、複数の処理が同じデータを同時に書き換えて結果が乱れる（データ競合）、の3種類の欠陥がないかを調べた。結果は、およそ17本に1本が欠陥を抱えていた。メモリの安全を破っていたのが100本、データ競合が85本で、両方を持つものもあった。",
+    "やっかいなのは、欠陥があっても答えが合ってしまうことだ。170本のうち76本は、欠陥が起きる入力でも正しい答えを返したため、答えを照らし合わせるだけの試験では見つからない。残る86本は、試験で一度も使われなかった入力のときにだけ欠陥が出た。報じたHelp Net Securityは「GPUのメモリの不具合は、めったに落ちない」と書いている。",
+    "実害の例もある。GoogleのGemini 3.1 Proが、AIモデルQwen3-8Bのために書いた計算部品は、位置を数えるのに32ビットの数を使っていたため、8,193トークン（AIが文章を区切って扱う単位）で数があふれた。試験で使った最大の長さのすぐ先だった。8,193から32,768トークンの18通りの入力を与えると、モデル全体がすべて止まった。実際に使われている最適化の仕組みが「最良」として選んだ12本のうち2本にも欠陥があった。",
+    "AIモデルの違いは大きかった。OpenAIのGPT-6 Solが欠陥のあるカーネルを書く見込み（オッズ）は、AnthropicのClaude Opus 5.5の約21倍だった。一方、頼み方の工夫はあまり効かず、「速さを求めない」「安全に書くよう指示する」「すべての入力で正しくあることを求める」の3つを合わせても、2.5％には欠陥が残った。AIに自分のコードを見直させても本物の不具合は3分の1ほどしか見つからず、問題のないコードにも同じくらい「不具合あり」と言った。",
+    "効いたのは、外からの点検を作業の流れに組み込むことだった。最適化を10回くり返す間、毎回、別のAIに壊れる入力を探させたところ、GPT-6 Solの最終的な欠陥カーネルは157本中17本から2本に減った。メモリの不正を見張る道具（サニタイザー）を毎回動かす方法は速度を14％落とした。研究チームは、試験に通ったことは「試した入力で動いた」ことしか示さないとして、AIが書いたコードを受け入れる基準に安全の点検を入れるよう求めている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "arXiv",
+   "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+   "org": "研究：Mohamed Tarek Ibn Ziad、Bodhisatwa Chatterjee、Siva Kumar Sastry Hari、Rajan Yadav、Humphrey Shi、Christos Kozyrakis（NVIDIAの研究者ら。所属はHelp Net Securityの報道による）",
+   "published": "2026-12-04（v1）",
+   "url": "https://arxiv.org/abs/2612.06798",
+   "note": "元記事",
+   "image": "",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  },
+  {
+   "source": "Help Net Security",
+   "title": "AI-written CUDA kernels can pass their tests and still be unsafe",
+   "org": "報道：Help Net Security（Anamarija Pogorelec記者）",
+   "published": "2026-12-10",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/",
+   "note": "関連"
+  }
+ ]
+}
