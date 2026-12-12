@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>文のコピー</title>
+<style>
+:root{--bg:#f6f7f9;--fg:#1d2733;--ac:#1f6feb;--ok:#1a7f37;--card:#fff;--bd:#d0d7de}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--card:#161b22;--bd:#30363d}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:18px;margin:4px 0 12px}
+button{width:100%;font-size:20px;font-weight:700;padding:16px;border:0;border-radius:10px;background:var(--ac);color:#fff;cursor:pointer}
+button.ok{background:var(--ok)}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px;font-size:15px;line-height:1.7;margin-top:14px}
+p.note{font-size:13px;opacity:.75}
+</style></head><body><main>
+<h1 id="t">文のコピー</h1>
+<button id="b">この文をコピーする</button>
+<pre id="x">読み込み中…</pre>
+<p class="note">文はこのページのアドレスの「#」より後ろにだけ入っていて、サーバーには送られません。</p>
+</main>
+<script>
+(async()=>{
+  const x=document.getElementById('x'),b=document.getElementById('b'),t=document.getElementById('t');
+  let text='';
+  try{
+    const h=location.hash.slice(1);const p=new URLSearchParams(h);
+    const d=p.get('z'); if(p.get('t')) {t.textContent=p.get('t');document.title=p.get('t');}
+    const bin=Uint8Array.from(atob(d.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+    const s=new Blob([bin]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+    text=await new Response(s).text();
+    x.textContent=text;
+  }catch(e){x.textContent='文を読めませんでした。';b.disabled=true;return}
+  async function copy(){
+    try{await navigator.clipboard.writeText(text);}
+    catch(e){const r=document.createRange();r.selectNodeContents(x);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);document.execCommand('copy');}
+    b.textContent='コピーしました';b.classList.add('ok');
+  }
+  b.onclick=copy;
+  try{await navigator.clipboard.writeText(text);b.textContent='コピーしました（もう一度押してもコピーできます）';b.classList.add('ok')}catch(e){}
+})();
+</script>
+</body></html>
