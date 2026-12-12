@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-13",
+ "category": "製品・サービス",
+ "title": "Google、AIで作った画像や動画を見分ける「SynthID Detector」を強化。撮影や編集の履歴「C2PA」も読み取るように",
+ "lead": "米Googleは12月10日、画像・動画・音声がAIで作られたり手を加えられたりしたかを調べる道具「SynthID Detector」で、自社の電子透かしに加え、業界共通の来歴情報「C2PA（コンテンツ・クレデンシャル）」も読み取れるようにしたと発表した。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "SynthIDは、Googleが作った電子透かし（人の目には見えない印をデータに埋め込む技術）で、AIで作った物かどうかを後から確かめられる。Google自身のほか、OpenAI、NVIDIA、韓国のKakao、Appleが使っており、今回、AIの動画やアバター（AIで作る話し手の映像）を手がけるHeyGenも加わると発表した。ただ、SynthIDを使う会社はまだ限られている。",
+    "そこで、より多くの道具が対応するC2PAも読めるようにした。C2PAは、ファイルを作った人、作成や編集に使ったソフトや機器、使った素材、変更の履歴などを記録する業界の規格で、AdobeのPhotoshopのほか、キヤノン、ニコン、ソニーのカメラも対応している。SynthID Detectorに画像などを上げると、透かしの有無とあわせて、C2PAに書かれた作り方の情報が表示される。",
+    "企業向けには、Google Cloudの「Verify AI API」を、画像について一般提供した。画像の画素からAIで作った物の特徴を調べると同時に、C2PAの情報（暗号による電子署名、署名した機関、モデルの名前、編集の記録など）を1つの仕組みでまとめて確かめられる。",
+    "AIで作った画像や動画が本物と見分けにくくなる中、1社の透かしだけでは確かめられる範囲が限られる。業界共通の記録も読むことで、AIで作った物を見つけられる場面を広げる狙いがある。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Google",
+   "title": "New updates to SynthID Detector",
+   "org": "公式発表：Google",
+   "published": "2026-12-10",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "note": "元記事",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png",
+   "image_ok": true,
+   "image_size": [
+    1440,
+    810
+   ]
+  },
+  {
+   "source": "The Verge",
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "org": "報道：The Verge",
+   "published": "2026-12-11",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "note": "報道（対応する会社と機器）"
+  }
+ ]
+}
