@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-14",
+ "category": "製品・サービス",
+ "title": "Anthropic、頼まれる前に仕事を引き受けるAI「Claude Duet」の試験提供を終了。150超の国で順番待ちなしに",
+ "lead": "米Anthropicは12月10日、メールや予定表など連携した道具を自分で確かめ、頼まれる前に仕事を引き受けるAIエージェント（指示を受けて自分で作業を進めるAI）「Claude Duet」の研究用の試験提供（リサーチプレビュー）を終え、順番待ちをなくしたと発表した。有料のPro・Max・Ultra・Teamの各プランで、150を超える国・地域で使える。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "Duetは10月に試験提供として始まった。米メディア9to5Macによると、Duetは自分専用のクラウド上のコンピューターで動くため、利用者のiPhoneやMacの電源を入れておく必要はない。使えるのはiOS、Android、Mac、ウェブで、欧州経済領域（EEA）、英国、スイスは対象外。Anthropicはこれらの地域への対応を進めているとしている。",
+    "試験提供のころからの変化として、Anthropicは、より多くの作業を終えてから結果を返すようになったこと、利用者への割り込みが減ったこと、ほかのClaude製品との連携が深まったこと、していることがより見えるようになったことを挙げた。9to5Macは、承認を求める回数が約3分の1減ったと伝えている。",
+    "権限の扱いについて、Anthropicは、メールの送信や買い物のような重要な操作の前には利用者に確認するよう作ってあると説明する。ただし、いつも先に聞くわけではなく、利用者があらかじめ予定に入れた作業などは、聞かずに実行することがあるとも明記した。9to5Macによると、Slackのチャンネルへの投稿のような決まった操作には、前もって許可を与えておける。支払いや削除のような危険の大きい操作は、その都度確認する。Claude本体やClaude Codeと同じく、別の判定用の仕組み（分類器）が、重要な操作を利用者の頼みと照らし合わせて点検する。利用者はDuetが使うブラウザの画面を見たり、途中で操作を代わったり、「タスク」の画面で進み具合を追ったりできる。",
+    "Duetは、プロジェクトやプログラミング用のClaude Codeの作業を自分で始めることもできる。その作業に何へのアクセスを許すかは利用者が選ぶ。",
+    "会社の組織で使うTeamプランでは、12月17日にDuetが自動でオンになる。管理者は、それより早く使い始めることも、オフのままにしておくこともできる。9to5Macによると、今後はメールでDuetに仕事を頼む機能や、対応するメッセージアプリを増やす予定だ。同様の、利用者の代わりに用事をこなすAIとしては、OpenAIの「Dots」やMetaの「Muse」などが先に出ている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Claude（Anthropic）",
+   "title": "Claude Duet is out of research preview",
+   "org": "公式発表：Anthropic（Claudeの更新履歴）",
+   "published": "2026-12-10",
+   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "note": "元記事",
+   "image": "https://assets.claude.com/fc85f6bedfcf8916dc82ae0ec0863577381db6bc.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+   "image_ok": true,
+   "image_size": [
+    2400,
+    1260
+   ]
+  },
+  {
+   "source": "9to5Mac",
+   "title": "Claude Duet drops waitlist, expands to more than 150 countries",
+   "org": "報道：9to5Mac（Zac Hall）",
+   "published": "2026-12-10",
+   "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries",
+   "note": "報道（承認の回数・権限のくわしい説明）"
+  }
+ ]
+}

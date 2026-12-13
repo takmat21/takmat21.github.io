@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-14",
+ "category": "製品・サービス",
+ "title": "Google、仕事用のAIエージェント「Gemini agent」を世界の企業へ。自分のアカウントを持つ「同僚」役のminisも試験提供",
+ "lead": "米Googleは12月9日、10月に大企業向けに始めた仕事用のAIエージェント（指示を受けて自分で作業を進めるAI）「Gemini agent」を、世界の企業へ広げると発表した。あわせて、決まった仕事を受け持つ専用のエージェント「minis（ミニ）」の試験提供を始めた。チーム用のminisは自分のGoogle Workspaceのアカウントを持ち、社員と同じようにチームの中で働く。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "発表はGoogleとAlphabetのスンダー・ピチャイCEOが自社のブログで行った。Gemini agentはGoogle Workspaceの中で使え、GmailのAI受信箱からは、返信の下書き、Sheetsへのデータの取りまとめ、会議の日程調整（利用者の許可を得たうえで）といった何段階もの作業を1回のクリックで始められる。Jira、Microsoft 365、Salesforce、ServiceNow、Slackなど他社の道具ともつながる。Googleが10月に大企業から始めたのは、安全・統治・プライバシーへの要求が最も厳しい相手だからだとしている。",
+    "minisは、新しい社員の受け入れ、毎週の営業見込みの報告、新製品の発売前の準備のような、繰り返しの仕事を受け持つ。プログラムを書かずに作れる。個人の仕事の延長として働く個人用と、チームの調整を受け持つチーム用があり、どちらも固有のIDを持つ。各miniがどの情報に触れられるかは管理者が決める。米CNBCによると、minisは会社のメールアドレス、カレンダー、Driveを持ち、利用者がノートパソコンを閉じたあとも動き続ける。Google Cloudのジェイミー・デ・ゲール氏はCNBCに「チームのminiが見られるのは、新しい社員に渡すのと同じように、チームとして共有した物だけだ」と話した。周辺機器のLogitechは、minisを自分の受信箱とチャットの席を持つチームの一員として迎えているという。",
+    "エージェントは主にGoogleの「Gemini 4」の系統のモデルで動き、Googleは性能・速さ・費用のつり合いのよい「Neon」を勧めている。管理者は発表の日から、AnthropicのClaude Opus 5.5とClaude Sonnet 5.5も選べるようになり、OpenAIのモデルも翌週から試験提供に入る。Googleは、主要な3社の非公開型の最先端モデルを1つの企業向けAIの基盤で出す大手クラウドは自社だけになると主張している。",
+    "社内のデータの扱いでは、BigQueryなどにあるデータを、ファイルを動かさず、追加の転送料もかけずに使える。試験提供の「Knowledge Catalog」を既定でオンにし、Googleは答えの正確さが約4倍に上がり、待ち時間は最大33%、使うトークン（AIが処理する文字の単位）は最大75%減ると説明する。エージェントが見られるのは、利用者に見る権限がある記録だけだ。",
+    "CNBCによると、料金は月額か使った分の支払いを選べ、minisは追加の有料の席には数えない。CNBCは今回の発表を、作業をこなすAIで先行するMicrosoftの「Copilot Cowork」やAnthropicの「Claude Cowork」に追いつく狙いだと位置づけた。Bank of Americaが引いたSensor Towerの数字では、11月にスマートフォンで毎日使う人がChatGPTは3,300万人増えたのに対し、Geminiは600万人の増加だった。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Google",
+   "title": "Bringing the Gemini agent to businesses everywhere",
+   "org": "公式発表：Google（スンダー・ピチャイCEO）",
+   "published": "2026-12-09",
+   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+   "note": "元記事",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png",
+   "image_ok": true,
+   "image_size": [
+    1300,
+    731
+   ]
+  },
+  {
+   "source": "CNBC",
+   "title": "Google looks to close AI agent gap with Gemini 'minis' virtual co-workers",
+   "org": "報道：CNBC（MacKenzie Sigalos）",
+   "published": "2026-12-09",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+   "note": "報道（料金・関係者の話・競争）"
+  }
+ ]
+}
