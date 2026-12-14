@@ -19,6 +19,7 @@ h1{font-size:20px;margin:0 0 12px}
 .ok{color:var(--ok)}.ng{color:var(--ng)}
 dl{margin:0;display:grid;grid-template-columns:5em 1fr;gap:4px 8px}
 dt{color:var(--sub)}dd{margin:0;overflow-wrap:anywhere}
+textarea{width:100%;height:200px;margin-top:8px;font:12px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:2px solid var(--ng);border-radius:8px}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:240px;overflow:auto;font-size:13px;margin:8px 0 0;color:var(--sub)}
 button{font:inherit;padding:10px 16px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer;margin:8px 8px 0 0}
 button.sub{background:transparent;color:var(--acc)}
@@ -34,6 +35,7 @@ a{color:var(--acc)}
 <div class="card" id="info" hidden>
 <dl><dt>会社</dt><dd id="i-company"></dd><dt>題名</dt><dd id="i-title"></dd><dt>URL</dt><dd id="i-url"></dd><dt>本文</dt><dd id="i-len"></dd></dl>
 <pre id="i-body"></pre>
+<textarea id="manual" readonly hidden></textarea>
 </div>
 <p><a href="kyujin.html">入れ方・設定のページ</a></p>
 </main>
@@ -53,9 +55,11 @@ var raw=location.hash.slice(1), d=null;
 if(raw){try{d=JSON.parse(decodeURIComponent(raw));}catch(e){d=null;}}
 try{history.replaceState(null,'',location.pathname);}catch(e){}
 
-if(!raw){setStatus('このページは、ブックマークレット「求人を送る」から開きます。','',' 入れ方は下のリンクから。');return;}
+if(!raw){setStatus('このページは、ブックマークレット「求人を送る」から開きます。','','入れ方は下のリンクから。');return;}
 if(!d||typeof d!=='object'||typeof d.url!=='string'){setStatus('受け取った中身が読めませんでした。','ng','求人のページで、もう一度ブックマークレットを押してください。');return;}
 
+var atMs=Date.parse(d.at||'');
+if(!/^https?:\/\//i.test(d.url)||!(Math.abs(Date.now()-atMs)<10*60*1000)){setStatus('古いリンクか、形のちがうリンクなので送りません。','ng','求人のページで、もう一度ブックマークレットを押してください。');return;}
 var data={url:String(d.url),title:String(d.title||''),company:String(d.company||''),body:String(d.body||''),at:String(d.at||'')};
 var text='【求人本文】\nURL：'+data.url+'\n会社：'+data.company+'\n題名：'+data.title+'\n\n'+data.body;
 
@@ -69,7 +73,7 @@ document.title='求人を送る：'+(data.company||data.title||'');
 
 function copyNow(fromClick){
   function done(){setStatus($('status').dataset.fail||'送れませんでした。','ng','本文をコピーしました。チャットに貼ってください。');}
-  function manual(){$('copy').hidden=false;if(fromClick)setStatus($('status').dataset.fail||'送れませんでした。','ng','コピーできませんでした。Ctrl+C が使えないときは、統括に「コピーできない」と伝えてください。');}
+  function manual(){$('copy').hidden=false;var ta=$('manual');ta.value=text;ta.hidden=false;ta.focus();ta.select();setStatus($('status').dataset.fail||'送れませんでした。','ng','自動でコピーできませんでした。下の枠の文が選ばれているので、Ctrl+C でコピーしてチャットに貼ってください。');}
   if(navigator.clipboard&&navigator.clipboard.writeText){
     return navigator.clipboard.writeText(text).then(done,function(){
       if(execCopy())done();else{manual();}
@@ -108,6 +112,8 @@ fetch(gas,{method:'POST',body:payload,redirect:'follow',credentials:'omit'})
       closeTimer=setTimeout(function(){window.close();},5000);
     }else if(j.error==='bad_key'){
       fail('合言葉がちがいます（設定のページで直してください）。');
+    }else if(j.error==='old'){
+      fail('押してから時間がたちすぎました（PC の時計がずれているかもしれません）。');
     }else{
       fail('送り先でエラーが出ました（'+String(j.error||'不明')+'）。');
     }

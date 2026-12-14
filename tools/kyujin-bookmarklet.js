@@ -14,8 +14,8 @@ var title=pick(['h1[data-testid="jobsearch-JobInfoHeader-title"]','.jobsearch-Jo
 var company=pick(['[data-testid="inlineHeader-companyName"]','[data-company-name="true"]','[data-testid="jobsearch-CompanyInfoContainer"] a','.jobsearch-CompanyInfoContainer a'])||(jp&&jp.hiringOrganization&&val(jp.hiringOrganization.name||jp.hiringOrganization))||meta('og:site_name');
 var body=pick(['#jobDescriptionText','[data-testid="jobDescriptionText"]','.jobsearch-JobComponent-description']);
 var how='本文の欄';
+if(!body&&jp){var jd=val(jp.description);if(jd.length>=200){body=jd;how='構造化データ';}}
 if(!body){body=tx(document.body);how='ページ全体';}
-if(!body&&jp){body=val(jp.description);how='構造化データ';}
 if(jp){var ex=[['求める経験',jp.experienceRequirements],['資格',jp.qualifications],['スキル',jp.skills],['学歴',jp.educationRequirements]];var add=[];for(var x=0;x<ex.length;x++){var s=val(ex[x][1]);if(s&&body.indexOf(s.slice(0,40))<0)add.push('【'+ex[x][0]+'（構造化データ）】\n'+s);}if(add.length)body+='\n\n'+add.join('\n\n');}
 title=title.replace(/\s+/g,' ').slice(0,500);company=company.replace(/\s+/g,' ').slice(0,300);
 if(body.length>MAX)body=body.slice(0,MAX)+'\n…（長いので '+MAX+' 字で切りました）';
