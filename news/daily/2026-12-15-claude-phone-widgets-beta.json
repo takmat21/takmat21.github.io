@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-15",
+ "category": "製品・サービス",
+ "title": "Anthropic、Claudeに頼んでスマホのホーム画面の小窓を作れる機能を試験提供。iPhoneとAndroidで",
+ "lead": "米Anthropicは12月14日、AIの「Claude」に言葉で頼むだけで、iPhone・iPad・Androidのホーム画面に置くウィジェット（アプリを開かずに情報を見られる小さな窓）を作れる機能を、有料のPro・Max・Ultraプランで試験的に始めた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "利用者は、何を表示したいか、どんな見た目にしたいかを文章で伝え、あとから直しも頼める。Anthropicは例として、会議の前の準備のまとめ、発売日までの残り日数、ネットショップの注文、ピックルボール（テニスに似た球技）の得点板の4つを示した。",
+    "ウィジェットは、つないだアプリを1つ、または許可したウェブサイトの情報を使え、Claude自身に考えさせることもできる。情報が要るものは、Claudeがふつう先に利用者の許可を求める。表示は、Claudeのアプリを閉じていても15〜60分ごとに新しくなる。ただし、アプリを7日開かないと更新が止まり、開き直すと再開する。",
+    "作るときと、ウィジェットがClaudeに問い合わせるときは、プランの利用枠を使う。枠を超えたら、設定していれば追加の利用分で払う。Androidだけは、一覧をスクロールしたり、ウィジェットに直接文字を打ち込んだり、壁紙の色に合わせたりできる。使えるのはiOS 26.4以降とAndroid 12以降。",
+    "試験提供のため、1回で思いどおりにできないことがあるとAnthropicは断っている。作ったウィジェットを人と共有することはまだできず、健康やお金に関わる連携先の多くには対応していない。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Claude（Anthropic）",
+   "title": "Make your own phone widgets with Claude",
+   "org": "公式発表：Anthropic",
+   "published": "2026-12-14",
+   "url": "https://claude.com/resources/articles/make-widgets",
+   "note": "元記事",
+   "image": "https://claude.com/resources/articles/make-widgets/opengraph-image/og",
+   "image_ok": false,
+   "image_size": [
+    2400,
+    1260
+   ]
+  }
+ ]
+}
