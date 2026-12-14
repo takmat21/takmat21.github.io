@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>求人を送るボタン</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d1d1b;--sub:#5f5e58;--line:#dedcd3;--ok:#1d7a46;--ng:#b3261e;--acc:#1f5fbf;--btn:#c2410c;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1b1b19;--card:#262623;--ink:#ecebe6;--sub:#a9a79e;--line:#3a3934;--ok:#5cc58a;--ng:#ff8a80;--acc:#8ab4ff;--btn:#ea7a3c;}}
+:root[data-theme="dark"]{--bg:#1b1b19;--card:#262623;--ink:#ecebe6;--sub:#a9a79e;--line:#3a3934;--ok:#5cc58a;--ng:#ff8a80;--acc:#8ab4ff;--btn:#ea7a3c;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:24px;margin:0 0 4px}
+h2{font-size:18px;margin:0 0 8px}
+.lead{color:var(--sub);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+ol{padding-left:1.4em;margin:0}
+li{margin:4px 0}
+kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 5px;font-size:.9em;background:var(--bg)}
+.bm{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--btn);color:#fff;font-weight:700;text-decoration:none;cursor:grab;margin:8px 0}
+.bm[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
+label{display:block;font-weight:600;margin-top:10px}
+input{width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer;margin:12px 8px 0 0}
+button.sub{background:transparent;color:var(--acc)}
+.msg{margin-top:8px;font-weight:600}
+.ok{color:var(--ok)}.ng{color:var(--ng)}
+.note{color:var(--sub);font-size:14px}
+textarea{width:100%;height:90px;font:12px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px}
+details summary{cursor:pointer;color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>求人を送るボタン</h1>
+<p class="lead">Indeed などの求人ページで1回押すと、ページの本文が管理表のタブ「求人本文」に届きます。統括はそれを読んで、応募書類と照らし合わせます。PC の Chrome で使います（スマホは使えません）。</p>
+
+<section class="card">
+<h2>1. ボタンをブックマークバーに入れる（はじめの1回だけ）</h2>
+<ol>
+<li>ブックマークバーが見えないときは <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>（Mac は <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>）。</li>
+<li>下のオレンジのボタンを、ブックマークバーへ<strong>ドラッグ</strong>します（ここで押しても何も起きません）。<br>
+<a class="bm" id="bm" href="#" aria-disabled="true">求人を送る</a> <span class="note" id="bm-state">準備中…</span></li>
+</ol>
+<details><summary>ドラッグできないとき</summary>
+<ol>
+<li>下の文を全部コピーします（「コピー」を押す）。</li>
+<li>ブックマークバーで右クリック →「ページを追加」→ 名前に「求人を送る」、URL に貼りつけ → 保存。</li>
+</ol>
+<textarea id="bm-code" readonly></textarea>
+<button type="button" class="sub" id="bm-copy">コピー</button> <span class="note" id="bm-copy-msg"></span>
+</details>
+</section>
+
+<section class="card">
+<h2>2. 送り先を入れる（はじめの1回だけ）</h2>
+<p class="note">Apps Script の「ウェブアプリの URL」と「合言葉」を入れて「保存」。この PC の Chrome の中だけに残り、ほかの人には見えません。合言葉はチャットに書かないでください。</p>
+<form id="cfg" autocomplete="off">
+<label for="gas">ウェブアプリの URL（https://script.google.com/… /exec）</label>
+<input id="gas" type="url" spellcheck="false" placeholder="https://script.google.com/macros/s/……/exec">
+<label for="key">合言葉</label>
+<input id="key" type="password" spellcheck="false" placeholder="スクリプト プロパティ KYUJIN_KEY と同じ値">
+<button type="submit">保存</button><button type="button" class="sub" id="check">つながるか確かめる</button><button type="button" class="sub" id="clear">消す</button>
+<div class="msg" id="cfg-msg"></div>
+</form>
+</section>
+
+<section class="card">
+<h2>3. 使い方（毎回）</h2>
+<ol>
+<li>Chrome で求人のページを開きます（Indeed の求人、Indeed から開いた会社の求人ページなど）。</li>
+<li>ブックマークバーの「求人を送る」を1回押します。</li>
+<li>新しいタブに「送りました」と出たら完了です（5秒で閉じます）。チャットで統括に「送った」と伝えてください。</li>
+<li>「送れませんでした」と出たときは、本文がコピーされています。そのままチャットに貼ってください。</li>
+</ol>
+<p class="note">送るのは、そのページの URL・題名・会社名・本文・押した日時だけです。ログインの情報やクッキーは送りません。</p>
+</section>
+</main>
+<script>
+(function(){
+'use strict';
+var LS_URL='kyujin.gasUrl', LS_KEY='kyujin.key';
+var GAS_RE=/^https:\/\/script\.google\.com\/(?:a\/macros\/[A-Za-z0-9.\-]+|macros)\/s\/[A-Za-z0-9_\-]+\/exec$/;
+var $=function(id){return document.getElementById(id);};
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k)||'';if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v);return true;}catch(e){return v===undefined?'':false;}}
+function msg(t,c){var m=$('cfg-msg');m.textContent=t;m.className='msg '+(c||'');}
+
+// ブックマークレットを作る
+fetch('kyujin-bookmarklet.js',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(src){
+  var href='javascript:'+encodeURIComponent(src.trim());
+  var a=$('bm');a.href=href;a.removeAttribute('aria-disabled');
+  $('bm-code').value=href;
+  $('bm-state').textContent='← これをドラッグ';
+}).catch(function(){$('bm-state').textContent='読みこめませんでした。ページを開き直してください。';});
+$('bm').addEventListener('click',function(e){e.preventDefault();$('bm-state').textContent='ここでは押さず、ブックマークバーへドラッグしてください。';});
+$('bm-copy').addEventListener('click',function(){
+  var t=$('bm-code').value;if(!t)return;
+  var ok=function(){$('bm-copy-msg').textContent='コピーしました';};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,function(){$('bm-code').select();$('bm-copy-msg').textContent='Ctrl+C でコピーしてください';});
+  else{$('bm-code').select();$('bm-copy-msg').textContent='Ctrl+C でコピーしてください';}
+});
+
+// 設定
+$('gas').value=ls(LS_URL);
+if(ls(LS_KEY))$('key').placeholder='（保存ずみ。変えるときだけ入れる）';
+if(ls(LS_URL)&&ls(LS_KEY))msg('保存ずみです。','ok');
+$('cfg').addEventListener('submit',function(e){
+  e.preventDefault();
+  var g=$('gas').value.trim(), k=$('key').value.trim();
+  if(!GAS_RE.test(g)){msg('URL の形がちがいます。https://script.google.com/ で始まり /exec で終わる URL を入れてください。','ng');return;}
+  if(!k&&!ls(LS_KEY)){msg('合言葉を入れてください。','ng');return;}
+  if(!ls(LS_URL,g)||(k&&!ls(LS_KEY,k))){msg('保存できませんでした（Chrome のシークレット ウィンドウでは残りません）。','ng');return;}
+  $('key').value='';$('key').placeholder='（保存ずみ。変えるときだけ入れる）';
+  msg('保存しました。「つながるか確かめる」を押してください。','ok');
+});
+$('clear').addEventListener('click',function(){ls(LS_URL,null);ls(LS_KEY,null);$('gas').value='';$('key').value='';$('key').placeholder='スクリプト プロパティ KYUJIN_KEY と同じ値';msg('消しました。');});
+$('check').addEventListener('click',function(){
+  var g=ls(LS_URL), k=ls(LS_KEY);
+  if(!g||!k){msg('先に URL と合言葉を保存してください。','ng');return;}
+  msg('確かめています…');
+  fetch(g,{method:'POST',body:JSON.stringify({k:k,check:true}),redirect:'follow',credentials:'omit'})
+    .then(function(r){return r.text();})
+    .then(function(t){var j=null;try{j=JSON.parse(t);}catch(e){}
+      if(j&&j.ok)msg('つながりました。これで使えます。','ok');
+      else if(j&&j.error==='bad_key')msg('合言葉がちがいます。','ng');
+      else msg('返事が読めませんでした。デプロイの「アクセスできるユーザー」が「全員」か確かめてください。','ng');})
+    .catch(function(){msg('つながりませんでした。URL と、デプロイの「アクセスできるユーザー」が「全員」か確かめてください。','ng');});
+});
+})();
+</script>
+</body>
+</html>
