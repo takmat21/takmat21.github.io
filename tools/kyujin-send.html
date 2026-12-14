@@ -115,7 +115,8 @@ fetch(gas,{method:'POST',body:payload,redirect:'follow',credentials:'omit'})
     }else if(j.error==='old'){
       fail('押してから時間がたちすぎました（PC の時計がずれているかもしれません）。');
     }else{
-      fail('送り先でエラーが出ました（'+String(j.error||'不明')+'）。');
+      var M={busy:'送り先がこみあっていました。少しして、もう一度押してください。',bad_url:'このページの URL が送れない形でした。',bad_json:'送った中身が読めないと言われました。',server:'送り先（Apps Script）でエラーが出ました。'};
+      fail(M[j.error]||'送り先でエラーが出ました。');
     }
   })
   .catch(function(){
