@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-16",
+ "category": "モデル",
+ "title": "中国DeepSeek、新モデル「V4.1-Flash-1214」を無償公開。パソコン操作や長い作業の成績が大きく向上",
+ "lead": "中国のAI企業DeepSeek（深度求索）は、AIモデル「DeepSeek-V4.1-Flash」の改良版「DeepSeek-V4.1-Flash-1214」を、AIモデルの共有サイトHugging Faceで公開した。中身（重み）をだれでも取り出して使え、商用にも使えるMITライセンスで出している。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "新しいモデルは、前の版（Flash-1017）の弱点を直したものだと同社は説明する。規模は7630億パラメーター（AIの中の調整値の数）で、一度に読み込める量は100万トークン（AIが文章を扱う単位）。画像と文章を合わせて読むこともできる。同社は、全体の性能は自社の何倍も大きい公開モデルに並ぶが、大手の非公開モデルにはまだ及ばないとしている。",
+    "同社が示した試験の成績は、前の版から大きく伸びた。パソコン操作の試験「OSWorld V2.1」（ネットにつながない82問）は74.9から83.3に、コマンド操作で長い作業をこなす試験「Terminal-Bench 4.1」は39.2から61.1に、科学の作業版は11.3から46.5に、清華大学の研究水準の数学の問題65問（THU-ResearchMath）は42.7から65.7に上がった。答えの長さは前の版とほぼ同じで、長く書かせて点を稼いだのではないとしている。",
+    "比べた相手との差も示した。OSWorld V2.1ではOpenAIの「GPT 6.2 Sol」の75.5を上回り、Anthropicの「Claude Opus 5.5」の87.2には届かなかった。Terminal-Bench 4.1ではGPT 6.2 Solの61.5とほぼ並び、Claude Opus 5.5は66.4だった。プログラミングの試験は、AnthropicのClaude Codeの仕組みの上で測ったという。",
+    "もう1つの改良は、道具（外部の機能）を同時に複数呼び出せるようにした点だ。道具を1つずつ呼んで結果を待つ往復が減り、作業を最後まで終えるのにかかる時間が大きく縮んだと同社は述べている。ただし、具体的な速度の数字は示していない。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Hugging Face（DeepSeek）",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "公式発表：DeepSeek（モデルカード）",
+   "published": "2026-12",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "note": "元記事",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    648
+   ]
+  }
+ ]
+}

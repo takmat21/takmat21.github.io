@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-16",
+ "category": "製品・サービス",
+ "title": "Apple Intelligence、中国でようやく提供開始。アリババのQwenを組み込み、iOS 27.3で",
+ "lead": "米Appleは12月14日に配信を始めたiOS 27.3などの更新で、自社のAI機能「Apple Intelligence」を中国で初めて使えるようにした。中国では、地元のアリババ（阿里巴巴）と組み、同社のAIモデル「Qwen（通義千問）」をSiriや文章作成の機能に組み込んだ。米アップル専門メディアのMacRumorsが報じた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "Apple Intelligenceは米国ではiOS 18.1で始まったが、中国では提供が遅れていた。中国でAIのサービスを出すには、地元のAI企業と組み、当局の承認を得る必要があったためだ。今回、アリババとの提携と当局の承認がそろい、iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3で中国でも使えるようになった。",
+    "中国版では、Siri、文章の書き直しや要約をする「作文ツール」、カメラに写した物や場所を調べる「ビジュアルインテリジェンス」にQwenが使われる。作文ツールでは、Qwenを使って文章を一から書かせることもできる。Siriは、より詳しい答えが必要な質問をQwenに回し、写真やPDFなどの書類についての質問にも答える。",
+    "ほかに、メッセージ・FaceTime・電話の同時通訳、写真から余計な物を消す機能、言葉での写真検索、メールや通知の要約、優先度の高い通知の選び出し、メモアプリでの録音の要約、通話の文字起こしの要約、自分で作る絵文字「Genmoji」などが使える。一方で、iOS 27で加わった新しいSiriのAI機能やSiriのアプリは、中国版には含まれない。",
+    "使える機種は、iPhone 15 Pro以降、A17 Pro以降のiPad mini、M系列のチップを積んだすべてのiPadとMac、MacBook Neo。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "MacRumors",
+   "title": "Apple Intelligence Finally Launches in China With iOS 27.3",
+   "org": "報道：MacRumors（Juli Clover）",
+   "published": "2026-12-14",
+   "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+   "note": "元記事",
+   "image": "https://images.macrumors.com/t/6IhAN8cFSbUneI8wFqZDD6CVN8w=/1780x/article-new/2026/12/apple-intelligence-china.jpg",
+   "image_ok": true,
+   "image_size": [
+    1780,
+    1001
+   ]
+  }
+ ]
+}

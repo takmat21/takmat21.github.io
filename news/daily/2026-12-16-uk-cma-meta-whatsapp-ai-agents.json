@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-16",
+ "category": "規制・政策",
+ "title": "英競争当局、Metaに他社のAIエージェントをWhatsAppから締め出さないよう命令。調査中の暫定措置",
+ "lead": "英国の競争・市場庁（CMA）は12月14日、米Metaに対し、他社のAIアシスタントやAIエージェントがWhatsAppで英国の利用者とやり取りし続けられるようにする「暫定措置」を命じた。Metaが自社のAIだけを優遇し、競争を妨げていないかの調査が終わるまでの措置になる。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "CMAは12月9日、MetaがWhatsAppで他社のAIを締め出し、市場での強い立場を乱用している疑いがあるとして、正式な調査を始めていた。CMAによると、Metaは以前は使えていた一部の他社のAIエージェントの接続を打ち切る一方、自社のAI（「Muse」など）はWhatsAppの中で目立つ場所に置き、すぐ使えるようにしている。",
+    "今回の命令で、Metaは他社のAIアシスタントやエージェントが英国のWhatsApp利用者にメッセージを届けることを認めなければならない。条件は、料金を含め、12月8日の時点でWhatsAppの企業向けの仕組み（WhatsApp Business Platform）を使っていたほかの企業より不利にしてはいけない。つまり、締め出しが始まる前の扱いに戻すよう求めた形だ。",
+    "CMAは理由として、締め出しが英国の利用者の「どのAIエージェントを使うか」という選択を狭めること、そして最も多く使われているチャットアプリから競争相手を外すことで、AIエージェントの市場が広がりはじめた大事な時期に、競争の芽を摘みかねないことを挙げた。",
+    "同じ動きは欧州でも先にあった。欧州委員会は2026年6月、Metaに対し、EU域内でWhatsAppから他社のAIチャットボットを締め出すのをやめるよう暫定措置を命じている。英国の命令はこれに続くものとなる。",
+    "CMAは、暫定措置は調査の結論を先取りするものではなく、「現時点で競争法違反があったと決めつけてはならない」としている。今後、Metaが英国の市場で支配的な立場にあるか、あるとすれば今回の扱いが競争法（1998年競争法の第2章）の乱用にあたるかを調べる。措置は見直しや取り消しもありうる。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "英国 競争・市場庁（CMA）",
+   "title": "Suspected abuse of a dominant position by Meta in relation to its treatment of third party AI assistants and agents on its WhatsApp platform in the UK",
+   "org": "公式発表：英国 競争・市場庁（CMA）",
+   "published": "2026-12-14",
+   "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+   "note": "元記事",
+   "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
+   "image_ok": false,
+   "image_size": [
+    1200,
+    630
+   ]
+  },
+  {
+   "source": "Engadget",
+   "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+   "org": "報道：Engadget（Mariella Moon）",
+   "published": "2026-12-14",
+   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+   "note": "報道"
+  }
+ ]
+}
