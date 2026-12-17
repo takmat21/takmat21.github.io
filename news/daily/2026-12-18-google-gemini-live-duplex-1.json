@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-18",
+ "category": "製品・サービス",
+ "title": "Google、見る・聞く・話すを同時にこなす音声AI「Gemini Live Duplex 1」を公開。話しながら相づちや割り込みも",
+ "lead": "米Google DeepMindは12月16日、相手の話を聞きながら同時に話し、カメラや画面の映像も見続ける音声のAIモデル「Gemini Live Duplex 1（ジェミニ・ライブ・デュプレックス1）」と、電話応対などの音声エージェント向けの「Gemini Live 1」を発表した。開発者向けのGoogle AI Studioなどで試せる。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "これまでの音声AIの多くは、人が話し終わるのを待ってから答える「順番に話す」方式だった。Duplex 1は、Googleにとって初めての「全二重（フルデュプレックス。電話のように双方が同時に話せる方式）」のモデルで、話している最中も映像を見続け、「うん」「なるほど」といった相づちを返し、必要なら自分から話に割って入る。Googleは「積極的に聞き、口をはさみ、見せられたものにその場で反応する」相手だと説明している。今は主に英語向けに調整されている。",
+    "もう一つのGemini Live 1は、実際の業務で使う音声エージェント向けのモデルで、70以上の言語と2,000以上の声に対応する。予約の確認のように複数の手順で外部の道具を呼ぶ間も、話を途切れさせずに続けられる。スマホのGeminiアプリの音声会話にも順次組み込み、利用者が通話を切ったあとも頼まれた作業を最後まで進められるようにした。",
+    "Googleは成績の数字も示した。音声どうしの会話の品質を比べる第三者の指標「Artificial Analysis Speech-to-Speech Index」で、Duplex 1は総合1位、Live 1は3位。割り込み・相づち・背後の話し声・横で交わされる会話への対応を測る「Full-Duplex-Bench v1.5」では、Duplex 1が平均88.4%で首位だった。音声で仕事をやり遂げられるかを測る「Tau-Bench 3.0 Voice」では、Live 1の達成率が前のモデルの79.2%から88.0%に上がった。映像と音声を同時に扱うモデルを評価する新しい試験「LiveAV-Bench」も作り、論文とともに公開した。",
+    "開発者は、通信の方式であるWebRTCやWebSocketを使う「Live Interactions API」で両方のモデルを組み込める。Duplex 1は、会話を止めずに外部の道具を呼ぶことや、Google検索の結果を根拠にした答えにも対応する。Agora、LiveKit、Pipecat、Vercelなど、音声アプリを作るための6つの基盤が対応している。料金表は記事に載っていないが、同じ入力をくり返し使う部分は自動で使い回され、その分は95%安くなる。",
+    "安全面では、途切れずに続く映像と音声のやりとりに合わせて評価と歯止めを作り直したとしている。両モデルが出す音声には、人の耳では聞き分けられない電子透かし「SynthID」を必ず入れ、AIが作った声だと後から確かめられるようにした。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Google",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "org": "公式：Google DeepMind（Slav Petrov、Tara Sainath）",
+   "published": "2026-12-16",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "note": "元記事",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "image_ok": true,
+   "image_size": [
+    1300,
+    731
+   ]
+  }
+ ]
+}

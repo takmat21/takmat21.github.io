@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-18",
+ "kind": "朝刊",
+ "category": "企業の動き",
+ "title": "Google、GmailやDriveを使う外部のAIに新ルール。MCP経由を義務づけ、得た情報の保存は30日まで",
+ "lead": "米Googleは、外部のAIエージェント（人に代わって作業を進めるAI）がGmail・Googleドライブ・カレンダーなどのデータを扱うときの新しい利用規約「Workspace AI Tools Addendum（Workspace AIツール追加条項）」を定めた。2027年2月1日から、外部のAIはGoogleが用意するMCPサーバー（AIが外部のサービスを使うための共通の窓口）かコマンドラインの道具を通すことが求められ、データから作った情報の保存は30日までに制限される。米テック媒体Android Authorityが12月16日に報じた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "これまで、メールの整理や書類探しをするAIの多くは、GoogleのREST API（プログラムから各サービスを呼ぶための従来の窓口）を直接呼んで、利用者のメールやファイルを読んでいた。新しい追加条項は、AIエージェントやAIモデルが動かす道具について、Googleの「MCPサーバー」を使うよう定めている。Googleは、その例としてコマンドラインの道具「Google Workspace CLI」も挙げる。規約の分類から逃れるために、道具の正体を偽ることも禁じた。追加条項のページの最終更新日は11月24日となっている。",
+    "データの扱いにも細かい制限がかかる。AIがWorkspaceのデータから作った情報（規約では「Google Technical Information」。Android Authorityによると、検索用に文章を数値に変えたもの、記憶のための索引、利用者の特徴をまとめたもの、データから導いた結論などを含む）は、30日を超えて保存してはならない。利用者のデータや、そこから作った情報を、AIモデルの学習・微調整・評価用データづくり・蒸留（大きなモデルの知識を小さなモデルに移すこと）に使うことも禁じた。利用者が道具の接続を切ったあとは、データも作った情報も残してはならない。違反があるとGoogleが判断した場合、道具の接続を止めたり、利用者のサービス利用を止めたりできるとしている。",
+    "Googleの開発者向けの案内によると、日程は段階的だ。11月24日に、無料の「Standard（標準）」と有料の「Scaled（拡大）」という2つの利用枠を始めた。2027年2月1日に追加条項が効力を持ち、外部のAIが従来の窓口を直接呼んだ場合は、どちらの枠を選んでいても標準枠の上限に抑えられる。4月1日からは、全てのプロジェクトで標準枠の上限が適用され、有料枠の課金も始まる。標準枠のMCPサーバーは「1日あたり、1プロジェクト、1製品につき5,000回まで」。有料枠では、Gmail・カレンダー・ドライブのMCPの利用は、最初の1回から課金される。Googleは、実際に使っている開発者の99%超は無料の枠に収まっているとしている。",
+    "例外もある。会社が自分の組織の中だけで使うAIエージェントは、MCPを使わなくてもよい。ただし、その場合も、窓口の権限を外部のサービスにそのまま渡すことは認めない。Googleは、こうした変更の狙いを、組織が自分たちのデータの扱いを握り続けられるようにするためだと説明している。",
+    "一方で、Android Authorityは、追加条項が個人のアカウントと企業のアカウントをどう分けるかがはっきりせず、ClaudeやChatGPTといった他社のAIの名前も挙げていないと指摘する。GmailやドライブにつないだAIで仕事を回している企業や個人にとっては、使っている道具が2月までにMCPの窓口に移るか、30日を超えて記憶を持たせる作りになっていないかを確かめる必要が出てくる。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Android Authority",
+   "title": "Google to require MCP servers for Gmail and Drive AI agents",
+   "org": "報道：Android Authority（Aamir Siddiqui）",
+   "published": "2026-12-16",
+   "url": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/",
+   "note": "元記事",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-agent-in-workspace-hero-image.jpg",
+   "image_ok": true,
+   "image_size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "source": "Google Workspace",
+   "title": "Workspace AI Tools Addendum",
+   "org": "公式：Google（利用規約。最終更新 2026-11-24）",
+   "published": "2026-11-24",
+   "url": "https://workspace.google.com/terms/ai-tools",
+   "note": "公式"
+  },
+  {
+   "source": "Google for Developers",
+   "title": "Quota usage tiers（Google Workspace）",
+   "org": "公式：Google（開発者向けの案内）",
+   "published": "2026-11",
+   "url": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+   "note": "公式"
+  }
+ ]
+}
