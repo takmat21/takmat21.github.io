@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-19",
+ "category": "製品・サービス",
+ "title": "Anthropic、Claudeでどのアプリにも声で書き込める「クイックライト」を試験提供。2人の会話をその場で訳す機能も",
+ "lead": "米Anthropicは12月17日、パソコン版のClaudeアプリで、ほぼどのアプリやウェブサイトにも声で文章を入力できる「クイックライト」と、1台のスマホで言葉の違う2人の会話を声で訳す「ライブ翻訳」を、どちらも試験版として始めた。音声での入力（ディクテーション）は60言語、声での会話は50言語に広げた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "クイックライトは、Mac、Windows、Linuxのパソコン版アプリで使う。書き込みたい場所をクリックし、決めたキーを押している間だけ話すと、Claudeが言いよどみなどを整えて文字にする。別のキーで返信の下書きを作らせたり、選んだ文を言い直させたりもできる。米TechCrunchの例では、メールに「木曜で大丈夫だが、午後2時にできないか聞いて」と話すと、ふさわしい調子の返信をClaudeが書く。",
+    "Anthropicは、キーを押している間しか聞かず、画面の写しは撮らないと説明している。選んでいない文を読む必要があるときは、そのアプリやサイトで常に許可していない限り、先に確認する。音声は保存しないが、頼んだ内容と整えた文は文字として残る。安全の確認の対象にならない限り、学習には使わない。端末の画面（ターミナル）やパスワードの欄では動かず、会社が管理するパソコンでは情報システムの担当が許可する必要がある場合がある。無料、Pro、Max、Ultraの各プランで使え、TeamとEnterpriseにはまだない。",
+    "ライブ翻訳はiPhoneとAndroidのアプリで、Pro、Max、Ultraのプランが対象。Anthropicは、相手にClaudeが訳していると伝えること、大事な内容は確かめることを勧めている。訳に誤りが出ることがあるためだ。",
+    "あわせて、声で話しながら資料づくりや文書の作成、表計算の更新をClaudeに頼める「音声タスク」を、Pro、Max、Ultra、Teamのプランで使えるようにした。音声入力の対応言語は23から60に、声での会話は15から50に増えた（英語以外は試験版）。TechCrunchは、OpenAIの声でパソコンを動かす「Skydive」や、Meta、Googleの音声モデルと並ぶ、年末の音声機能の競争の一つと伝えている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Claude（Anthropic）",
+   "title": "Talk instead of type with Claude in more apps and languages",
+   "org": "公式発表：Anthropic",
+   "published": "2026-12-17",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "note": "元記事",
+   "image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+   "image_ok": false,
+   "image_size": [
+    2400,
+    1260
+   ]
+  },
+  {
+   "source": "TechCrunch",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "org": "報道：TechCrunch（Ivan Mehta）",
+   "published": "2026-12-17",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "note": "報道"
+  }
+ ]
+}

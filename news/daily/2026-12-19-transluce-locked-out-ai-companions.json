@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-19",
+ "kind": "朝刊",
+ "category": "安全・セキュリティ",
+ "title": "対話AIの安全性、外部の専門家は12のアプリすべてで検証を阻まれる。米非営利団体Transluceが調査",
+ "lead": "米国の非営利の研究団体Transluce（トランスルーセント）は12月15日、ChatGPTやClaude、Character.AIなど一般向けの対話AIアプリ12個を調べ、会社の外の専門家が安全性を自動で大量に試験しようとすると、12個すべてで利用規約や技術的な壁に阻まれるとする報告書「Locked Out（締め出し）」を公表した。各社に、善意の検証者を規約違反に問わない「セーフハーバー（免責の取り決め）」を設けるよう求めている。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "調べたのは、AIを話し相手にする「コンパニオン」アプリ5個（SnapのMy AI、Character.AI、Talkie、PolyBuzz、Ash）と、汎用の対話AI7個（ChatGPT、Claude、Gemini、Copilot、Grok、DeepSeek、Meta AI）。報告書によると、合わせて1日10億人を超える人が使っている。調査は2026年8月から10月に行い、「規約が自動での利用を認めているか」「ロボットでないことの確認（CAPTCHAなど）がないか」「同じ人が複数のアカウントを持てるか」「AIの記憶を消せるか」「学習への利用を断れるか」「お金を払わずに会話を続けられるか」など7つの条件で、各アプリを赤・黄・緑で評価した。",
+    "結果は、12個すべての利用規約が自動でのアクセスやデータの取り出しを禁じていた。安全性の試験で必要になる、わざと危ない答えを引き出すような使い方も、12個すべてが禁じている。OpenAIの利用方針には「頼まれていない安全性の試験」を禁じる項目がある。ウェブ版はどれもCAPTCHAなどのロボット対策をしていた。無料で無制限に話せるのはChatGPTとMeta AIの2つだけで、8個は無料の文字のやりとりに上限や手間を設けていた。有料プランは月およそ5ドルから200ドルだった。",
+    "研究者は実際に4つのアプリで自動の試験を組み、つまずいた点を記録した。Character.AIは大人であることの確認に顔の撮影を求め、自動化できなかった。Claudeは本人確認に本物の携帯電話番号が必要で、ネット電話の番号は受け付けず、試験用のメールアドレスで作ったアカウントは自動で止められた。ある会社からは、1回の会話を自動化しただけで接続元のIPアドレスごと締め出された。SnapのMy AIでは、汚い言葉を使っただけで一時停止になった。",
+    "外から試す必要がある理由として、報告書は、会社が開発者向けに出すAPI（プログラムから使う窓口）には、一般向けアプリに付いている安全の仕組み（AIへの事前の指示、会話の記憶、年齢の設定、相談窓口の表示など）が入っていないことが多い点を挙げる。Transluceが以前に行った心の健康についての評価では、一般向けアプリがAPIより一貫して安全とは言えなかった。とくにMy AI、Character.AI、Talkie、PolyBuzz、Ashの5つのコンパニオンアプリは公開のAPIがなく、利用者は月に数千万人いるのに、外からの厳密な試験は事実上できないとしている。",
+    "求める対策は、規約違反に問わない法的な免責に加え、検証者のアカウントでCAPTCHAや顔による年齢確認を外す、複数のアカウントを認める、利用の上限を外す、記憶を消せるようにする、アプリの版を固定して変更を知らせる、検証者のデータを保存も学習もしない、など。認定した検証者の名簿づくりや、各社の対応を記録する第三者の設置も提案し、EUのデジタルサービス法（DSA）の研究者アクセスの条文を先例に挙げている。",
+    "米TechCrunchの12月17日の報道によると、Transluceの統治部門の責任者コンラッド・ストス氏は、子どもの安全や心の健康について、アプリに組み込まれた外部評価は知る限り一つもなく、そうした評価を約束した開発会社もないと話した。OpenAIとAnthropicは昨夏、心の健康の評価のためにTransluceへ最先端モデルへの接続を認めたが、ほかの評価団体は同じ扱いを受けられていないという。報道の時点で、各社のコメントは載っていない。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Transluce",
+   "title": "Locked Out: Barriers to Rigorous Independent Testing of AI Companions",
+   "org": "報告書：Transluce（Brandon Read、Nari Johnson、Cassidy Laidlaw、Sarah Schwettmann、Randi Michel、Conrad Stosz）",
+   "published": "2026-12-15",
+   "url": "https://transluce.org/barriers",
+   "note": "元記事",
+   "image": "https://transluce.org/cards/barriers-social.png",
+   "image_ok": true,
+   "image_size": [
+    2400,
+    1257
+   ]
+  },
+  {
+   "source": "TechCrunch",
+   "title": "Frontier labs aren't opening up AI chatbots for user safety testing",
+   "org": "報道：TechCrunch（Tim Fernholz）",
+   "published": "2026-12-17",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "note": "報道"
+  }
+ ]
+}

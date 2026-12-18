@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-19",
+ "category": "モデル",
+ "title": "仏Mistral、重みを公開する新モデル「Mistral 5」の2種を試験公開。小型のNanoはGPU1枚で動く",
+ "lead": "フランスのAI企業Mistral AIは12月17日、中身（重み）を公開して誰でも手元で動かせる新しいモデル「Mistral 5」のNanoとFlashの2種類を、試験版として公開した。米NVIDIAと共同で一から学習したもので、重みを公開するモデルで先行する中国勢に対抗する。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "2つとも、多くの専門の部品のうち一部だけを働かせて計算を減らす「MoE（専門家の混合）」という作りをとる。Nanoは全体で950億、1回の計算で働くのは70億のパラメーター（AIの性能を決める数値の数）で、NVIDIAのGPU（AIの計算に使う半導体）1枚で動く。Flashは全体で4220億、働くのは240億。米TechCrunchによると、Flashを動かすにはH100というGPUが8枚などが要る。",
+    "Mistralの発表では、AIの性能を比べる第三者の指標「Artificial Analysis Intelligence Index」でFlashは40.4点で、NanoとFlashは重みを公開するモデルの上位5つのうち2つを占めた。実際に取り込まれたプログラムの修正200件で試した社内の試験では、Flashが77%を解き、前の大型モデルMistral Large 4の60%を上回った。Nanoも、Large 4より15倍以上速く動きながら成績で上回ったという。",
+    "料金は100万トークン（文字の単位）あたり、Flashが入力0.21ドル・出力0.60ドル、Nanoが入力0.105ドル・出力0.30ドル。重みはHugging Faceで配り、MistralのAPIやOpenRouterからも使える。使用の条件は、MITライセンスを手直しした独自の「Mistral Ecosystem Open-Weight 5」で、大きな売上をこのモデルから得る会社やモデルの提供業者を除けば無料で使える。",
+    "Mistralで研究部門を率いるピエール・ストック氏はTechCrunchに対し、顧客の多くはデータや知的財産を社内にとどめるため、自社の設備でモデルを動かすことを重視していると話した。安全面では、サイバー攻撃に使える頼みを断る割合が、重みを公開する最先端のどのモデルより高いとしている。攻撃役で守りを試す「レッドチーム」のような用途は、身元を確認した提携先に限って認める。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Mistral AI",
+   "title": "Mistral 5. Nano and Flash",
+   "org": "公式発表：Mistral AI",
+   "published": "2026-12-17",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "note": "元記事",
+   "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    720
+   ]
+  },
+  {
+   "source": "TechCrunch",
+   "title": "Mistral takes aim at China's open AI dominance with two new models",
+   "org": "報道：TechCrunch（Rebecca Bellan）",
+   "published": "2026-12-17",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "note": "報道"
+  }
+ ]
+}
