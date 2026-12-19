@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-20",
+ "category": "モデル",
+ "title": "Google、高速・低価格の新モデル「Gemini Helium」を公開。入力100万トークン1.5ドル、前モデルより成績と速さが上がったと発表",
+ "lead": "米Googleは12月18日、大量の仕事を速く安く回すための新しいAIモデル「Gemini Helium（ヘリウム）」の提供を始めた。開発者向けのGemini APIとGoogle AI Studio、同社のコード開発ツールAntigravityなどで使える。前のモデルGemini Hydrogenより、速さ・費用・品質のすべてで上回るとしている。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "料金は100万トークン（文字の単位）あたり、入力1.50ドル、出力7.50ドル。一度に扱える長さは100万トークン。Googleは、複数の補助役のAI（サブエージェント）を並べて動かす用途や、日常の作業向けと位置づけ、上位のGemini NeonやGemini Argonより下の段のモデルだと説明する。新しいGeminiエージェントの標準モデルにもなる。",
+    "成績はGoogleの発表による。第三者の指標Artificial Analysis Intelligence Indexのv5.1では、深く考えさせる設定（xhigh）で55点（前モデルは50点）。難問集の試験HLE-Diamondは64.7%（同58.8%）、エージェントの総合試験Agents' Last Examは74.3%（同67.3%）。256Kから100万トークンの長い資料を追う試験GraphWalksは86.8%（同58.5%）と大きく伸びた。実際の不具合修正を解く試験SWE-sweepは9.1%（同5.3%）で、Antigravityと並列のサブエージェントを使うと18.9%（同13.5%）。",
+    "Google社内のコード作業では、考える深さを「中」にしたときの推定費用が20〜30%下がり、最高の設定では1回のやりとりが最大2倍速く、開発者が結果を取り消す・戻す割合が40%減ったという。標準の設定では出力の量が前モデルより約40%少ない。速さを最優先する用途向けに、Flash系の前のモデルにあった「ほとんど考えさせない」最小の設定もAPIに戻した。",
+    "安全面では、米Gray Swanの試験で、生物兵器に関わる攻撃の成功が前モデルの約3分の1に減った。文書に紛れ込ませた指示でAIを操る手口（間接プロンプトインジェクション）の試験では、攻撃の成功は1.3%で、前モデルの3.7%を下回る。提供は同日から順次で、企業向けのGemini for business、Workspaceの一部機能、Geminiアプリ（無料利用者には自動選択で）、有料のAI ProとUltraの検索「AIモード」にも広がる。顧客の声として、BoxやAmplitudeなどが寄せられている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Google",
+   "title": "Introducing Gemini Helium",
+   "org": "公式発表：Google（Koray Kavukcuoglu氏、Google DeepMind）",
+   "published": "2026-12-18",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "note": "元記事",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+   "image_ok": true,
+   "image_size": [
+    1300,
+    731
+   ]
+  }
+ ]
+}
