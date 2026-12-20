@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-21",
+ "category": "エージェント・ロボット",
+ "title": "Anthropic、ArmなどとAIが機器を操作するための規格「MHS」を拡張。ロボットアームやセンサーの小さな半導体にも載せられる",
+ "lead": "米Anthropicは12月16日、米HHMI（ハワード・ヒューズ医学研究所）ジェリア研究キャンパス、英Armと進めている、AIエージェントが物理的な機器を安全に操作するための仕様「Model Hardware Standard（MHS）」の拡張を公式ブログで発表した。MHSは研究プレビュー（試験公開）の段階にある。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "MHSは「AIエージェントが物理的な機器を安全に操作できるようにする仕様」と説明されている。共同開発者のArmはこの1年、ネットワーク機能を加え、1台の機器から多数の機器の群れまで広げた。温度センサーに載るような小さな半導体でも動かせるという。数字や性能の測定値は発表に出ていない。",
+    "採用の動きも並ぶ。半導体のInfineon（インフィニオン）は自社の製品をMHSに対応させる。NXPセミコンダクターズは、機器メーカー向けのAIソフトにMHSを組み込む検討をしている。協働ロボットのUniversal Robots（ユニバーサルロボット）は、各ロボットの安全の上限を保ったまま、エージェントがロボットのプログラムを書けるようにMHSを使った実績があり、顧客向けソフトへの搭載を目指す。アマゾンのAWSは、オープンソースのエージェント開発道具Strands Agentsに対応を加える。Oracle（オラクル）は、データセンターや自動化された研究室でエージェントがロボットをまとめて動かす使い方を検討している。",
+    "Anthropic、Arm、HHMIジェリアは、この規格をオープンソースにして、機器を作る誰もがAIエージェントとつなげられるようにする計画だが、公開の日付は示していない。AIの操作が画面の外の機器に及ぶとき、機器ごとの安全の上限を規格の側で守らせる形を、複数の半導体・ロボット会社と一緒に作ろうとしている点が要点だ。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Anthropic",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "org": "公式発表：Anthropic（Arm、HHMIジェリア研究キャンパスと共同）",
+   "published": "2026-12-16",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "note": "元記事",
+   "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    630
+   ]
+  }
+ ]
+}

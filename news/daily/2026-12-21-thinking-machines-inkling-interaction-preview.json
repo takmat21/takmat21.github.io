@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-21",
+ "category": "モデル",
+ "title": "ミラ・ムラティ氏のThinking Machines、聞きながら話すリアルタイムAI「Inkling Interaction」を限定公開。音声の総合指標はGoogleのGemini 4 Liveをわずかに上回る",
+ "lead": "元OpenAI幹部のミラ・ムラティ氏が率いる米Thinking Machines Lab（TML）は12月17日、音声・映像・画面共有をリアルタイムで扱うAIモデル「Inkling Interaction」の限定プレビューを始めた。米TechCrunchが報じた。5月に最初に披露してから約7か月での公開になる。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "このモデルは、相手の話を聞きながら同時に返事ができ、話すか黙るかを自分で決め、難しい仕事は裏で動くエージェントに任せる。米国の利用者は無料のウェブ体験版を使える（1回6分まで、1日15回まで。映像は1秒に1回取り込む）。開発者は順番待ちの登録が必要で、より広い提供は数か月内の予定。モデルの大きさは約4,100億パラメータ（AIの内部の数値の数）で、5月の2,760億から増えた。",
+    "数字はTMLの発表による。音声から音声への総合指標では86.9で、比べた相手のGoogle「Gemini 4 Live」の86.6を僅差で上回った。ただし返事を始めるまでの時間は約0.55秒で、Gemini（0.41秒）のほうが速い。TML自身、使う人が話し終わるのを待ってから作業を始めがちなこと、速い動きを映像で見逃すことがあることを課題に挙げる。デモにはオンライン学習サービスBrilliantの家庭教師役も使われた。",
+    "ムラティ氏は信頼の得方を問われ、「言ったことを一貫して行うことだ」と答えた。今年は共同創業者が複数退いており、同氏はそれを「とても痛みを伴うものだった」と述べた。米Wiredの報道として、資金調達では評価額約400億ドルとされ、以前に狙った約500億ドルを下回るという。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "TechCrunch",
+   "title": "Thinking Machines launches its real-time AI model in limited preview about seven months after first showing it",
+   "org": "報道：TechCrunch（Connie Loizos）",
+   "published": "2026-12-17",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "note": "元記事",
+   "image": "",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  }
+ ]
+}
