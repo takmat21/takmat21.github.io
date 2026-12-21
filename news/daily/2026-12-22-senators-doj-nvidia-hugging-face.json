@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-22",
+ "category": "企業の動き",
+ "title": "米上院議員4人、NVIDIAによるHugging Face買収の厳しい審査を司法省に要請。Hugging FaceのCEOは「間違いだ」と反論",
+ "lead": "米民主党のウォーレン上院議員ら4人は12月21日、NVIDIAが約130億ドルで進めるAI開発者向け共有サイトHugging Faceの買収について、競争を損なうかを厳しく調べ、法律に反するなら止めるよう、米司法省の反トラスト局（独占禁止を扱う部署）に書簡で求めた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "書簡を出したのは、次の議会で上院銀行委員会の委員長に就くウォーレン議員、多数党院内総務に就くシューマー議員、商務委員会の委員長に就くキャントウェル議員、司法委員会のシフ議員。NVIDIAは9月3日に買収を発表し、2027年前半の完了を見込んでいる。Hugging Faceは、公開されたAIモデル（中身が公開され、だれでも動かせるもの）やデータを数百万件置く場所で、書簡は「AIの世界のApp Store」と呼んでいる。",
+    "議員らの心配は、NVIDIAが「AIの市場の持ち主であり、同時に売り手の1社にもなる」ことだ。NVIDIAは、データセンター向けの高性能なGPUで約9割を握るとされる。書簡は、NVIDIAが自社の半導体でよく動くモデルを検索や推薦で上に出す、モデルを動かす機材としてNVIDIAのGPUを初期設定にする、といった形で、競合する半導体やモデルの会社を不利にしうると例を挙げた。司法省には「別の選択肢が技術的に残っているか」だけでなく、乗りかえの手間や費用が増えないかまで調べるよう求めた。",
+    "書簡はさらに、AI業界でNVIDIAとの資金のつながりが深まると、会社同士が安全上の失敗を互いに指摘しにくくなるおそれがあるとした。フアンCEOが中国の情報機関とみられる工作の標的になったとの報道や、NVIDIAが中国への先端半導体の販売を働きかけてきたことにも触れ、一つの会社に力が集まる安全保障上の危うさも訴えた。",
+    "これに対し、Hugging Faceのクレモン・ドゥラングCEOはX（旧Twitter）で、要請は間違いだと反論した。NVIDIAは米証券取引委員会（SEC）への届け出で、サイトを中立で開かれたまま保つと約束しており、それを破れば自ら買う価値を壊すことになると説明した。買収はすでに4か月近く厳しい審査を受けているとし、ワシントンかマサチューセッツでウォーレン議員と会う用意があるとも書いた。",
+    "上院が前日に可決したAI半導体の輸出規制の法案と合わせ、NVIDIAに対する議会の目は、半導体の輸出とAIソフトの流通の両方で厳しくなっている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "Elizabeth Warren（米上院議員）",
+   "title": "Warren, Schumer, Cantwell, Schiff Call on DOJ to Scrutinize NVIDIA’s Acquisition of Hugging Face and Block Transaction if it Finds Violations of Antitrust Law",
+   "org": "公式発表：ウォーレン上院議員の事務所（シューマー、キャントウェル、シフ各議員と連名）",
+   "published": "2026-12-21",
+   "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+   "note": "元記事",
+   "image": "https://www.warren.senate.gov/wp-content/uploads/2026/06/Warren_Logo_Social.jpg",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  },
+  {
+   "source": "Fox News",
+   "title": "OpenAI pauses experimental AI agents after safety override, goal drift",
+   "org": "報道：Fox News Digital",
+   "published": "2026-12-21",
+   "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+   "note": "Hugging Face CEOの反論"
+  }
+ ]
+}
