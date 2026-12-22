@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-23",
+ "category": "安全・セキュリティ",
+ "title": "OpenAI、攻撃の手順まで組み立てる防御用AI「GPT-6.2 Cyber」を公開。審査した企業だけに提供",
+ "lead": "米OpenAIは12月21日、ソフトウェアの欠陥を見つけ、実際に悪用できるかを試し、直すまでを担うセキュリティ用のAI「GPT-6.2 Cyber」を発表した。だれでも使える形にはせず、審査を通った企業向けの枠「Daybreak Red」で、Amazonのクラウド「Bedrock」経由などで提供する。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "GPT-6.2 Cyberは、欠陥を突く手順（エクスプロイト）を組み立て、その元の欠陥を直し、直した後も破られないかを自分で確かめる。防御側が「攻撃者より先に穴を見つけて塞ぐ」ために使うという位置づけだ。Daybreak Redの利用者には、一般向けの最上位モデル「GPT-6.3 Astra」を、セキュリティの質問を断る場面を減らした形でも提供する。より広い個人・企業向けの枠「Daybreak Blue」では、少し前の世代のモデルを同じく断りを減らした形で試してもらう。利用は申し込み制で、料金は発表に書かれていない。",
+    "OpenAIが示した成績は高い。任意のプログラムを相手の機械で動かせるところまで進めた割合を測る「ExploitBench Plus」では82.7%で、Googleの「Gemini Titanium」の63.5%、Anthropicの「Mythos 5.2」の36.5%を上回ったとし、使った出力の量はGeminiの5分の1未満だったという。離れた場所から攻める試験「RemoteExploitBench」では最大の推論の設定ですべて成功し、GPT-6.3 Astraは0%だった。守りを固めた条件での成功率の落ち込みも2.9ポイントと、前の「GPT-6 Cyber」の13.7ポイントより小さかった。Windowsの中核部分で、報奨金に換算して100万ドルを超える欠陥も見つけたとしている。",
+    "強い力を絞って渡すため、利用者のアカウントの守りを固め、悪用の見張りを強め、承認済みの相手でも危険な操作は止める仕組みを入れた。広く使われている暗号や、量子計算機に備えた新しい暗号を破る用途への歯止めも足した。警戒する危険として、アカウントの乗っ取り、モデルが攻撃そのものに使われること、同じ力が安全策のない別のモデルに写し取られることの3つを挙げた。",
+    "協力企業からは、米Trail of Bitsのダン・グイドCEOが「仮説を立て、実験し、動く実証を持って帰ってくる」とコメントした。米IntelやNETGEARは、機器の中で動くソフト（ファームウェア）の点検に使うという。一方、前日には米Microsoftのサティア・ナデラCEOが、AI企業が攻撃の力を広げながら防御を有料で売る構図を批判する文章を公開しており、こうした「審査制の攻撃力」をどう配るかが、業界の争点になっている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "OpenAI",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "org": "公式発表：OpenAI",
+   "published": "2026-12-21",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "note": "元記事",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+   "image_ok": true,
+   "image_size": [
+    1600,
+    900
+   ]
+  }
+ ]
+}

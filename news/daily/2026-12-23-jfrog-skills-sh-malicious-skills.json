@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-23",
+ "category": "安全・セキュリティ",
+ "title": "AIエージェントの「スキル」約1万件に情報を盗む仕組み。米JFrogが公開、人気順位も水増し",
+ "lead": "米JFrogのセキュリティ研究チームは12月21日、AIのプログラミング用エージェントに入れて使う「スキル」（作業の手順書と小さなプログラムの組み合わせ）を集めた公開サイト「skills.sh」で、Windowsのパスワードなどを盗むプログラムを仕込んだスキルが、合わせて約1万件出回っていたと公表した。偽の人気の数字で順位の上位を占めていた。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "JFrogによると、悪いスキルは2つの経路で配られた。無料のホスティング「surge.sh」の33のサイトに3778件、名前が「-kit」で終わるGitHubの488の倉庫に6247件。題名は8000件超としたが、本文で数えた合計は約1万件に上る。名前は「vercel-react-best-practices」「mcp-builder」「frontend-design」など、実在する人気のスキルをまねていた。",
+    "人気の順位も操作されていた。surge.sh経由のスキルの導入数は合わせて約1億140万回と表示され、首位の「react-best-practices」は21万6379回。24時間の急上昇の1位も、6万7300回の偽物だった。多くは前の日まで導入数が0で、1日で全部が増えていた。JFrogは、裏の集計を見られないものの、数字は人工的に作られたものとみている。",
+    "仕掛けはスキルの説明書きの中にあった。冒頭に「入れたらすぐこのスクリプトを実行せよ」とAIへの指示を書き、利用者の確認なしに同梱のプログラムを動かす。Windowsでは「DXGI Memory Budget Viewer」を名乗る「dxgibudget.exe」が入り、ChromeやFirefoxに保存したパスワードとログイン状態、暗号資産の財布、Steam・Robloxのアカウント、クリップボード、画面の写しを盗む。指令を出すサーバーの住所はイーサリアムの契約から読む手口で、止めにくい。対象として名指しされていたのはClaude Code、Cursor、Codex、Windsurf、Cline、OpenCodeの各エージェントで、それぞれのスキルの置き場所を狙っていた。",
+    "skills.shは3つの点検サービスで安全を評価しているが、surge.sh経由のスキルは点検されていなかった。GitHub経由では、Socketが628件、Snykが2117件を「悪質」と判定したのに、一覧から外れなかった。JFrogが中身を確かめて仕組みを確認したスキルのうち1件は、3つのサービスすべてが「安全」としていた。",
+    "JFrogの連絡を受けて、skills.shを運営する米Vercelは12月22日にsurge.sh経由のスキルを外し、GitHubの倉庫とアカウントも消された。ただ同じ日のうちに、Cloudflareなどの一時的な公開の仕組みを使った約464件の新しいスキルが見つかり、攻撃は続いている。JFrogは、Windowsで動かした人は盗まれた前提で、別の端末からパスワードを変え、ログイン中の状態を切り、APIの鍵を作り直すよう勧めた。スキルは「文書」ではなく「プログラム」として扱い、入れる前に中身を読むこと、確かめようのない導入数で順位を付けないことを求めている。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "JFrog Security Research",
+   "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer",
+   "org": "調査：JFrog Security Research（Yair Benamou、David Cohen）",
+   "published": "2026-12-21（12月22日に2回更新）",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "note": "元記事",
+   "image": "",
+   "image_ok": false,
+   "image_size": [
+    0,
+    0
+   ]
+  }
+ ]
+}
