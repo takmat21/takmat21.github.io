@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-25",
+ "category": "法律・プライバシー",
+ "title": "オランダの裁判所、Metaのカメラ付きAI眼鏡の販売を禁止。「気づかれずに撮れる」作りを問題に",
+ "lead": "オランダのアムステルダム地方裁判所は12月24日、米Metaに対し、カメラとAIを載せた眼鏡の国内での販売をただちにやめるよう命じた。国内に住む人が映った映像をAIの学習に使うことも禁じた。急ぎの裁判での仮の判断で、Metaは不服を申し立てる方針だ。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "訴えたのは、オランダの消費者団体コンシューメンテンボンドと、権利団体のオフリミッツ、ザ・ファイアウォール。Metaの眼鏡は「Ray-Ban」や「Oakley」のブランドで売られ、見た目はふつうの眼鏡に近いが、写真や動画を撮り、AIと話すことができる。",
+    "裁判所は、目立たない形と、撮影中に光る小さなランプの効き目の弱さが、こっそり撮ることへの抵抗を下げていると指摘した。判断の材料の1つに、数百人の女性がカメラ付きの眼鏡で隠し撮りされ、映像が3万人あまりのTelegramのグループで共有されたという報道を挙げた。",
+    "もう1つの理由は、撮られる側の負担だ。この眼鏡が広まると、周りの人は「ふつうに見える眼鏡も、カメラかもしれない」と考えて過ごすことになる。自分らしく気がねなくふるまえることが損なわれる、というのが裁判所の見方だ。悪用した本人に責任があるとしても、十分な歯止めのない製品を売ったMetaの責任は残るとした。",
+    "データの扱いも違法と判断された。眼鏡で撮られ、InstagramやFacebookに載せられた映像をAIの学習に使うことや、眼鏡のAIに尋ねたときの情報の処理について、Metaは欧州の個人情報の法律（GDPR）が求める説明をしていなかった。映った人がいつも同意しているとは考えにくい、とも述べた。",
+    "命令に従わない場合、2027年1月18日から1日10万ユーロ、最大1000万ユーロの制裁金がかかる。眼鏡メーカーのルックスオティカへの訴えは、根拠が足りないとして退けられた。英BBCによると、すでに買った眼鏡を使うことまでは違法になっていないとみられる。",
+    "Metaは「製品とプライバシー保護の仕組みを誤って評価した判断だ」と反論し、スマートフォンよりはるかに手厚い保護を備えていると主張している。争点は、使う人のマナーではなく、製品の作りそのものだ。身につけるカメラとAIを売る会社は、「撮っていることが周りに確実に伝わるか」を設計の段階で問われることになる。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "アムステルダム地方裁判所",
+   "title": "Verkoop Meta-bril in Nederland verboden",
+   "org": "発表：オランダの裁判所（オランダ語）",
+   "published": "2026-12-24",
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+   "note": "元記事",
+   "image": "https://s.yimg.com/lo/mysterio/api/bb2db98ffb98ff26c1cf821b18b4706fa5fddb6e0d55188197b5bebc58bd55db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fa25640cd1cfb045ee978d7324bba1e20.jpg",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    675
+   ]
+  },
+  {
+   "source": "BBC（Yahoo掲載）",
+   "url": "https://www.yahoo.com/news/world/articles/sale-meta-smart-glasses-banned-123205791.html",
+   "note": "Metaの反論・すでに買った人への影響"
+  }
+ ]
+}
