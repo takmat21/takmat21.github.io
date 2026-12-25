@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-26",
+ "category": "規制・政策",
+ "title": "OpenAIのアルトマンCEO、「AIの賢さに上限を決める」米連邦機関を提案。対象は最先端の数社だけ",
+ "lead": "米OpenAIのサム・アルトマンCEOは12月23日、最先端のAIを監督する新しい連邦機関をつくるよう米政府に求める5つの原則を、Xに投稿した。「AIはいくつかの重要な面で、すでに人より賢い」として、いずれは人と比べたAIの賢さに上限を設ける必要があると主張している。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "監督を受けるのは、最も進んだAIをつくる「一握りの会社」と、大惨事を起こしうるシステムだけ。役割は2つで、AIの深刻な害から人を守ることと、だれもがその恩恵を受けられるようにすることだ。ふつうにAIを使う会社や、小さな開発会社は対象に入っていない。",
+    "仕組みはこうだ。まず、強力なAIの能力に共通の上限を決める。それを超えて開発を進めたい会社は、安全だと示す証拠をまとめた書類「セーフティケース」を出す。機関は、開発の現場に立ち入って調べることもできる。賢さの上限は、人の能力が伸びるのに合わせて引き上げてよいとした。",
+    "法律で細かく決めず機関に任せるのは、技術の変化が速すぎて、固定した条文では追いつかないからだという。州ごとに決まりが違うより全国で1つの枠組みがよいとしつつ、それができるまではカリフォルニア州などとの協議を続ける。将来は、この機関が国際的な基準づくりを引っぱるべきだとも書いた。",
+    "背景には、開発の速さへの不安がある。米AP通信によると、AIの開発会社の間では、進歩のペースを抑える必要があるという見方が広がっている。アルトマン氏は、OpenAIはすでに自主的に、能力を伸ばす速さを大きく落としたと述べた。一方、独立した調査団体METRは11月、Anthropicの開発の速さが1年前のおよそ2倍になったと報告している。",
+    "難しいのは、どう測るかだ。Google DeepMindの元研究者ニール・ナンダ氏は、機関の必要性に賛成したうえで、「安全を確実に測る方法が分かっていない。危険なモデルなら、安全の試験をだまそうとするかもしれない」とAP通信に話した。アルトマン氏の投稿にも、上限を何で測るかの候補は並ぶが、決まった方法や始める時期は書かれていない。",
+    "実現の見通しも立っていない。米TNWは、連邦機関をつくれるのは議会だけで、民主党のマーク・ウォーナー上院議員が「実現するとは思わない」と話していたこと、ホワイトハウスは当面、今ある法律での対応を望んでいることを伝えた。規制される側の会社が自分から規制の形を提案している点も、覚えておきたい。それでも、最大手の一角が「賢さに上限を」と公の場で求めたことで、AIをどこまで賢くしてよいかは、研究者だけの議論ではなくなってきた。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "TNW（The Next Web）",
+   "title": "Sam Altman wants a US agency to limit how smart AI can be",
+   "org": "報道：The Next Web（投稿の全文つき）",
+   "published": "2026-12-24",
+   "url": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart",
+   "note": "元記事",
+   "image": "https://media.thenextweb.com/2026/11/sam-altman-semafor-silicon-valley-conference-gesturing.jpg",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    675
+   ]
+  },
+  {
+   "source": "AP通信（ABC7掲載）",
+   "url": "https://abc7.com/post/openais-altman-warns-ai-has-reached-turning-point-urges-stronger-federal-oversight/20193715/",
+   "note": "ナンダ氏の話・業界の動き"
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "note": "提案のあらまし"
+  }
+ ]
+}

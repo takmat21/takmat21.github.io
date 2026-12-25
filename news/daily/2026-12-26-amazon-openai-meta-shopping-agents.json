@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-26",
+ "category": "EC・AIエージェント",
+ "title": "Amazon、OpenAIとMetaの「買い物をするAI」の受け入れを協議と英報道。広告収入と客のデータが争点",
+ "lead": "米Amazonが、OpenAIとMetaのAIエージェントを自社の通販サイトにつなぐ方法を話し合っていると、英フィナンシャル・タイムズ（FT）が12月25日に報じた。Amazonは9月にMetaのAI「Muse」を締め出したばかり。合意はまだなく、時期も条件も決まっていない。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "Museは、頼んだ用事を代わりに進めるMetaの個人向けAIだ。米フォーチュン誌によると、10月の時点で米国とカナダの1000万人以上が使い始め、ザッカーバーグCEOは「いちばん多い使い道は買い物」と話している。Amazonは9月、利用規約に反するとしてMuseのアクセスを止めた。その後、両社が何度か話し合っていることを、同誌が11月に伝えていた。",
+    "Amazonが恐れるのは、広告が見られなくなることだ。AIが客の代わりに商品を選べば、検索結果に並ぶ広告は素通りされる。Amazonの広告収入は2025年に686億ドルで、売上全体の1割近い。FTの報道では、Metaが買い物のデータを手元に残したりAIの学習に使ったりしないか、あとから手数料を求めてこないかも、心配ごとに挙がっている。",
+    "一方で、閉じたままでいることにも代償がある。米調査会社ブライトエッジによると、ChatGPTの買い物の答えに付くリンクのうち、Amazonの割合は、年末商戦の「サイバーマンデー」の週で去年の61.7%から今年は2.6%に落ちた。外のAIを条件付きで受け入れたウォルマートは24.8%で、ほぼ横ばいだった。ただしこれは売上ではなくリンクの数で、AI検索の対策を売る会社の調査だという点は割り引いて見たい。",
+    "ウォルマートは11月、Museの中で商品を選び、支払いまで済ませられるようにした。Amazonの最初の一歩はもっと慎重だ。12月21日に始めた米新興企業インスティンクトとの提携では、外のAIに渡すのはおすすめの商品までで、支払いはAmazonのアプリやサイトに移ってから行う。客が何を買ったかを知る場所と、広告を見せる場所は手放していない。",
+    "つまり争点は、AIを入れるかどうかではなく、だれが商品の候補を決め、だれが客の記録を持ち、だれが手数料を取るかに移っている。Amazonのジャシー氏は11月、外のAIを受け入れる条件として「公正な価値の交換」を挙げた。",
+    "Amazonや自社のサイトで物を売る店にとっても、先の話ではない。人が画面を見て選ぶ場面が減れば、広告で上に出すことより、AIが読み取れる商品情報の正確さが効いてくる。商品名、量、大きさ、在庫、届く日。まずは、いま載せている情報に抜けや古い所がないかを確かめておくことが、どちらに転んでも無駄にならない備えになる。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "CTOL Digital Solutions",
+   "title": "Amazon discusses opening its store to Meta and OpenAI shopping agents, with $78 billion in ads at stake",
+   "org": "解説：CTOL Digital Solutions／最初の報道：英フィナンシャル・タイムズ",
+   "published": "2026-12-25",
+   "url": "https://www.ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/",
+   "note": "元記事",
+   "image": "https://static.myboardtoday.com/app/fdcb87e3-3d43-4526-9db4-23dcf1b9f7ce/5daf843e-5194-4e71-a8a2-4c7577393dd4_-_cpk-f30fadde.webp",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    800
+   ]
+  },
+  {
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/",
+   "note": "AmazonとMetaの話し合い・広告収入の数字（11月25日）"
+  },
+  {
+   "source": "BrightEdge",
+   "url": "https://www.brightedge.com/news/press-releases/amazon-walmart-ai-shopping-agents-chatgpt-citations",
+   "note": "ChatGPTの買い物の答えの調査（12月16日）"
+  },
+  {
+   "source": "Amazon",
+   "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+   "note": "インスティンクトとの提携の発表（12月21日）"
+  },
+  {
+   "source": "Walmart",
+   "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
+   "note": "Museで買い物ができるようにした発表（11月）"
+  }
+ ]
+}
