@@ -14,7 +14,7 @@
 - EC・商品企画: Amazon・Yahoo!ショッピング・BASE での販売。Makuake では企画から撮影・文章・広告・発送まで一人で担当しました（[全身シャンプーバー](https://www.makuake.com/project/4szpaki/)、応援購入総額 424,930 円・達成率 141%）。
 - AI の業務活用（誤りを防ぐ仕組みつき）: 事実の表、AI による二重チェック、人の最終確認を組み込んだ運用。
 
-## 料金（税込。図面見積のページ https://takmat21.github.io/samples/drawing-estimate/ の「料金」と同じ）
+## 料金（税別。図面見積のページ https://takmat21.github.io/samples/drawing-estimate/ の「料金」と同じ）
 
 - 1段目 お試し導入：50,000円（作業時間の目安 約17時間まで）
 - 2段目 業務に合わせる：150,000円（約50時間）
