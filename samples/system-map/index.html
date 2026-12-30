@@ -58,84 +58,82 @@ h1{font-size:28px;margin:0 0 4px}.lead{color:var(--sub);margin:0 0 26px;font-siz
 .foot{margin-top:18px;font-size:12px;color:var(--sub);display:flex;gap:18px;align-items:center}
 </style></head><body><p style="margin:0;padding:14px 40px 0;font-size:14px"><a href="../../#system" style="color:#1d7a5a">← ZAZOU Lab「仕組み」に戻る</a>　｜　<a href="../../ai/glossary/" style="color:#1d7a5a">用語集（AI Works）</a>　<span style="color:#5f5d57">横に長い図です。スマホは横にスクロールするか、拡大してご覧ください。</span></p><div class="wrap">
 <h1>ZAZOUの仕組みの絵</h1>
-<p class="lead">人が頼み、統括AIが仕事ごとに「手順（スキル）・道具・ナレッジ」を束ねて動かし、最後は人が確かめる。2026年11月10日時点。<span class="tag on">稼働中</span> と <span class="tag pl">これから</span> を分けています。</p>
+<p class="lead">人が頼み、統括AIが仕事ごとに「手順（スキル）・道具・ナレッジ」を束ねて動かし、最後は人が確かめる。2026年12月30日時点。<span class="tag on">稼働中</span> と <span class="tag pl">これから</span> を分けています。</p>
 
 <div class="map">
   <div class="me"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><b>松村</b><span>頼む・確かめる・決める</span></div>
   <div class="arr"></div>
   <div class="col">
     <div class="in"><b>Claudeアプリ（スマホ・PC）</b><i>いつもの入口</i><span>文章・画像・ファイルで頼む</span></div>
-    <div class="in"><b>オペレーションボード</b><i>案件・タスク・予定を1画面に</i><span>返信文・拡張用の指示文をボタンでコピー</span></div>
-    <div class="in"><b>出荷アプリ</b><i>自作のWebツール</i><span>注文ファイル → 送り状CSV → 出荷通知の指示文</span></div>
-    <div class="in"><b>定時作業</b><i>決まった時刻に自動で</i><span>朝刊 5:41／注文件数 6:57／メール確認／新着チェック／トークン台帳（夜）</span></div>
+    <div class="in"><b>LINE</b><i>公式LINEに送る</i><span>自分から送った文を、頼みとして受け取る</span></div>
+    <div class="in"><b>タスク表・ボード</b><i>やることを優先順に</i><span>コメントを選ぶと、AIがそのとおりに動く</span></div>
+    <div class="in"><b>定時作業</b><i>決まった時刻に自動で</i><span>動画 3時台／朝刊 4時台／注文件数／メールとLINEの確認（1時間ごと）／夜の記録</span></div>
   </div>
   <div class="arr"></div>
-  <div class="hub"><div class="ic">&gt;_</div><h2>Claude Code</h2><span class="pill">統括AI・すべての入口</span>
+  <div class="hub"><div class="ic">&gt;_</div><h2>Claude Code</h2><span class="pill">統括AIと担当AI</span>
     <p>依頼を読み、どの仕事かを見分けて、スキル・道具・ナレッジを束ねて動かす。結果を確かめ、直されたことをナレッジに書き足す。</p>
-    <ul><li>自作スキル 10本（出荷・応募文・メール確認ほか）＋標準スキル</li><li>コネクタ：Gmail・カレンダー・ドライブ・スプレッドシート</li><li>定時作業 5本</li><li>担当AI：ヒビキ（動画）・ハル（補助金）・シオリ（記録）ほか</li></ul></div>
+    <ul><li>自作スキル 約30本（出荷・連絡・図面・積算ほか）＋標準スキル</li><li>コネクタ：Gmail・カレンダー・ドライブ・スプレッドシート・ドキュメント</li><li>毎日の定時作業</li><li>長く続く案件は、専任の担当AIに直接頼む</li></ul></div>
   <div class="arr"></div>
   <div class="har"><h3>判断・権限・安全</h3><p>どの仕事も、外に出る前にここを通ります。</p>
     <div class="hc"><b>レベル0（5本）<span class="tag on">稼働中</span></b><span>送信・応募・お金・契約・削除・公開は人／鍵を書かない／作り話にしない／他社の文・画像をそのまま使わない／仕組みを変える前にOK</span></div>
-    <div class="hc"><b>事実シートとの照合<span class="tag on">稼働中</span></b><span>経歴・実績は、表にあることだけを書く</span></div>
-    <div class="hc"><b>別のAIで二重チェック<span class="tag on">稼働中</span></b><span>GPT・Geminiに講評させる</span></div>
-    <div class="hc"><b>禁止設定・フック<span class="tag pl">これから</span></b><span>送信・削除を、お願いではなく仕組みで止める</span></div>
-    <div class="hc"><b>判断用AI（Jev）<span class="tag pl">検討中</span></b><span>案件・メールの一次仕分け</span></div>
+    <div class="hc"><b>事実シートとの照合<span class="tag on">稼働中</span></b><span>経歴・実績は、確かめた記録にあることだけを書く</span></div>
+    <div class="hc"><b>別のAIで点検<span class="tag on">稼働中</span></b><span>数量は別の担当が数え直す。大事な資料は別の会社のAIにも読ませる</span></div>
+    <div class="hc"><b>禁止設定・フック<span class="tag on">稼働中</span></b><span>メールの削除、点検していない候補日、相手が開けないリンクを、仕組みで止める</span></div>
   </div>
   <div class="arr noh" style="margin-right:22px"></div>
   <div class="right"><div class="fork" id="fork"></div>
     <div class="br"><div class="node n-a">ほかのAIに頼む<small>得意なところだけ</small></div><div class="arr" style="background:var(--a)"></div>
       <div class="rows r-a">
         <div class="head"><span>仕事</span><span></span><span>頼む先</span><span></span><span>やり方</span><span></span><span>できあがるもの</span></div>
-        <div class="row"><div class="c k"><b>講評・点検</b></div><div class="s"></div><div class="c"><b>GPT（OpenAI）</b></div><div class="s"></div><div class="c"><span>Claudeが書いたものを別の目で読ませる</span></div><div class="s"></div><div class="c"><span>直す点の一覧 → 統括AIが直す</span></div></div>
+        <div class="row"><div class="c k"><b>講評・点検</b></div><div class="s"></div><div class="c"><b>GPT（OpenAI）</b></div><div class="s"></div><div class="c"><span>大事な資料を、別の目で読ませる</span></div><div class="s"></div><div class="c"><span>直す点の一覧 → 統括AIが直す</span></div></div>
         <div class="row"><div class="c k"><b>長い資料・動画</b></div><div class="s"></div><div class="c"><b>Gemini</b></div><div class="s"></div><div class="c"><span>長いPDF・動画を読ませて要点を出す</span></div><div class="s"></div><div class="c"><span>要約・抜き出し</span></div></div>
       </div></div>
     <div class="br"><div class="node n-g">スキルで動かす<small>仕事ごとに縦に深く</small></div><div class="arr" style="background:var(--g)"></div>
       <div class="rows r-g">
         <div class="head"><span>仕事</span><span></span><span>手順（スキル）</span><span></span><span>道具</span><span></span><span>できあがるもの → 人の確認</span></div>
         <div class="row"><div class="c k"><b>EC出荷</b></div><div class="s"></div><div class="c"><b>出荷・出荷通知<span class="tag on">稼働中</span></b><span>今日出す分の決まり（締切14時）・店ごとの決まり</span></div><div class="s"></div><div class="c"><span>出荷アプリ・変換ツール・ブラウザ拡張・B2クラウド</span></div><div class="s"></div><div class="c"><span>送り状CSV・出荷通知 → 赤い印を確かめて発行</span></div></div>
-        <div class="row"><div class="c k"><b>応募・営業</b></div><div class="s"></div><div class="c"><b>応募文・入力フォーム・メール確認<span class="tag pl">スキル化中</span></b><span>いまは決定ログとルール表</span></div><div class="s"></div><div class="c"><span>Gmail・ボード・ブラウザ拡張</span></div><div class="s"></div><div class="c"><span>応募文・返信文・プロフィール → 読んで送信</span></div></div>
-        <div class="row"><div class="c k"><b>朝刊・発信</b></div><div class="s"></div><div class="c"><b>朝刊・SOCRA<span class="tag pl">スキル化中</span></b><span>記事の選び方・出典の付け方・道具の見張り</span></div><div class="s"></div><div class="c"><span>ページ生成・GitHub Pages・動画づくり（ヒビキ）</span></div><div class="s"></div><div class="c"><span>朝刊4本・動画1本 → 中身を確かめて公開</span></div></div>
-        <div class="row"><div class="c k"><b>資料・サイト</b></div><div class="s"></div><div class="c"><b>他社AIへの頼み方<span class="tag on">稼働中</span></b><span>画像はGemini、講評はGPT</span></div><div class="s"></div><div class="c"><span>HTML・スライド・画面の撮影・GitHub Pages</span></div><div class="s"></div><div class="c"><span>提案資料・ラボ・AI Works → 確かめて公開</span></div></div>
-        <div class="row"><div class="c k"><b>毎日の数字</b></div><div class="s"></div><div class="c"><b>トークン台帳<span class="tag on">稼働中</span></b><span>使用額を仕事ごとに記録</span></div><div class="s"></div><div class="c"><span>注文メール・スプレッドシート</span></div><div class="s"></div><div class="c"><span>毎朝の注文件数・毎晩の台帳 → 見て判断</span></div></div>
-        <div class="row"><div class="c k"><b>補助金・計画</b></div><div class="s"></div><div class="c"><b>補助金の書類<span class="tag pl">スキル化中</span></b><span>担当AI（ハル）が下書き</span></div><div class="s"></div><div class="c"><span>Googleドキュメント・公募要領</span></div><div class="s"></div><div class="c"><span>事業計画の下書き → 数字は人が入れる</span></div></div>
+        <div class="row"><div class="c k"><b>図面・積算</b></div><div class="s"></div><div class="c"><b>数量拾い・作図・施工図<span class="tag on">稼働中</span></b><span>範囲の読み方・拾い方・数え直し・質問の作り方</span></div><div class="s"></div><div class="c"><span>自社の作図ソフトと積算の道具・Excel</span></div><div class="s"></div><div class="c"><span>図面・数量の調書・見積 → 確かめて納品</span></div></div>
+        <div class="row"><div class="c k"><b>営業・連絡</b></div><div class="s"></div><div class="c"><b>提案文・メールとLINE・面談・日程<span class="tag on">稼働中</span></b><span>相手ごとの帳面と、予定の重なりの点検</span></div><div class="s"></div><div class="c"><span>Gmail・カレンダー・LINE・タスク表</span></div><div class="s"></div><div class="c"><span>提案文・返信文・面談の台本 → 読んで送信</span></div></div>
+        <div class="row"><div class="c k"><b>朝刊・動画</b></div><div class="s"></div><div class="c"><b>朝刊・AIニュース・SOCRA<span class="tag on">稼働中</span></b><span>記事の選び方・出典の付け方・台本・サムネイル</span></div><div class="s"></div><div class="c"><span>ページ生成・GitHub Pages・動画づくり</span></div><div class="s"></div><div class="c"><span>朝刊とニュース4本・動画 → 決めた範囲で毎日公開</span></div></div>
+        <div class="row"><div class="c k"><b>提出物の台帳</b></div><div class="s"></div><div class="c"><b>提出物一覧のページ<span class="tag on">稼働中</span></b><span>取引先ごとに、図面・質問・勤務表を1ページに</span></div><div class="s"></div><div class="c"><span>スプレッドシート・GAS</span></div><div class="s"></div><div class="c"><span>取引先がその場で質問に答えられるページ</span></div></div>
+        <div class="row"><div class="c k"><b>毎日の数字</b></div><div class="s"></div><div class="c"><b>注文件数・トークン台帳・日報<span class="tag on">稼働中</span></b><span>トークン数を仕事ごとに記録</span></div><div class="s"></div><div class="c"><span>注文メール・スプレッドシート</span></div><div class="s"></div><div class="c"><span>毎朝の注文件数・毎晩の記録 → 見て判断</span></div></div>
       </div></div>
     <div class="br"><div class="node n-t">外部サービスを操作<small>コネクタとブラウザ拡張</small></div><div class="arr" style="background:#1f7c86"></div>
       <div class="rows r-t">
         <div class="head"><span>相手</span><span></span><span>つなぎ方</span><span></span><span>やること</span><span></span><span>権限・人の確認</span></div>
-        <div class="row"><div class="c k"><b>Google Workspace</b></div><div class="s"></div><div class="c"><b>コネクタ<span class="tag on">稼働中</span></b><span>Gmail・カレンダー・ドライブ・スプレッドシート</span></div><div class="s"></div><div class="c"><span>メール確認、予定の登録、管理表・決定ログの読み書き</span></div><div class="s"></div><div class="c"><span>メールは読むだけ。送信は人</span></div></div>
+        <div class="row"><div class="c k"><b>Google Workspace</b></div><div class="s"></div><div class="c"><b>コネクタ<span class="tag on">稼働中</span></b><span>Gmail・カレンダー・ドライブ・スプレッドシート・ドキュメント</span></div><div class="s"></div><div class="c"><span>メールの確認と下書き、予定の点検、タスク表と資料づくり</span></div><div class="s"></div><div class="c"><span>送信は人のOKのあと</span></div></div>
         <div class="row"><div class="c k"><b>店の管理画面</b></div><div class="s"></div><div class="c"><b>ブラウザ拡張（Claude in Chrome）<span class="tag on">稼働中</span></b><span>Amazon・Yahoo!ショッピング・BASE</span></div><div class="s"></div><div class="c"><span>注文ファイルの取得、出荷通知の入力（指示文は出荷アプリが作る）</span></div><div class="s"></div><div class="c"><span>注文番号と伝票番号を画面で照合。指示にない注文は触らない</span></div></div>
         <div class="row"><div class="c k"><b>ヤマトB2クラウド</b></div><div class="s"></div><div class="c"><b>CSVの取り込み<span class="tag on">稼働中</span></b></div><div class="s"></div><div class="c"><span>変換した送り状データを取り込む</span></div><div class="s"></div><div class="c"><span>赤い印を確かめて、発行は人</span></div></div>
-        <div class="row"><div class="c k"><b>求人サイト</b></div><div class="s"></div><div class="c"><b>ブラウザ拡張<span class="tag on">稼働中</span></b><span>複業クラウド・クラウドワークスほか</span></div><div class="s"></div><div class="c"><span>プロフィールの入力、新着の巡回</span></div><div class="s"></div><div class="c"><span>応募・送信は人。文章は一字も変えずに入れる</span></div></div>
-        <div class="row"><div class="c k"><b>GitHub</b></div><div class="s"></div><div class="c"><b>リポジトリ・Pages・Actions<span class="tag on">稼働中</span></b></div><div class="s"></div><div class="c"><span>ラボ・AI Works・出荷アプリの公開、動画の自動づくり</span></div><div class="s"></div><div class="c"><span>公開は人のOKのあと。公開後に本番を目で確かめる</span></div></div>
+        <div class="row"><div class="c k"><b>公式LINE</b></div><div class="s"></div><div class="c"><b>GAS<span class="tag on">稼働中</span></b><span>受信をスプレッドシートに書く</span></div><div class="s"></div><div class="c"><span>1時間ごとに読み、返事の下書きを作る</span></div><div class="s"></div><div class="c"><span>送信は人のOKのあと</span></div></div>
+        <div class="row"><div class="c k"><b>GitHub</b></div><div class="s"></div><div class="c"><b>リポジトリ・Pages・Actions<span class="tag on">稼働中</span></b></div><div class="s"></div><div class="c"><span>ラボ・AI Works・設計Worksの更新、動画の投稿、ソフトの開発</span></div><div class="s"></div><div class="c"><span>公開後に、本番の画面を確かめる</span></div></div>
       </div></div>
     <div class="br"><div class="node n-y">外部APIを呼ぶ<small>鍵は安全な入力画面で保存</small></div><div class="arr" style="background:#a07a14"></div>
       <div class="rows r-y">
         <div class="head"><span>仕事</span><span></span><span>呼ぶ先</span><span></span><span>呼ぶスキル・仕組み</span><span></span><span>確認</span></div>
-        <div class="row"><div class="c k"><b>画像生成</b></div><div class="s"></div><div class="c"><b>Gemini（Nano Banana Pro）・GPT画像<span class="tag on">稼働中</span></b></div><div class="s"></div><div class="c"><span>スキル「他社AIへの頼み方」。文字は描かせず、あとで重ねる</span></div><div class="s"></div><div class="c"><span>人が見て選ぶ。ロゴ・実在の商品は描かせない</span></div></div>
-        <div class="row"><div class="c k"><b>声（音声合成）</b></div><div class="s"></div><div class="c"><b>Google Cloud Text-to-Speech<span class="tag on">稼働中</span></b></div><div class="s"></div><div class="c"><span>SOCRAの動画づくり（担当AI ヒビキ・GitHub Actions）</span></div><div class="s"></div><div class="c"><span>読みの心配な表記を点検、音量・長さを確認</span></div></div>
-        <div class="row"><div class="c k"><b>動画の投稿</b></div><div class="s"></div><div class="c"><b>YouTube<span class="tag on">稼働中</span></b></div><div class="s"></div><div class="c"><span>投稿なしで確認用に作る → 統括AIが成果物を見る</span></div><div class="s"></div><div class="c"><span>「公開OK」は人が出す</span></div></div>
-        <div class="row"><div class="c k"><b>店のAPI</b></div><div class="s"></div><div class="c"><b>BASE・Amazon・Yahoo!<span class="tag pl">これから</span></b><span>BASEは構築済み（見直し中）、Amazonは申請中</span></div><div class="s"></div><div class="c"><span>注文の取得 → 送り状 → 出荷通知をファイルなしで</span></div><div class="s"></div><div class="c"><span>伝票の発行と通知の送信は人</span></div></div>
-        <div class="row"><div class="c k"><b>判断（迷い判定）</b></div><div class="s"></div><div class="c"><b>Jev（TypeSafe AI）<span class="tag pl">検討中</span></b></div><div class="s"></div><div class="c"><span>案件・メールの一次仕分け（選ぶ・点数・はい／いいえ）</span></div><div class="s"></div><div class="c"><span>いまの判断と並べて比べてから使う</span></div></div>
+        <div class="row"><div class="c k"><b>画像生成</b></div><div class="s"></div><div class="c"><b>Gemini（Nano Banana Pro）・GPT画像<span class="tag on">稼働中</span></b></div><div class="s"></div><div class="c"><span>パンフレットなどの絵</span></div><div class="s"></div><div class="c"><span>人が見て選ぶ。ロゴ・実在の商品は描かせない</span></div></div>
+        <div class="row"><div class="c k"><b>声（音声合成）</b></div><div class="s"></div><div class="c"><b>Gemini の音声合成<span class="tag on">稼働中</span></b></div><div class="s"></div><div class="c"><span>SOCRAの動画づくり（動画の担当AI）</span></div><div class="s"></div><div class="c"><span>読みの心配な表記を点検、音量・長さを確認</span></div></div>
+        <div class="row"><div class="c k"><b>動画の投稿</b></div><div class="s"></div><div class="c"><b>YouTube<span class="tag on">稼働中</span></b></div><div class="s"></div><div class="c"><span>動画の担当AIが作り、予約して投稿</span></div><div class="s"></div><div class="c"><span>決めた範囲で毎日公開。題材や見た目への直しは人が出す</span></div></div>
+        <div class="row"><div class="c k"><b>店のAPI</b></div><div class="s"></div><div class="c"><b>BASE・Amazon・Yahoo!<span class="tag pl">これから</span></b></div><div class="s"></div><div class="c"><span>注文の取得 → 送り状 → 出荷通知をファイルなしで</span></div><div class="s"></div><div class="c"><span>伝票の発行と通知の送信は人</span></div></div>
       </div></div>
   </div>
   <div class="arr"></div>
   <div class="out">
-    <div class="ob"><h4>公開先</h4><ul><li>ZAZOU Lab（実績・仕組み・論文・朝刊）</li><li>ZAZOU AI Works（サービス）</li><li>出荷アプリ・変換ツール</li><li>YouTube「SOCRA」</li></ul></div>
-    <div class="ob"><h4>届け先</h4><ul><li>お客様（商品の出荷・出荷通知）</li><li>応募先・取引先（応募文・返信・資料）</li><li>商工会・役所（補助金の書類）</li></ul></div>
-    <div class="ob l"><h4>出る前に必ず</h4><ul><li>送信・公開・発行のボタンは人が押す</li></ul></div>
+    <div class="ob"><h4>公開先</h4><ul><li>ZAZOU Lab（実績・仕組み・論文・朝刊）</li><li>ZAZOU AI Works（サービス）</li><li>ZAZOU 設計Works（図面・数量拾い）</li><li>出荷アプリ・変換ツール</li><li>YouTube「SOCRA」</li></ul></div>
+    <div class="ob"><h4>届け先</h4><ul><li>お客様（商品の出荷・出荷通知）</li><li>取引先（図面・数量・見積・返信）</li></ul></div>
+    <div class="ob l"><h4>出る前に必ず</h4><ul><li>送信・応募・お金・契約・削除は人が決める</li></ul></div>
   </div>
 </div>
 
 <div class="kn"><div class="loop">直したことを<br>書き足す ↑</div><div class="arr" style="background:var(--g)"></div>
   <div class="knb"><div><h3>ナレッジ（外に置く記憶）</h3><p>会話が終わっても残る。使うほど、その仕事に合ったAIになる。</p></div>
-    <div class="chips"><span><b>事実シート</b>　経歴・実績・会社の情報</span><span><b>決定ログ</b>　いつ・誰が・何を決めたか</span><span><b>スキル</b>　仕事ごとの手順とコツ</span><span><b>台帳</b>　案件カード・成果物・トークン</span><span><b>引き継ぎ</b>　次の統括AIへ（シオリが記録）</span><span><b>置き場所</b>　Googleスプレッドシート／GitHub（スキルの正本・これから）</span></div></div></div>
+    <div class="chips"><span><b>ナレッジ帳</b>　決まり・手順・相手ごとの経過（正本）</span><span><b>事実シート</b>　経歴・実績・会社の情報</span><span><b>スキル</b>　仕事に合わせて帳面を開く入口</span><span><b>台帳</b>　案件・提出物・トークン</span></div></div></div>
 
 
-<div class="team"><div class="loop" style="color:var(--sub)">統括AIが<br>頼む・確かめる</div><div class="arr" style="background:var(--sub)"></div>
-  <div class="tb"><div><h3>まわりのAI（担当）</h3><p>統括AIが仕事を頼み、結果を確かめる。部下は減らし、スキルへ移行中。</p></div>
-    <div class="chips"><span><b>ヒビキ</b>　SOCRAの動画づくり</span><span><b>ハル</b>　補助金の書類</span><span><b>シオリ</b>　記録・引き継ぎ</span><span><b>ツムギ</b>　研究・道具の動向ウォッチ</span><span><b>ノーム</b>（ChatGPT）　記事の下書き・二重チェック</span><span><b>作業役</b>（軽めのモデル）　記事・集計・台帳</span></div></div></div>
+<div class="team"><div class="loop" style="color:var(--sub)">人が<br>直接頼む</div><div class="arr" style="background:var(--sub)"></div>
+  <div class="tb"><div><h3>担当AI</h3><p>案件ごとに専任。図面・やりとり・決まりが混ざらない。</p></div>
+    <div class="chips"><span><b>統括</b>　連絡・予定・営業・EC・朝刊</span><span><b>建築</b>　施工図・数量拾い</span><span><b>機械</b>　機械図面・3D</span><span><b>電気</b>　電気設備の図面</span><span><b>動画</b>　SOCRA</span><span><b>ソフト開発</b>　作図ソフト・3D</span><span><b>作業役</b>（軽めのモデル）　確認・集計</span></div></div></div>
 
-<div class="foot"><span>© 2026 ZAZOU株式会社</span><span><span class="tag on">稼働中</span> 毎日動いているもの</span><span><span class="tag pl">これから</span> 作っている・検討しているもの</span></div>
+<div class="foot"><span>© 2026 ZAZOU株式会社</span><span><span class="tag on">稼働中</span> 毎日動いているもの</span><span><span class="tag pl">これから</span> 準備しているもの</span></div>
 </div>
 <script>
 (function(){var r=document.querySelector('.right'),n=r.querySelectorAll('.node'),rb=r.getBoundingClientRect();

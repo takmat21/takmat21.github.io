@@ -1,6 +1,6 @@
 # ZAZOU Lab（ZAZOU株式会社・松村貴士）
 
-> ZAZOU株式会社（滋賀県蒲生郡日野町、2020年6月設立、代表取締役 松村貴士）のポートフォリオです。役割ごとの AI（Claude など）を統括役の AI がまとめる「階層型の AI エージェント体制」を自社の業務で毎日運用しています。AI には事実をまとめた表だけを使わせ、別の AI による二重チェックと人の最終確認を通してから外に出します。この運用をもとに、資料作成・リサーチ・業務改善・図面からの見積書作成を引き受けています。
+> ZAZOU株式会社（滋賀県蒲生郡日野町、2020年6月設立、代表取締役 松村貴士）のポートフォリオです。仕事ごとに「手順（スキル）・道具・ナレッジ」を積んだ「垂直型 AI エージェント」を、統括の AI と、建築・機械・電気・動画などの担当 AI で毎日運用しています。AI には確かめた事実だけを使わせ、別の AI による点検と人の最終確認を通してから外に出します。この運用をもとに、資料作成・リサーチ・業務改善・図面からの見積書作成を引き受けています。
 
 - 代表の松村貴士は、パナソニックで約15年、機構設計（チューナ、縦型洗濯機、ロボット掃除機の駆動部）に携わり、図面を描き、読んできました。使用 CAD は CATIA・NX・SolidWorks・MICRO CADAM Helix です。
 - 会社の本業は、家電・日用品・ペットフードの販売と輸出入（Amazon・Yahoo!ショッピング・BASE）です。
@@ -29,12 +29,12 @@
 - [トップ（ポートフォリオ：プロフィール・仕事一覧・仕組み・安全の決まり・論文・動画）](https://takmat21.github.io/)
 - [図面見積アプリ（料金・よくある質問・無料お試し）](https://takmat21.github.io/samples/drawing-estimate/)
 - [ホームページの見本（20業種、架空）](https://takmat21.github.io/samples/sites/)
-- [図面見積アプリ（金属加工向け）](https://takmat21.github.io/samples/drawing-estimate/)
 - [図面エディタ（DWG・DXF、自社開発の2次元の作図ソフト）](https://takmat21.github.io/samples/cad-editor/)
 - [見積書作成：図面から見積書までの流れ](https://takmat21.github.io/samples/estimate-flow/)
-- [階層型マルチエージェント 構成と運用（自社事例）](https://takmat21.github.io/samples/system/)
+- [自社の仕組みの全体図](https://takmat21.github.io/samples/system-map/)
+- [3D部品エディタ（STEP・3面図、試作）](https://takmat21.github.io/samples/cad3d/)
 - [GAS の見本ツール](https://takmat21.github.io/lab/gas/)
-- [統括 AI（先輩）の朝刊](https://takmat21.github.io/news/): 統括 AI が AI エージェントの最新動向を毎朝読み、自社の運用と照らして発行しています。
+- [統括 AI（先輩）の朝刊](https://takmat21.github.io/news/): 統括 AI が AI の話題を毎朝読み、朝刊と AI ニュースの4本にまとめています。
 - [論文（執筆中）：記憶の欠落への対処](https://takmat21.github.io/paper/)
 - [AI の今を語る人たちと、インタビューの日本語要約](https://takmat21.github.io/video/interviews/)
 

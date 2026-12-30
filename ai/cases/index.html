@@ -109,7 +109,7 @@
       </ol>
       <p class="kit-note">一度直したことは、次から最初の手順に入ります。使うほど、その会社の仕事に合ったAIになります。</p>
     </div>
-    <figure class="fig"><img src="../../assets/img/office.webp" width="1600" height="963" alt="担当AIの状態とチームのやり取りを表示するオフィス画面" loading="lazy" decoding="async"><figcaption>オフィス画面：どのAIが何をしていて、どこで人の確認待ちになっているかを一目で見られます。</figcaption></figure>
+    <figure class="fig"><img src="../../assets/img/knowledge-vault.webp" width="1600" height="1000" alt="ナレッジ帳の画面。左に仕事ごとのノートの一覧、まん中にノート、右につながっているノート" loading="lazy" decoding="async"><figcaption>ナレッジ帳：決まりと手順の正本。人が書きかえると、AIは次の仕事の前に読んで、そのとおりに動きます。</figcaption></figure>
   </div>
   <ol class="rules" style="margin-top:48px">
     <li><b>事実の表だけを使う</b><span>経歴や実績は、決めた表にあることだけを書きます。ないことは書きません。</span></li>
@@ -123,16 +123,16 @@
   <img class="cthumb wide" src="../img/cases/case1.webp" width="640" height="480" alt="" loading="lazy" decoding="async">
   <div class="case-h"><span class="no">01</span><h2>営業先探しと提案文の下書き</h2></div>
   <p class="prose" style="margin:0">営業先になりそうな相手が集まる複数のサイトを、決めた時刻に自動で見回ります。合いそうな相手を選んで表に記録し、提案文の下書きまでAIが作ります。送るかどうかは人が決めます。</p>
-  <div><h3 class="note" style="font-weight:700">流れ</h3><ol class="flow"><li><span class="who auto">自動</span><br>平日2回・土日1回、決めた時刻に起動</li><li><span class="who ai">AI</span><br>サイトを見回り、新しい営業先の候補を集める</li><li><span class="who ai">AI</span><br>合う相手かを選び、表に記録</li><li><span class="who ai">AI</span><br>提案文を下書きし、別のAIが点検</li><li><span class="who hu">人</span><br>送るかどうかを決め、人が送る</li></ol><p class="flow-key"><span><span class="who auto">自動</span> 決めた時刻に動く</span><span><span class="who ai">AI</span> AIが下書き・作業</span><span><span class="who hu">人</span> 人が行う</span></p></div>
+  <div><h3 class="note" style="font-weight:700">流れ</h3><ol class="flow"><li><span class="who auto">自動</span><br>毎日、決めた時刻に起動</li><li><span class="who ai">AI</span><br>サイトを見回り、新しい営業先の候補を集める</li><li><span class="who ai">AI</span><br>合う相手かを選び、表に記録</li><li><span class="who ai">AI</span><br>提案文を下書きし、別のAIが点検</li><li><span class="who hu">人</span><br>送るかどうかを決め、人が送る</li></ol><p class="flow-key"><span><span class="who auto">自動</span> 決めた時刻に動く</span><span><span class="who ai">AI</span> AIが下書き・作業</span><span><span class="who hu">人</span> 人が行う</span></p></div>
   <dl><dt>使っている道具</dt><dd>Claude、Googleスプレッドシート</dd><dt>分野</dt><dd>営業</dd></dl>
   
 </article>
 <article class="case" id="mail">
   <img class="cthumb wide" src="../img/cases/case2.webp" width="640" height="480" alt="" loading="lazy" decoding="async">
   <div class="case-h"><span class="no">02</span><h2>メールの確認と、やることの一覧</h2></div>
-  <p class="prose" style="margin:0">平日の決めた時刻にAIがメールを読み、返事やお客様への対応が要るものを分けて一覧にし、タスクとして登録します。返信するかどうか、何を書くかは人が決めます。</p>
-  <div><h3 class="note" style="font-weight:700">流れ</h3><ol class="flow"><li><span class="who auto">自動</span><br>平日の決めた時刻に起動</li><li><span class="who ai">AI</span><br>新しいメールを読む</li><li><span class="who ai">AI</span><br>対応が要るものを分け、一覧とタスクに登録</li><li><span class="who hu">人</span><br>一覧を見て、返事や対応を決める</li></ol><p class="flow-key"><span><span class="who auto">自動</span> 決めた時刻に動く</span><span><span class="who ai">AI</span> AIが下書き・作業</span><span><span class="who hu">人</span> 人が行う</span></p></div>
-  <dl><dt>使っている道具</dt><dd>Claude、Gmail、Googleスプレッドシート、GAS</dd><dt>分野</dt><dd>毎日のメール対応</dd></dl>
+  <p class="prose" style="margin:0">毎日、1時間ごとにAIがメールと公式LINEを読み、返事やお客様への対応が要るものを分けて一覧にし、タスクとして登録します。返信するかどうか、何を書くかは人が決めます。</p>
+  <div><h3 class="note" style="font-weight:700">流れ</h3><ol class="flow"><li><span class="who auto">自動</span><br>毎日、1時間ごとに起動</li><li><span class="who ai">AI</span><br>新しいメールとLINEを読む</li><li><span class="who ai">AI</span><br>対応が要るものを分け、タスク表に載せて、返事を下書き</li><li><span class="who hu">人</span><br>一覧を見て、返事や対応を決める</li></ol><p class="flow-key"><span><span class="who auto">自動</span> 決めた時刻に動く</span><span><span class="who ai">AI</span> AIが下書き・作業</span><span><span class="who hu">人</span> 人が行う</span></p></div>
+  <dl><dt>使っている道具</dt><dd>Claude、Gmail、公式LINE、Googleスプレッドシート、GAS</dd><dt>分野</dt><dd>毎日のメール対応</dd></dl>
   
 </article>
 <article class="case" id="csv">
@@ -163,8 +163,8 @@
 <article class="case" id="news">
   <img class="cthumb wide" src="../img/cases/case6.webp" width="640" height="480" alt="" loading="lazy" decoding="async">
   <div class="case-h"><span class="no">06</span><h2>朝刊とAIニュース番組</h2></div>
-  <p class="prose" style="margin:0">統括役のAIが毎朝AIの最新の動きを読み、今の運用と照らし合わせて「朝刊」としてWebに出しています。YouTubeのAIニュース番組（SOCRA）も、台本・音声・画像・字幕までAIが作り、公開まで自動で行っています。費用はAIの利用料のほかにかかっていません。</p>
-  <div><h3 class="note" style="font-weight:700">流れ</h3><ol class="flow"><li><span class="who auto">自動</span><br>毎朝6時台に起動</li><li><span class="who ai">AI</span><br>記事を選んで読み、日本語で要約</li><li><span class="who ai">AI</span><br>今の運用と比べ「取り入れるか」を書く</li><li><span class="who auto">自動</span><br>ページを自動で作り、公開</li></ol><p class="flow-key"><span><span class="who auto">自動</span> 決めた時刻に動く</span><span><span class="who ai">AI</span> AIが下書き・作業</span><span><span class="who hu">人</span> 人が行う</span></p></div>
+  <p class="prose" style="margin:0">統括役のAIが毎朝AIの最新の動きを読み、朝刊とAIニュースの4本にまとめて、6時までにWebに出しています。YouTubeのAIニュース番組（SOCRA）も、台本・音声・アニメ・字幕まで担当のAIが作り、公開まで自動で行っています。</p>
+  <div><h3 class="note" style="font-weight:700">流れ</h3><ol class="flow"><li><span class="who auto">自動</span><br>毎朝4時台に起動</li><li><span class="who ai">AI</span><br>記事を選んで読み、日本語で要約</li><li><span class="who ai">AI</span><br>出どころと数字を確かめる</li><li><span class="who auto">自動</span><br>ページを自動で作り、公開</li></ol><p class="flow-key"><span><span class="who auto">自動</span> 決めた時刻に動く</span><span><span class="who ai">AI</span> AIが下書き・作業</span><span><span class="who hu">人</span> 人が行う</span></p></div>
   <dl><dt>使っている道具</dt><dd>Claude、GitHub Pages、YouTube</dd><dt>分野</dt><dd>情報収集と発信</dd></dl>
   <p><a href="../../news/">朝刊を見る →</a></p>
 </article>
