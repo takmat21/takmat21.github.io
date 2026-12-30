@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-31",
+ "category": "AIと研究",
+ "title": "医学誌NEJM AI、論文審査に編集者のAI利用を標準化。外部の査読者は最少2人から1人に",
+ "lead": "米国の名門医学誌と同じグループの専門誌「NEJM AI」は、2027年から、論文の審査で求める外部の専門家を最少2人から1人に減らし、代わりに担当編集者がAIを使った審査を必ず加える方針を明らかにした。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "方針は、編集長のアイザック・コハネ氏が12月23日付の論説で示した。NEJM AIは医療現場でのAI活用を扱う創刊3年の雑誌で、世界的な医学誌「New England Journal of Medicine」と同じ発行グループに属する。今回の変更は NEJM AIだけに適用し、本誌やグループのほかの雑誌には及ばない。コハネ氏は、試験的な取り組みではなく、同誌の新しい標準だと位置づけた。",
+    "背景にあるのは査読者（投稿論文の内容を点検する専門家）の不足だ。創刊から3年で、審査に値する投稿は大きく増えた一方、引き受け手は同じ速さでは増えていない。審査を頼めるだけの知識を持つ人の多くは、自分でもAIの開発や臨床試験に追われているという。",
+    "新しい手順では、査読に回す論文ごとに、少なくとも1人の外部専門家の審査と、担当編集者によるAIを併用した審査を組み合わせる。必要に応じて統計の専門家や追加の査読者も加える。編集者はまず自分で論文を読んで意見を固め、その後でAIに点検させる。AIには、統計の誤り、見落とされた交絡因子（結果に影響する別の要因）、研究の設計と結論の食い違い、似た内容の論文との重なり、評価項目が臨床試験の事前登録どおりかといった点を調べさせる。",
+    "歯止めも定めた。AIが採用、不採用、修正要求の判断を勧めることは禁じ、決定はすべて人の編集者が行う。採用する論文は編集長が承認する。AIには製品ごとに偏りがあるため、複数のAIを使う。未公開の原稿を守るため、使えるのは、原稿を保存せず学習にも使わないと契約で約束した企業向けのサービスに限る。AIが指摘した重大な問題は、編集者が原稿などに当たって確かめる。",
+    "同誌は2025年から試行を重ねてきた。招待した論文だけを対象にした迅速審査では、編集者がAIなしで審査を書いた後、OpenAIのGPT-5とGoogleのGemini 2.5 Proにそれぞれ審査文を作らせた。最初の2本は、診察の会話を聞き取って記録を作るAIを調べた臨床試験の論文だった。当時の論説の紹介記事によると、人とAIの指摘には重なる点と補い合う点の両方があり、2本は双方の指摘を受けて大きく書き直された。AIは報告の指針への準拠や、解析が事前の計画どおりかの確認に有効だったという。一方、手順を決めずに統計の審査をさせると、頼んでいない指摘や的外れな指摘が多く出たため、6段階の対話で進める方式に改めた。",
+    "同誌は、審査の質を保つか高めながら判断を速くできると見込むが、何日短くするといった数値の目標は示していない。専門家の判断を自動化するものではないとも強調している。医療政策の専門家ブルース・クイン氏は自身のブログで、過去1年に掲載した論文を新しい手順にかけてAIがどんな指摘を出すのか、実例を公開すべきだと注文した。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "The Decoder",
+   "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+   "org": "発表：NEJM AI（編集長 Isaac S. Kohane）／報道：The Decoder",
+   "published": "2026-12-30",
+   "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "note": "元記事",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical-1200x678.png",
+   "image_ok": true,
+   "image_size": [
+    1200,
+    678
+   ]
+  },
+  {
+   "source": "OncoDaily",
+   "url": "https://oncodaily.com/ai/artificial-intelligence-662332",
+   "note": "論説の内容と手順の詳細"
+  },
+  {
+   "source": "Innovation Ideas",
+   "url": "https://innovationideas.co.uk/use-cases/nejm-ai-fast-track-human-ai-review/",
+   "note": "2025年の迅速審査の内容"
+  },
+  {
+   "source": "Discoveries in Health Policy",
+   "url": "https://www.discoveriesinhealthpolicy.com/2026/12/nejm-ai-formalizes-ai-assisted.html",
+   "note": "論説の日付と外部の反応"
+  }
+ ]
+}
