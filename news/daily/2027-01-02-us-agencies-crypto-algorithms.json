@@ -1,0 +1,44 @@
+{
+ "date": "2027-01-02",
+ "category": "AIと行政",
+ "title": "米政府の5機関、AIの数学の発見で危うくなった暗号の切り替えを急ぐよう要請。対象の4種類を名指し",
+ "lead": "米国の国家安全保障局（NSA）など5つの政府機関は2026年12月30日、最先端のAIによる数学の発見で一部の暗号が危険にさらされたとして、切り替えを急ぐべき方式を具体的に挙げた共同声明を出した。",
+ "sections": [
+  {
+   "heading": "",
+   "paragraphs": [
+    "声明を出したのは、NSA、国家情報長官室、国家サイバー長官室、サイバーセキュリティー・インフラセキュリティー庁（CISA）、国立標準技術研究所（NIST）だ。対象は公開鍵暗号（通信相手の確認や鍵の受け渡しに使い、ネット上の安全を支える仕組み）の一部で、米国の最先端AI企業による最近の数学の成果が、これらに危険をもたらすと政府の評価で分かったとしている。",
+    "名指しされたのは4種類ある。電子署名の方式「DSA」、すでに非推奨となっている鍵交換用の一部の設定（ディフィー・ヘルマン群）、「ペアリング」と呼ぶ計算を使う楕円曲線暗号、そしてP-384とP-521を除く素数体の楕円曲線暗号だ。最後のものには、広く使われているP-256やEd25519が含まれる。",
+    "急ぎ方には差をつけた。最初の3つは最も弱いとされ、認められた別の暗号への更新や、追加の防護策によって直ちに手当てするよう求めた。残る楕円曲線暗号も速やかに移行させる。行き先は、量子計算機でも解きにくいとされる「耐量子暗号」で、いったんNISTの指針で認められた方式に移る段階を挟んでもよい。順番を決めるときは、重要な資産かどうかに加え、長く秘密にする情報を守っているか、インターネットから直接狙える場所にあるか、移行にどれだけ時間がかかるかを考えるよう促した。",
+    "背景には12月2日の共同声明がある。このときは、AIの数学の成果が使用中の暗号の安全性に影響すると認める一方、直ちに広い範囲を脅かすものではないと説明し、方式の名前は挙げなかった。米メディアのThe Recordによると、政府関係者は今回の声明について、移行の優先順位を詳しく示したもので、脅威が急に悪化したわけではないと説明している。敵対する勢力がAIの発見を再現したかどうかや、実際に暗号を破ったかどうかは明らかにしていない。すぐに移行できないシステムには、インターネットから切り離すなどの代わりの守りを勧めている。",
+    "The Recordによると、12月2日の声明の後には、Anthropic、OpenAI、Googleの3社も共同声明を出して政府の方針を強く支持し、各組織にシステムの更新を急ぐよう呼びかけた。CISAとNISTは数日内に追加の手引きを出す見通しだという。"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "source": "NIST",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "org": "米国立標準技術研究所（政府5機関の共同声明）",
+   "published": "2026-12-30",
+   "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+   "note": "元記事",
+   "image": "https://www.nist.gov/sites/default/files/styles/social/public/images/2025/03/11/PQC_Algo_Pre-standardization-vid.jpg?itok=QXe41lkd",
+   "image_ok": true,
+   "image_size": [
+    960,
+    540
+   ]
+  },
+  {
+   "source": "CISA（2026年12月2日の共同声明）",
+   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+   "note": "最初の声明の内容"
+  },
+  {
+   "source": "The Record",
+   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "note": "政府関係者の説明"
+  }
+ ]
+}
